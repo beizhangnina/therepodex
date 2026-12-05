@@ -33,11 +33,13 @@ if [ $PUSH = 1 ]; then
   log "deploy"; npx --yes wrangler deploy >/dev/null 2>&1 || fail "wrangler deploy"
   git add data scripts site worker test plugin .claude-plugin package.json package-lock.json wrangler.jsonc README.md .gitignore 2>/dev/null
   git diff --cached --quiet || git commit -qm "chore: daily catalog $TODAY"
+fi
+SHA=$(git rev-parse --short HEAD 2>/dev/null || echo null)
+node -e "require('fs').writeFileSync('data/last-run.json', JSON.stringify({ran_at:new Date().toISOString(),ok:true,repo_count:+process.argv[1],git_sha:process.argv[2],deployed:process.argv[3]==='1'},null,2)+'\n')" "$COUNT" "$SHA" "$PUSH"
+if [ $PUSH = 1 ]; then
+  git add data/last-run.json && git commit -qm "chore: last run $TODAY" 2>/dev/null
   if git remote get-url origin >/dev/null 2>&1; then
     for i in 1 2 3 4; do git push -q origin main && break; sleep $((i * 5)); done
   fi
 fi
-SHA=$(git rev-parse --short HEAD 2>/dev/null || echo null)
-node -e "require('fs').writeFileSync('data/last-run.json', JSON.stringify({ran_at:new Date().toISOString(),ok:true,repo_count:+process.argv[1],git_sha:process.argv[2],deployed:process.argv[3]==='1'},null,2)+'\n')" "$COUNT" "$SHA" "$PUSH"
-[ $PUSH = 1 ] && git add data/last-run.json && git commit -qm "chore: last run $TODAY" 2>/dev/null
 log "done: $COUNT repos"
