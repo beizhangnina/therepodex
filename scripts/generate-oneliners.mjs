@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Write data/one_liners.generated.yaml: one line per live repo saying what it helps you do,
+// Write data/one_liners.generated.yaml: one English line per live repo saying what it helps you do,
 // summarized from the vault note that saved it, via this Mac's logged-in Claude Code CLI.
+// Lines are always English. An older non-English line is kept in data/one_liners_zh.yaml and regenerated.
 // Never writes overrides.yaml. Never calls a paid API. Falls back silently when the CLI fails.
 //   --force       regenerate every entry
 //   --limit N     only generate N new entries (for trying it out)
@@ -12,6 +13,8 @@ import { DATA, readJSON, readYAML, loadOverrides } from './lib/io.mjs';
 import { parseVault } from './parse-vault.mjs';
 
 const OUT = join(DATA, 'one_liners.generated.yaml');
+const ZH = join(DATA, 'one_liners_zh.yaml');
+const hasCJK = (s) => /[\u3400-\u9fff]/.test(s || '');
 const BATCH = 15;
 const PARALLEL = 3;
 
@@ -20,13 +23,13 @@ const FORCE = process.argv.includes('--force');
 const LIMIT = Number(arg('--limit')) || Infinity;
 
 const PROMPT = `You write one-line descriptions for cards in a directory of open-source GitHub repos for builders.
-For each repo below you get its GitHub description and an excerpt from the note where someone saved it.
-Write ONE line per repo saying what it helps you do.
+For each repo below you get its GitHub description, an excerpt from the note where someone saved it,
+and sometimes an older line (often Chinese). Write ONE English line per repo saying what it helps you do.
 
 Rules:
-- Start with a verb or a plain noun phrase about the job, e.g. "Turn a script into a narrated explainer video" / "把一句话需求变成可玩的 Godot 小游戏".
-- Write in the language of the note excerpt: if the excerpt is mostly Chinese, write Chinese; otherwise English. Do not translate.
-- English: at most 90 characters. Chinese: at most 40 characters.
+- Start with a verb or a plain noun phrase about the job, e.g. "Turn a script into a narrated explainer video".
+- Always write plain English, even when the excerpt or older line is Chinese (keep product names like Xiaohongshu, Douyin, Godot).
+- At most 90 characters.
 - Do not repeat the repo name. No hype words (powerful, ultimate, revolutionary, 神器, 强大). No emoji. No trailing period.
 - Use facts from the excerpt and description only. If they say little, describe the job plainly from what is there.
 
@@ -56,6 +59,9 @@ async function main() {
   const overrides = await loadOverrides();
   const overrideIds = new Set(Object.keys(overrides.one_liners || {}).map((s) => s.toLowerCase()));
   const existing = FORCE ? {} : (await readYAML(OUT, {})) || {};
+  // Non-English lines are archived (never lost) and regenerated in English.
+  const zh = (await readYAML(ZH, {})) || {};
+  for (const [id, line] of Object.entries(existing)) if (hasCJK(line)) { zh[id] ||= line; delete existing[id]; }
 
   // Note context per repo, keyed by the id after GitHub renames.
   const vault = process.env.BEIBRAIN_VAULT;
@@ -82,13 +88,14 @@ async function main() {
         id: r.id,
         github_description: r.description || '',
         note_excerpt: (ctx.get(r.id) || r.vault_one_liner || r.list_context || '').slice(0, 1800),
+        ...(zh[r.id] ? { older_line: zh[r.id] } : {}),
       }));
       let got = parseReply(await claude(PROMPT + JSON.stringify(items, null, 1)));
       if (!got) got = parseReply(await claude(PROMPT + JSON.stringify(items, null, 1))); // one retry
       const lower = Object.fromEntries(Object.entries(got || {}).map(([k, v]) => [k.toLowerCase(), v]));
       for (const r of batch) {
         const line = clean(lower[r.id]);
-        if (line && line.length <= 140) { out[r.id] = line; done++; } else failed++;
+        if (line && line.length <= 140 && !hasCJK(line)) { out[r.id] = line; done++; } else failed++;
       }
       console.log(`  ${done} written, ${failed} left to fallback`);
     }
@@ -97,6 +104,9 @@ async function main() {
   // Drop entries for repos no longer live, keep the file sorted for clean diffs.
   const live = new Set(repos.map((r) => r.id));
   const sorted = Object.fromEntries(Object.keys(out).filter((k) => live.has(k)).sort().map((k) => [k, out[k]]));
+  const zhSorted = Object.fromEntries(Object.keys(zh).filter((k) => live.has(k)).sort().map((k) => [k, zh[k]]));
+  await writeFile(ZH, '# Chinese one-liners kept from before lines were English-only (repos.json one_liner_zh). Written by generate-oneliners.mjs.\n'
+    + yaml.dump(zhSorted, { lineWidth: -1 }));
   await writeFile(OUT, '# Written by generate-oneliners.mjs. Do not edit; put hand-written lines in overrides.yaml.\n'
     + yaml.dump(sorted, { lineWidth: -1 }));
   console.log(JSON.stringify({ generated: done, fallback: failed, total: Object.keys(sorted).length }));

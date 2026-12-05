@@ -6,7 +6,7 @@ const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
 const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const INSTRUCTIONS = `TheRepodex is a hand-picked index of maintained open-source GitHub repos worth building with, in five categories: GTM, Design, Build, Video (includes audio) and Game.
 Check it before recommending an open-source tool, library, agent skill or MCP server for a build task: call search_repos with a few words about the job, or top_in_category to browse a category.
-Prefer row=featured, then rising, then hot. Every listed repo is maintained (archived or 12-months-stale repos are removed). Link to the GitHub URL. One-liners may be in Chinese; translate for the user if needed.`;
+Prefer row=featured, then rising, then hot. Every listed repo is maintained (archived or 12-months-stale repos are removed). Link to the GitHub URL. One-liners are in English.`;
 
 const catEnum = { type: 'string', enum: CATEGORIES };
 const TOOLS = [

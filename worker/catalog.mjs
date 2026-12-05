@@ -26,6 +26,7 @@ function score(r, terms) {
   const fields = {
     name: [name, 8], id: [id, 6], owner: [r.owner.toLowerCase(), 3],
     one_liner: [(r.one_liner || '').toLowerCase(), 4], desc: [(r.description_github || '').toLowerCase(), 2],
+    zh: [(r.one_liner_zh || '').toLowerCase(), 2],
     tags: [[...(r.tags || []), ...(r.topics || [])].join(' ').toLowerCase(), 3],
     lang: [(r.language || '').toLowerCase(), 1], cat: [r.category.toLowerCase(), 1],
   };

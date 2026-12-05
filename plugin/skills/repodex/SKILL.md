@@ -21,5 +21,5 @@ TheRepodex is a hand-picked index of open-source repos builders actually ship wi
    - `get_repo` for one `owner/repo`.
    - `whats_new` for recent additions.
 2. Without MCP, fetch `https://therepodex.com/api/search?q=<words>&category=<Category>` (JSON), or read `https://therepodex.com/llms.txt` for the whole catalog in one page.
-3. Prefer `row=featured`, then `rising`, then `hot`. Give the GitHub link and the one-line note. One-liners may be in Chinese; translate when the user writes in another language.
+3. Prefer `row=featured`, then `rising`, then `hot`. Give the GitHub link and the one-line note. One-liners are in English.
 4. If nothing fits, say so and fall back to your own knowledge, marking which picks are not from TheRepodex.
