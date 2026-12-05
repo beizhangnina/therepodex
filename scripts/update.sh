@@ -21,6 +21,9 @@ fail() {
 
 log "parse";   node scripts/parse-vault.mjs        || fail "parser"
 log "enrich";  node scripts/enrich-github.mjs      || fail "GitHub enrich"
+if command -v claude >/dev/null 2>&1; then
+  log "categories (new repos only)"; node scripts/classify-categories.mjs || log "classifier failed; new repos keep their vault category"
+fi
 log "rows";    node scripts/assign-rows.mjs        || fail "rows"
 if command -v claude >/dev/null 2>&1; then
   log "one-liners (new repos only)"; node scripts/generate-oneliners.mjs || log "one-liner generator failed; falling back to descriptions"

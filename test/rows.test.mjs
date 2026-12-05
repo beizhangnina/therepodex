@@ -74,3 +74,14 @@ test('null delta on day one: rising only through the "young" branch', () => {
   const out = assignRows([repo('d/old-small', { stars: 50 })], {}, NOW);
   assert.equal(rowOf(out, 'd/old-small'), 'catalog');
 });
+
+test('category: override beats the generated label, which beats the vault folder', async () => {
+  const { applyCategories } = await import('../scripts/assign-rows.mjs');
+  const out = applyCategories(
+    [repo('a/x', { category: 'GTM' }), repo('a/y', { category: 'GTM' }), repo('a/z', { category: 'Video' })],
+    { category_overrides: { 'A/X': 'Game' } },
+    { 'a/x': 'Build', 'a/y': 'Build', 'a/z': 'Nope' },
+  );
+  assert.deepEqual(out.map((r) => r.category), ['Game', 'Build', 'Video']);
+  assert.equal(out[1].vault_category, 'GTM');
+});
