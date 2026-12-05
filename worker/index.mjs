@@ -1,0 +1,161 @@
+// TheRepodex edge: static site from ./dist, plus /api/search, the remote MCP server at /mcp,
+// and /install. No auth, no storage. Rate limited per IP on the dynamic routes.
+import { searchRepos, topInCategory, getRepo, whatsNew, CATEGORIES } from './catalog.mjs';
+
+const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
+const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
+const INSTRUCTIONS = `TheRepodex is a hand-picked index of maintained open-source GitHub repos worth building with, in five categories: GTM, Design, Build, Video (includes audio) and Game.
+Check it before recommending an open-source tool, library, agent skill or MCP server for a build task: call search_repos with a few words about the job, or top_in_category to browse a category.
+Prefer row=featured, then rising, then hot. Every listed repo is maintained (archived or 12-months-stale repos are removed). Link to the GitHub URL. One-liners may be in Chinese; translate for the user if needed.`;
+
+const catEnum = { type: 'string', enum: CATEGORIES };
+const TOOLS = [
+  {
+    name: 'search_repos',
+    title: 'Search repos',
+    description: 'Search TheRepodex for open-source repos by what you want to do, a name, owner, language or tag. Returns the best matches with stars, 30-day growth and a one-line note.',
+    inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'A few words, e.g. "subtitles whisper" or "seo audit"' }, category: catEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } }, required: ['query'] },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: 'top_in_category',
+    title: 'Top repos in a category',
+    description: 'List the top repos in one category. sort=featured (hand-picked first), hot (most stars) or rising (fastest-growing).',
+    inputSchema: { type: 'object', properties: { category: catEnum, sort: { type: 'string', enum: ['featured', 'hot', 'rising'], default: 'featured' }, limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } }, required: ['category'] },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: 'get_repo',
+    title: 'Get one repo',
+    description: 'Full TheRepodex record for one repo by "owner/repo" (or a GitHub URL): category, one-liner, stars, growth, language, license, topics, last push.',
+    inputSchema: { type: 'object', properties: { id: { type: 'string', description: 'owner/repo or https://github.com/owner/repo' } }, required: ['id'] },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: 'whats_new',
+    title: "What's new",
+    description: 'Repos added to TheRepodex recently, newest first, optionally in one category.',
+    inputSchema: { type: 'object', properties: { days: { type: 'integer', minimum: 1, maximum: 90, default: 14 }, category: catEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 20 } } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+];
+
+let catalogPromise = null;
+let catalogAt = 0;
+async function catalog(env, origin) {
+  if (!catalogPromise || Date.now() - catalogAt > 10 * 60 * 1000) {
+    catalogAt = Date.now();
+    catalogPromise = env.ASSETS.fetch(new Request(origin + '/repos.json')).then((r) => r.json()).catch((e) => { catalogPromise = null; throw e; });
+  }
+  return catalogPromise;
+}
+
+const CORS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, Mcp-Protocol-Version, Last-Event-ID',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id',
+};
+const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, ...extra } });
+
+async function limited(env, request) {
+  if (!env.LIMITER) return false;
+  const ip = request.headers.get('cf-connecting-ip') || 'anon';
+  const { success } = await env.LIMITER.limit({ key: ip });
+  return !success;
+}
+
+function runTool(cat, name, args = {}) {
+  switch (name) {
+    case 'search_repos': return searchRepos(cat, args.query, args);
+    case 'top_in_category': return topInCategory(cat, args.category, args);
+    case 'get_repo': return getRepo(cat, args.id);
+    case 'whats_new': return whatsNew(cat, args);
+    default: throw Object.assign(new Error(`Unknown tool: ${name}`), { rpc: -32602 });
+  }
+}
+
+async function handleRpc(msg, env, origin) {
+  const { id, method, params = {} } = msg || {};
+  const reply = (result) => ({ jsonrpc: '2.0', id, result });
+  const fail = (code, message) => ({ jsonrpc: '2.0', id: id ?? null, error: { code, message } });
+  if (!msg || msg.jsonrpc !== '2.0' || typeof method !== 'string') return fail(-32600, 'Invalid request');
+  if (id === undefined) return null; // notification
+  switch (method) {
+    case 'initialize': {
+      const asked = params.protocolVersion;
+      return reply({
+        protocolVersion: PROTOCOL_VERSIONS.includes(asked) ? asked : PROTOCOL_VERSIONS[0],
+        capabilities: { tools: { listChanged: false } },
+        serverInfo: SERVER_INFO,
+        instructions: INSTRUCTIONS,
+      });
+    }
+    case 'ping': return reply({});
+    case 'tools/list': return reply({ tools: TOOLS });
+    case 'tools/call': {
+      try {
+        const cat = await catalog(env, origin);
+        const out = runTool(cat, params.name, params.arguments || {});
+        return reply({ content: [{ type: 'text', text: JSON.stringify(out, null, 1) }], structuredContent: out, isError: false });
+      } catch (e) {
+        if (e.rpc) return fail(e.rpc, e.message);
+        return reply({ content: [{ type: 'text', text: `Error: ${e.message}` }], isError: true });
+      }
+    }
+    case 'resources/list': return reply({ resources: [] });
+    case 'prompts/list': return reply({ prompts: [] });
+    default: return fail(-32601, `Method not found: ${method}`);
+  }
+}
+
+async function mcp(request, env, origin) {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+  if (request.method === 'GET') {
+    // No server-initiated stream; humans hitting the URL get a short explanation.
+    const accept = request.headers.get('accept') || '';
+    if (accept.includes('text/event-stream')) return new Response(null, { status: 405, headers: { Allow: 'POST', ...CORS } });
+    return new Response(`TheRepodex MCP server (streamable HTTP, no auth).\nAdd it to your agent with this URL: ${origin}/mcp\nTools: ${TOOLS.map((t) => t.name).join(', ')}\n`, { headers: { 'Content-Type': 'text/plain; charset=utf-8', ...CORS } });
+  }
+  if (request.method === 'DELETE') return new Response(null, { status: 204, headers: CORS });
+  if (request.method !== 'POST') return new Response(null, { status: 405, headers: { Allow: 'GET, POST', ...CORS } });
+  if (await limited(env, request)) return json({ jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Rate limited. Try again in a minute.' } }, 429, { 'Retry-After': '60' });
+
+  let body;
+  try { body = await request.json(); } catch { return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400); }
+  const batch = Array.isArray(body);
+  const replies = (await Promise.all((batch ? body : [body]).map((m) => handleRpc(m, env, origin)))).filter(Boolean);
+  if (!replies.length) return new Response(null, { status: 202, headers: CORS });
+  return json(batch ? replies : replies[0]);
+}
+
+async function apiSearch(request, env, origin) {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+  if (await limited(env, request)) return json({ error: 'Rate limited. Try again in a minute.' }, 429, { 'Retry-After': '60' });
+  const u = new URL(request.url);
+  const cat = await catalog(env, origin);
+  const q = u.searchParams.get('q') || '';
+  const category = u.searchParams.get('category') || undefined;
+  const limit = Number(u.searchParams.get('limit')) || 20;
+  try {
+    const out = q ? searchRepos(cat, q, { category, limit }) : topInCategory(cat, category || 'Build', { sort: u.searchParams.get('sort') || 'featured', limit });
+    return json(out, 200, { 'Cache-Control': 'public, max-age=300' });
+  } catch (e) {
+    return json({ error: e.message }, 400);
+  }
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const origin = url.origin;
+    if (url.hostname === 'www.therepodex.com') return Response.redirect(`https://therepodex.com${url.pathname}${url.search}`, 301);
+    if (url.pathname === '/mcp' || url.pathname === '/mcp/') return mcp(request, env, origin);
+    if (url.pathname === '/api/search') return apiSearch(request, env, origin);
+    if (url.pathname === '/install' || url.pathname === '/install.sh') {
+      const res = await env.ASSETS.fetch(new Request(origin + '/install.txt'));
+      return new Response(res.body, { status: res.status, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=300', ...CORS } });
+    }
+    return env.ASSETS.fetch(request);
+  },
+};

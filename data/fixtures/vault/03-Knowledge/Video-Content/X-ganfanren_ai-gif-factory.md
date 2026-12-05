@@ -1,0 +1,2 @@
+- Post: https://x.com/ganfanren_ai/status/2119633063902880065
+- Repo: https://github.com/WoYun520/gif-factory （MIT · 909★ / 108 forks · created 2026-11-05 · last push 2026-11-08）

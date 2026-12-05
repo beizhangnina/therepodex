@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{CAT}} repos worth building with — TheRepodex</title>
+  <meta name="description" content="{{DESC}}" />
+  <link rel="canonical" href="https://therepodex.com/{{SLUG}}/" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..640;1,9..144,380..640&family=Geist:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/assets/styles.css?v={{V}}" />
+</head>
+<body data-page="category" data-cat="{{SLUG}}">
+  <header class="page">
+    <div class="topbar">
+      <a class="back" href="/" aria-label="Back to all categories">
+        <span class="arrow" aria-hidden="true">←</span>
+        <span class="wordmark"><span class="the">The</span>Repodex</span>
+      </a>
+      <div class="topbar-tools">
+        <div class="search" role="search">
+          <svg class="od-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.75"/><path d="m10.5 10.5 3.5 3.5" stroke-linecap="round"/></svg>
+          <label class="sr-only" for="q">Find a repo</label>
+          <input id="q" type="search" placeholder="Find a repo in {{CAT}}" autocomplete="off" spellcheck="false" />
+          <button type="button" class="search-clear" id="q-clear" aria-label="Clear search" hidden>
+            <svg class="od-icon" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m3 3 8 8M11 3l-8 8"/></svg>
+          </button>
+          <kbd class="kbd" aria-hidden="true">/</kbd>
+        </div>
+        <button type="button" class="scope" id="scope" role="switch" aria-checked="false">
+          <span class="track" aria-hidden="true"></span>
+          <span>Search all categories</span>
+        </button>
+        <a class="agent-link" href="/#agents">For agents</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="cat-head">
+      <div>
+        <p class="cat-pos" id="cat-pos">{{POS}}</p>
+        <h1 class="cat-title" id="cat-title">{{CAT}}</h1>
+        {{SUB}}
+      </div>
+      <p class="cat-count-lg" id="cat-count"><span class="num">{{N}}</span>{{REPOS_WORD}}</p>
+    </div>
+
+    <div id="browse">
+      <section class="shelf" id="shelf-featured" aria-labelledby="h-featured"{{FEAT_HIDDEN}}>
+        <header class="shelf-head">
+          <div class="shelf-title"><span class="shelf-no">01</span><h2 id="h-featured">Featured</h2><p class="shelf-desc">Hand-picked.</p></div>
+        </header>
+        <div class="grid grid-featured">{{FEATURED}}</div>
+      </section>
+
+      <section class="shelf" id="shelf-all" aria-labelledby="h-all">
+        <header class="shelf-head">
+          <div class="shelf-title"><span class="shelf-no">{{ALL_NO}}</span><h2 id="h-all">Every repo</h2><p class="shelf-count">{{N}} {{REPOS_WORD}}</p></div>
+          <div class="sort">
+            <div class="seg" role="group" aria-label="Sort repos">
+              <button type="button" data-sort="hot" aria-pressed="true">Hot</button>
+              <button type="button" data-sort="rising" aria-pressed="false">Rising</button>
+              <button type="button" data-sort="name" aria-pressed="false">Name</button>
+            </div>
+            <p class="sort-note" aria-live="polite">Most total stars first.</p>
+          </div>
+        </header>
+        <div class="grid grid-dense">{{ALL}}</div>
+      </section>
+    </div>
+
+    <section id="results" aria-live="polite" hidden></section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="page">
+      <span>© 2026 TheRepodex</span>
+      <ul class="foot-links">
+        {{SOURCE_LINK}}        <li><a href="/repos.json"><span class="num">/repos.json</span></a></li>
+        <li><a href="/llms.txt"><span class="num">/llms.txt</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="/assets/data.js?v={{V}}" defer></script>
+  <script src="/assets/card.js?v={{V}}" defer></script>
+  <script src="/assets/app.js?v={{V}}" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Hand-edited. Scripts read this file and never write it.
+# Categories: GTM, Design, Build, Video, Game
+
+# Every catalog repo owned by these GitHub accounts is Featured.
+featured_owners: []
+
+# Hand-picked Featured repos per category, as "owner/repo", in display order.
+featured:
+  GTM: []
+  Design: []
+  Build: []
+  Video: []
+  Game: []
+
+# Your own one-liner for a repo. Wins over the vault text and the generated one.
+one_liners: {}
+
+# Force a repo into a category ("owner/repo": Category).
+category_overrides: {}
+
+# Keep a repo even if it is archived or stale.
+never_retire: []
+
+# Drop a repo even if it is active.
+force_retire: []
+
+# Drop from the site entirely (false positives, typo URLs).
+hide: []
+
+# Typo / rename map: "wrong/id": "right/id".
+aliases:
+  toyxyz3/RGBMocap: toyxyz/toyxyz_RGBMocap

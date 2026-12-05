@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "therepodex",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "account_id": "03dfe350e47775f53bf7091228aaba0a",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": true },
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "4101", "simple": { "limit": 120, "period": 60 } }
+  ],
+  "routes": [
+    { "pattern": "therepodex.com", "custom_domain": true },
+    { "pattern": "www.therepodex.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

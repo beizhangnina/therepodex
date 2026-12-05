@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "repodex": { "type": "http", "url": "https://therepodex.com/mcp" }
+  }
+}

@@ -1,0 +1,2 @@
+- 仓库（正确地址）：https://github.com/toyxyz/toyxyz_RGBMocap （约 3.8K⭐，2026-10-26 创建）
+  - 原帖给的 `github.com/toyxyz3/RGBMocap` 是 404，已更正

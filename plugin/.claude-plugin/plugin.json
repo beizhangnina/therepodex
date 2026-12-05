@@ -1,0 +1,18 @@
+{
+  "name": "repodex",
+  "version": "1.0.0",
+  "description": "Find maintained open-source repos worth building with from TheRepodex (GTM, Design, Build, Video, Game).",
+  "homepage": "https://therepodex.com",
+  "repository": "https://github.com/beizhangnina/therepodex",
+  "keywords": [
+    "open-source",
+    "github",
+    "repos",
+    "mcp",
+    "directory"
+  ],
+  "author": {
+    "name": "TheRepodex",
+    "url": "https://therepodex.com"
+  }
+}

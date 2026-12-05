@@ -1,0 +1,22 @@
+{
+  "name": "therepodex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TheRepodex: a curated index of open-source repos worth building with.",
+  "scripts": {
+    "parse": "node scripts/parse-vault.mjs",
+    "enrich": "node scripts/enrich-github.mjs",
+    "oneliners": "node scripts/generate-oneliners.mjs",
+    "rows": "node scripts/assign-rows.mjs",
+    "build": "node scripts/build.mjs",
+    "update": "bash scripts/update.sh",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}

@@ -1,0 +1,10 @@
+# Weekly scout hook. Written later by the scout routine (CPO / Grokbot).
+# Accepted candidates enter the vault, not this file, before they go live.
+# The site build does not read this file.
+week: 2026-12-08
+candidates:
+  GTM: []
+  Design: []
+  Build: []
+  Video: []
+  Game: []

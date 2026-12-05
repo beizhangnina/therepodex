@@ -1,0 +1,23 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+credentials*
+.DS_Store
+.wrangler/
+# design scratch (only the chosen comp + prompt are tracked)
+design/comp/
+design/shots2/
+design/2-terminal/
+design/3-swiss/
+design/4-archive/
+design/5-starmap/
+data/github-cache.json
+dist/
+
+# Intermediate data: carries vault file paths and raw note text. Kept local only.
+data/repos.raw.json
+data/repos.generated.json
+# Design working files
+design/

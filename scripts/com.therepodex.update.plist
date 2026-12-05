@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.therepodex.update</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>-lc</string>
+    <string>cd "$HOME/Documents/AI_Dev/repodex" &amp;&amp; scripts/update.sh --push</string>
+  </array>
+  <!-- 07:30 local time. The Mac runs on Pacific time; launchd has no per-job timezone. -->
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/therepodex-update.log</string>
+  <key>StandardErrorPath</key><string>/tmp/therepodex-update.log</string>
+</dict>
+</plist>

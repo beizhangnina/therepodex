@@ -1,0 +1,403 @@
+# Written by generate-oneliners.mjs. Do not edit; put hand-written lines in overrides.yaml.
+0x0funky/agent-sprite-forge: 把一张原画做成整套像素序列帧，导出 Godot、Aseprite、Tiled 等格式
+a-evo-lab/a-evolve: Study agentic evolution as a route to LLMs that keep improving themselves
+aaron-he-zhu/seo-geo-claude-skills: Run SEO and GEO tasks with a set of Claude agent skills
+aattaran/deepclaude: Run Claude Code's agent loop on DeepSeek V4 Pro, OpenRouter or other compatible backends
+academa-labs/manimgx: 用 GPU 渲染 Manim，快速做数学动画和 3D 视频
+ace-music/ace-step: Generate music from a foundation model, the predecessor to ACE-Step 1.5
+ace-music/ace-step-1.5: 在本地生成 AI 配乐，不到 4GB 显存，支持 Mac
+achimala/dream-loop: Make 3D visuals for demos with Blender, image generation and a critic agent
+addyosmani/agent-skills: Give AI coding agents a set of production-grade engineering skills
+adityaumale/rea-brand: 拆解任意创作者的个人品牌增长打法，给出 10 个可抄的动作
+adobe/leonardo: 按目标对比度生成配色
+affaan-m/ecc: Tune AI coding agents with skills, memory and security checks for Claude Code, Codex and Cursor
+affitor/open-affiliate: Look up affiliate programs in an open registry built for developers and AI agents
+agricidaniel/claude-ads: Audit and manage paid ads across 12 platforms from Claude Code
+ahujasid/mcp-for-blender: 用任意大模型控制 Blender 3D
+ai-evals-course/evals-skills: Build product-specific AI evals with a coding agent, from error discovery to judge prompts
+aiming-lab/autoharness: Automate harness engineering for AI agents
+albert-weasker/niubigeo: 自托管 GEO 研究，看 AI 怎么描述你的域名和竞品
+albertirgi/replica: Rebuild a UI from a site, screenshot or recording and score the clone
+alchaincyf/huashu-motion: 带自动配乐的电影感产品宣传片
+alchemist0823/three.quarks: Add particle effects and VFX to three.js scenes
+aldegad/sprite-gen: 生成游戏精灵图和动画图集
+alessandro-zomparelli/tissue: Blender 里的程序化建模插件
+alphacep/vosk-api: 离线语音识别，可做字幕
+amanaiproduct/personal-os: Run local agent-powered task management
+anil-matcha/ai-youtube-shorts-generator: 把长视频剪成竖版 Shorts
+anthropics/claude-code: Run an agentic coding assistant in your terminal for code tasks and git workflows
+anthropics/claude-code-security-review: 在每个 PR 合并前做 AI 安全审查
+anthropics/claude-plugins-official: Browse Anthropic-managed Claude Code plugins
+anthropics/knowledge-work-plugins: Add plugins for knowledge work in Claude Cowork
+anthropics/skills: Agent Skills 官方仓库，给 Claude 装现成技能
+aquasecurity/trivy: 扫描容器、K8s、Terraform 里的漏洞依赖和高风险配置
+archive228/foreman: 管理 Grok Bot 团队的运行框架，不许瞎猜
+arekejoker/qwen21-nsfw-pose-skill: 用 Qwen-Image 2.1 出成人向图并切换 136 种 3D 姿势
+arjun988/blender-skills: 用 94 个 Blender skill 走完从白模到引擎导出
+arminando/actionposer: 给 Blender 绑定里基于 Action 的姿势做简化设置
+aronhy/marketing-skill-hub: 用 skill 做出海营销：投放、广告文案、开发信
+artellblender/springbones: 给 Blender 骨骼加弹簧般的弹动效果
+artemnovitckii/claude-animation-skills: 无需素材，用 11 个 skill 做 Reels 动画
+ath-maas/pixelle-video: 全自动生成 AI 短视频
+auburn/fastnoise2: 用节点图和 SIMD 生成程序化噪声
+axtonliu/axton-obsidian-visual-skills: 用 Claude Code 把文字生成 Obsidian 画布和图表
+beatapi/beatgeo: 监测品牌在 AI 回答里的提及，并查爬虫能否访问
+benjitaylor/skills: 让 agent 做出更克制的假 UI 静帧、动效和 bento
+blender/blender: Blender 官方镜像，开源 3D 创作套件
+blockrunai/claude-code-gpt-image2-seedance-blockrun: Run GPT Image 2 and Seedance prompts as one-line Claude Code commands, paid per image in USDC
+blotato/contentskills: 用 AI Skill 做视频、剪辑、配特效，并发到社交平台
+breakthrough/pyscenedetect: 用 Python 和 OpenCV 自动检测视频里的镜头切换点
+cathrynlavery/diagram-design: 把长文和复杂流程变成好看的 HTML/SVG 图表
+chainepic/gsc-bing-yandex-dashboard: 自建面板，集中查看 Google、Bing、Yandex 的站长数据
+cheeaun/awesome-hacker-news: Find apps, libraries and resources built around Hacker News
+chenglou/pretext: 快速、准确地测量和排版文字
+chuwu57/chuwu-pr-os: 用 14 项公关与研究 Skill，基于真实材料做有证据的判断
+cloudflare/kitesurf: 在 Cloudflare Workers 上跑 agent 用的轻量浏览器，免 Chromium
+cloudflare/security-audit-skill: 让 AI 多 agent 审计代码漏洞，并逐条复核出报告
+cobusgreyling/grok-bot-templates: 拿现成模板搭建并粘贴到 Grok Bot 的团队与技能
+cockroachdb/cockroach: Run a distributed SQL database built for high availability and easy scaling
+cocopon/tweakpane: 用紧凑的图形面板实时调参数、看数值变化
+comfy-org/comfyui: 用节点图界面在本地跑扩散模型，生成图片和视频
+commonstackai/uncommonroute: Route LLM requests to cheaper models through a drop-in OpenAI proxy
+composiohq/awesome-claude-skills: Find Claude skills to plug into a code review or other Claude workflow
+conardli/garden-skills: 一组做网页设计、动效视频和图像生成的 Skill
+confettifx/the-forge: 给自研游戏引擎搭跨平台图形底座，覆盖 PC、主机、移动端
+coplaydev/unity-mcp: 让 Claude 通过 MCP 操控 Unity 编辑器
+coreyhaines31/marketingskills: 用 Skill 做增长拆解、文案、SEO 和转化优化
+cruzedevelopment/use-ui-libraries: 让 Claude 写前端时先复用现成组件库
+d3voz/openjutsu: 本地给视频换人、换装、换背景
+d4vinci/scrapling: Scrape the web, from a single request to a full crawl
+danielboxer/uvgami: 在 Blender 里自动展 UV
+danielgatis/rembg: 一行代码去掉图片背景
+darklightgames/io_scene_psk_psa: 在 Blender 里导入导出虚幻的 PSK、PSA 文件
+debpalash/voicestudio: 本地克隆音色、给视频配音、听写和做有声书
+deeplethe/solid-glass: 给 AI 应用搭质感拟物的界面设计系统
+deepseek-ai/chat-demo: 免代码、免服务器搭一个能边想边搜的聊天页
+dichenxiang/muse-video-prompt: 给 AI 短剧设计镜头、动作衔接和视频提示词
+dimforge/rapier: Run 2D and 3D physics in Rust, with support for web, Godot and Bevy
+dimpurr/grok-bot-gateway: 把外部渠道的消息接入 Grok Bot，并自选回传路径
+djsaunders1997/gpteasers: Play quizzes generated by ChatGPT in an app
+donchitos/claude-code-game-studios: Run game dev in Claude Code with 49 agents and 75 workflow skills
+dr-mushtaq/awesome-job-search-resources: Track job applications, deadlines and statuses in one place
+dragonbones/dragonbonesjs: 在 JS/TS 项目里运行 DragonBones 2D 骨骼动画
+dreammis/social-auto-upload: 把视频自动上传到抖音、小红书、视频号等多个平台
+drost-ai/tinker-ai-skill: 把 Claude Code 会话变成微调数据，训练 LoRA 或导出 GGUF
+duyunzhoudyz/dyz-med-paper-skills: 辅助医学论文写作：文献检索、统计、选刊投稿到修回
+earendil-works/pi: 搭建 AI agent：统一 LLM 接口、agent 循环、终端界面和编码 CLI
+eatthefuture/camera_shakify: 给 Blender 镜头加手持抖动效果
+effekseer/effekseer: 为游戏做爆炸、法术、战斗等粒子特效
+egonex-ai/understand-anything: 把任意代码库变成可探索、可搜索、可提问的知识图谱
+ektogamat/threejs-conference: 参考一个 WebGPU 赛博朋克雨巷 3D 网站的做法
+el4cteo/blender-skills: 用 28 个 Blender skill 完成建模、UV、PBR、绑骨到导出
+el4cteo/fast-anything: 只把最慢的 5% 热点函数改写成 Rust，并验证行为一致
+elayadesign/ai-design-skills: 给 Claude Code / Cursor 装上落地页设计 skill，从结构到文案
+elayadesign/redesign-skill: 升级已有网站的设计，诊断通用模板感并改掉
+elemaudio/elementary: 用 JavaScript 写数字音频信号处理
+elvisun/newsjack: 给 agent 装上公关团队的一整套 skill
+emilkowalski/skills: 打磨界面的交互和动效细节，给设计师和工程师用
+epicgames/unreal-engine-skills-for-claude-code-plugin: 让 Claude Code 通过 MCP 操控虚幻引擎
+eracle/openoutreach: 描述产品，找到匹配的 B2B 客户并发邮件触达
+every-app/open-seo: 自托管做关键词研究、排名跟踪和外链分析
+every-app/seo-party-skills: 拆解任意网站的 SEO 和 AI 回答打法
+farion1231/cc-switch: 在一个桌面应用里管理 Claude Code、Codex 等工具
+feitangyuan/onetake: 用编程 agent 做一镜到底的产品发布动画
+fengyiqicoder/awesome-fable-5.2: 浏览可在线玩的 Fable 5.2 游戏和网页作品
+ffmpeg/ffmpeg: 转码、剪辑和处理音视频文件
+finktheartist/sakuga-vfx: 让普通界面控件点一下就出动漫风特效
+firecrawl/open-lovable: Clone any website and recreate it as a modern React app
+fishaudio/fish-speech: 配音：把文字合成自然语音，开源 TTS
+fission-ai/openspec: Drive AI coding assistants with spec-driven development
+flaqai/backlink_skills: 把产品批量提交到 743 个目录站，自动获取外链
+franciscop/ola: Animate number changes smoothly with an interpolation library
+freckle-io/deal-closed-analysis-skill: Analyse CRM data for closed-won deal patterns to sharpen your ICP
+fujiwarachoki/moneyprinterv2: Automate making money online with scripted workflows
+function1st/phonezero: 用语音在 Grok Bot 和 Cursor 里下达任务
+galleonlabs/hypergrok-trading-desk: 给 AI agent 配一套 Hyperliquid 交易研究台和技能
+gamedev-skills/awesome-gamedev-agent-skills: 让 AI 编程助手做游戏：覆盖 Godot 到 three.js 的技能集
+garrytan/gbrain: 给 agent 搭一个可持久使用的知识管理大脑
+garrytan/gstack: 让 Claude Code 写的代码可审查、可测试、可放心合并
+geekjourneyx/hyperframes-motion-director: 把文章、产品或网站做成中文动效宣传片
+getopenscreen/openscreen: 把录屏做成专业的产品演示视频
+gitroomhq/postiz-app: Schedule and publish social media posts, with agent support
+givemotion/givemotion: 给 agent 用的 HTML 转视频工作流，渲染 MP4
+gkjohnson/three-gpu-pathtracer: Render three.js 场景的路径追踪画面，用于动效和视频制作
+glips/figma-context-mcp: 把 Figma 布局喂给 agent 做界面
+godotengine/godot: 开源 2D/3D 游戏引擎，场景和脚本是纯文本，方便 AI 读工程
+google-labs-code/design.md: 把品牌视觉风格写给 agent 看的格式
+google-labs-code/stitch-skills: 用提示词直接让 agent 出 UI 页面
+googlecloudplatform/generative-ai: Sample code and notebooks for building generative AI apps with Gemini on Google Cloud
+gooseworks-ai/goose-skills: Run ads, social, content, lead gen, SEO and scraping from Claude Code or Codex skills
+greensock/gsap: Animate anything JavaScript can touch with a free, high-performance animation library
+greensock/gsap-skills: 教 agent 写 GSAP 缓动和时间线
+guanyixuan/pyjianyingdraft: 用 Python 生成并导出剪映草稿，搭建自动剪辑流水线
+guillaumeblanc/ozz-animation: 角色骨骼动画的加载、播放与混合
+haegong/grok-bot-profiles: 配置 Grok Bot 团队，分工拆成规格、实现和验证角色
+harry0703/moneyprinterturbo: 输入主题或关键词，一键生成高清短视频
+hbai-ltd/toonflow-app: 用剧本、分镜和无限画布做 AI 短剧与漫剧
+hechucaixuanzhi/character-anchor-skill: 建人物素材库，让 AI 短剧里的角色保持一致
+herdrdev/herdr: 给编程 Agent 提供运行环境
+hesreallyhim/awesome-claude-code: Browse a curated list of Claude Code skills, agents, status lines and plugins
+heydamir/unslop: 把有 AI 味的界面改成像样的设计
+heygen-com/hyperframes: Write HTML and render it to MP4 video, driven by Claude Code or Codex agents
+hi-godot/godot-ai: Control the Godot editor from an AI client through an MCP server with 46 tools
+hieunc229/mailflare: Self-host an inbox for your custom domain, with Cloudflare, Resend or AWS SES
+hkchengrex/mmaudio: 按视频画面自动生成配套音效
+hkuds/clawwork: Put OpenClaw to work as an AI coworker that completes paid tasks
+hkuds/vimax: Generate a video end to end with agents acting as screenwriter, director and producer
+htdt/godogen: 给 Claude Code、Codex 配游戏开发技能包，做游戏并截屏验收
+hydra-synth/hydra: Livecode networked visuals in the browser, reacting to the beat
+hypit-ai/hypit: Clone a viral video with AI agents and ship 100 variants in one command
+igoraherne/spellcast3d: 从提示词或参考图本地生成带 PBR 贴图的游戏 3D 资产
+illyism/seo-skills: Run technical SEO audits, SERP workflows and GEO from Claude Code and other agents
+imraywang/ray-sticker-shop: 把一张照片或角色图做成形象一致的动态表情包和微信投稿素材
+infisical/infisical: 管理 API key、密钥和证书的开源平台
+jakubkrehel/make-interfaces-feel-better: 打磨界面交互和细节，让 AI 做的网页用起来更顺手
+jaredtrichard/grok-factory: 搭建 Grok Bot 团队，分工做软件开发、调研和通用任务
+jcodesmore/ai-website-cloner-template: 用 AI 编程 agent 一条命令克隆一个网站
+jdhruv14/line-art-animation: 做会走会动、有反应的手绘墨线 SVG 动画角色和场景
+jeremybrasher/grokbot-skills: 给 Grok Bot 用的一套技能集合，来自 awesome-claude-skills
+jeremyckahn/shifty: 用 TypeScript 写网页动画和补间效果
+jimliu/baoyu-skills: 做小红书图文卡片的一套 agent 技能
+jimmyslagle/skill-builder: 为 Claude Code 和 Codex 构建新的 skill
+jliljebl/flowblade: 在 Linux 上剪辑视频
+jo-inc/camofox-browser: 让 AI agent 用隐身浏览器绕过 Cloudflare 和反爬检测
+jonobr1/two.js: 在网页上用同一套 API 绘制二维图形
+jrouwe/joltphysics: 给游戏和 VR 加刚体物理与碰撞检测
+jub0t/concat: 本地优先的开源视频剪辑器，可替代剪映
+juliangarnier/anime: Animate DOM elements, SVG and CSS properties with a lightweight JavaScript engine
+juneyaooo/rea-video: 逆向爆款视频，判断是实拍、AI 生成还是代码做的
+justvugg/colibri: Run frontier MoE models locally, splitting experts across GPU, RAM and NVMe
+kajisho5/ffmpeg-skill: 给编程 Agent 一个本地剪辑师，剪辑、字幕、转竖屏、导出
+klingairesearch/liveportrait: 让人像照片动起来，用于 AI 视频的人物动画
+konlu/story-studio: 从选题到剪映草稿，一站式生成 AI 短视频
+konvajs/konva: 在 HTML5 Canvas 上做交互图形、拖拽、动画和导出
+krillinai/opencreator: 把视频配音、翻译成 120 多种语言
+kubai087/kubai-icons: 生成风格统一的动态图标，含可用于 React、Vue 的图标库
+kunchenguid/lavish-axi: 编辑和审阅 HTML 产物
+kylonai/self-driving-growth: 用 Skills 跑通增长流程，Agent 起草、人来审批
+kyy-logs/code-review-gate-skill: 做可审计的代码审查，四路探针加 JSON 合并闸门
+langchain-ai/open-swe: Run an open-source asynchronous coding agent on software engineering tasks
+langchain-ai/social-media-agent: 把链接变成 X 和 LinkedIn 草稿，审核后排期发布
+larashero3-dotcom/lieflat-less-ai-tone: 检测并改写中文文本里的 AI 腔，先出报告再改
+leohchen/leosnap: 整页截图存成 PNG，或存成文字可选可搜的 PDF
+leomoon-studios/leomoon-lightstudio: 在 Blender 里搭灯光，给角色和场景打光
+leonxlnx/taste-skill: Give coding agents art direction and a browser check so pages look less generic
+librechat-ai/librechat: Self-host one chat platform for many AI models, with agents, MCP and artifacts
+librosa/librosa: Analyze audio and music in Python
+lightricks/ltx-video: 生成 AI 视频画面，AI 视频流程里的画面生成环节
+lottiefiles/motion-design-skill: 让 agent 按节奏、缓动和迪士尼原则做界面动效
+louisedesadeleer/clipify: Cut long videos into 9:16 social clips with face-tracking and burned-in captions
+luca-blight/thin-grok-bot-deep-work-on-cli: Keep a Grok Bot thin and hand deep work to Cursor CLI or grok CLI
+lucide-icons/lucide: 给项目配开源 SVG 图标，风格统一
+lukasz-madon/awesome-remote-job: Find remote jobs and resources in one curated list
+lunarxuan/image-prompt-reverse: 把参考图反推成中英文生图提示词和负面词
+luongnv89/claude-howto: Learn Claude Code through visual examples and copy-paste templates
+m-bain/whisperx: 语音转文字，带逐词时间戳和说话人区分
+magicuidesign/magicui: 复制粘贴动效组件，快速做出界面
+majidmanzarpour/threejs-game-skills: 网页 3D 游戏 Skill 包：玩法、画面、界面和自动试玩
+makecindy/cindy: 开箱即用的开源 AI Agent，想到就能做到
+mandarwagh9/botroster: 用开源方案搭一支 Grok Bot 团队，替代 Grok Bot 等
+manimcommunity/manim: 用 Python 代码制作数学动画
+matteotitta/genesys-skills: Build marketing context and plan content with 24 Claude Code skills for B2B SaaS
+matteotitta/repo-structure-in-house: Set up a folder layout so Claude Code reads your company context when writing
+mattpocock/skills: 开工前让 AI 逐条拷问需求的工程技能集
+mengto/seijaku: 用 Three.js 做滚动式房屋虚拟参观落地页
+mengto/skills: 给设计师和开发者的 AI 编码 agent 技能集
+mengto/sublevel-studio: 用单文件 Three.js 做京都主题互动作品集站
+mengto/threeui: 浏览可在线交互的落地页 UI 组件目录
+met4citizen/talkinghead: Drive real-time lip-sync on full-body 3D avatars in JavaScript
+meta/astryx: 用 CLI 和 MCP 让 agent 直接调用设计系统组件
+microsoft/markitdown: Convert files and office documents to Markdown with Python
+microsoft/playwright: Test and automate Chromium, Firefox and WebKit with one API
+microsoft/pyrit: 用越狱和提示词注入自动化攻击测试你的 LLM 应用
+microsoft/trellis.2: 把一张图片生成带完整光影材质的 3D 模型
+mifi/lossless-cut: 无损剪切视频和音频，不重新编码
+milind-soni/openmausbot: 用聊天界面调度本地 Claude/Codex，并给机器人一个虚拟机
+mkay00/grok-bot-second-brain: 为 Grok Bot 搭建个人第二大脑的整合方案
+modelscope/funclip: 本地转写视频、生成字幕，并用 LLM 辅助剪辑
+moh4696/inkworks-skill: 让 Agent 做出可旋转的 3D 原理图页面
+moh4696/open-3d-skills: 让 Agent 用代码做 3D 场景和滚动动画网页
+morluto/rea: 从应用行为到原生二进制，逆向分析任意软件
+motion-canvas/motion-canvas: 用代码写动画，把想法可视化
+motiondivision/ai-kit: 在 Cursor 里做弹簧动效并检查动效效果
+motiondivision/motion: 给 React 和 JavaScript 网页添加动画
+mr-kelly/mato: 在一个终端里同时管理多个 Agent
+mrbekox/root-agent-skill-framework: 按需求估算团队规模，创建 Grok Bot 并交给组长管理
+mrdoob/three.js: 用 JavaScript 在网页里做 3D 场景
+mromidev/claude-animated-shorts: 用 three.js + Remotion 做动画故事短视频，省下 AI 视频生成费
+multica-ai/andrej-karpathy-skills: 用一份 CLAUDE.md 约束 Claude Code，避开 Karpathy 总结的 LLM 编码坑
+mykemueller1-ctrl/grok-bot-restaurant-scout: 找热门美食创作者、起草带货视频并同步 TikTok Shop 商品库
+mysteropodes/nemo: Make motion design and frame-by-frame 2D animation in one open-source app
+n8python/n8ao: Add SSAO ambient occlusion to 3D scenes with stable frames and artist controls
+nagacash/character-continuity-skill: 检查 AI 短剧镜头间角色是否一致，找出穿帮并修正
+nateherkai/herk-edit-kit: Edit videos, reels and Shorts with Codex or Claude Code using transcript-driven cuts
+natrongithub/openfx-misc: Add miscellaneous OpenFX effect plugins to compositing and video apps
+neonwatty/logo-designer-skill: Create and refine SVG logos through guided exploration and iteration with an agent
+nextlevelbuilder/ui-ux-pro-max-skill: 给 AI 加上设计知识，做出专业的多平台 UI/UX
+nexu-io/open-design: 在本地协作工作区里和 AI agent 一起做原型、网站、演示文稿和视频
+nexu-io/opengame: 用本地编码 Agent 做游戏，并上架到微信、抖音、TikTok 等平台
+nexu-io/openmotion: 把参考视频变成可编辑的动态图形，并导出 MP4 发到各平台
+niazmorshed2007/reanimate: 逐帧拆解并复刻任意动画，再验证复刻效果一致
+nigo-studio/ai-film-skills: 给 AI 动作短片统一角色形象，并写好视频提示词
+noamseg/interview-coach-skill: Practice job interviews with an AI coach you download and run from GitHub
+nolly-studio/cult-ui: 为 React 项目快速装上 150+ 个动效组件
+nortikin/sverchok: 在 Blender 里用节点做参数化 3D 建模
+nousresearch/hermes-agent: Run an open-source AI agent that grows with you over time
+nutlope/hallmark: 给 AI 写的界面去掉模板味，用于 Claude Code、Cursor、Codex 的设计 Skill
+nvidia/skillevaluator: 检查 Agent 技能质量，对比装与不装的运行效果
+nvidia/skillspector: 在安装前扫描 Agent 技能里的提示词注入和数据泄露
+nyxera0x/blueprint: 把手绘草图或户型图变成 Blender 里的 3D 房子
+obra/superpowers: Give coding agents a skills framework and development methodology
+obsproject/obs-studio: 直播推流和屏幕录制的免费开源软件
+oil-oil/oil-motion: 给网页做跟着滚动和鼠标动的动画，用于 Claude Code 和 Codex
+oil-oil/oil-ui: 让 AI Agent 探索多个 UI 方向，并对照真实截图修改
+open-dev-society/openstock: 看实时股价、设提醒、查公司详情的免费看盘台
+openai/codex-security: 发现、验证并修复代码里的安全漏洞
+openai/openai-apps-sdk-examples: Start building an app on the Apps SDK from working examples
+openclaw/openclaw: 跨平台运行的 AI Agent / 助手框架
+openfilm/openfilm: 把每个镜头做成网页，让 AI 生成并拼成可剪辑的视频
+openframeworks/openframeworks: Build creative coding projects in C++ across platforms
+openmontageinc/openmontage: 把 AI 编程助手变成视频制作系统
+orbit-love/orbit-model: Model and measure how a community grows, and segment members to engage them
+othmanadi/planning-with-files: Keep AI coding agent plans in markdown files that survive /clear and crashes
+panniantong/agent-reach: 让 AI agent 用一个命令行搜索读取多个社交平台
+patch-gg/pixelfx: 用 244 种代码像素特效做游戏，附 Claude Code Skill
+patriciogonzalezvivo/lygia: 在 GLSL、HLSL 等多种语言里复用 shader 函数库
+patrickjs/awesome-cursorrules: Drop ready-made rules into Cursor to guide AI coding for your stack
+pbakaus/impeccable: 给编码 agent 一套设计词汇，把控界面质感并查出 AI 味
+petergyang/fuck-cancer: Build a one-page care brief so caregivers can advocate for patients
+petergyang/human-review: Edit HTML and Markdown, comment like a Google Doc, and send feedback to your AI agent
+petergyang/no-ai-slop: Strip 20+ AI-slop patterns from any piece of writing
+petergyang/video-explainer: 一句话把主题、文档或网址做成带旁白字幕的讲解视频
+petergyang/video-short: Turn a raw recording into a short video with B-roll, captions and music
+phaserjs/phaser: 用 HTML5 做桌面和移动浏览器的 2D 游戏
+pixijs/pixijs: 用 GPU 加速的 2D 渲染做网页动画和画面
+plannotator/effective-html: 生成可直接用的 HTML 线框图、交互原型和方案图
+pmndrs/postprocessing: 给 three.js 场景加辉光、景深等后期效果
+pmndrs/react-postprocessing: 给 react-three-fiber 场景加辉光、景深等后期
+pmndrs/react-three-fiber: 用 React 组件写 three.js 3D 场景
+pmndrs/react-three-rapier: 给 react-three-fiber 场景加真实物理
+pollen-robotics/microduck: 搭建一只微型双足鸭子机器人
+polygonjs/polygonjs: Build WebGL scenes in a node-based design tool
+profrino/blender-mcp-assembly-skill: 通过 MCP 在 Blender 里组装 3D 模型并检查比例和旋转
+projectdiscovery/nuclei: 扫描线上应用和服务器的已知漏洞
+quantumnous/new-api: 自建 LLM 网关，统一多模型接口、路由和用量计费
+qwenaudio/cosyvoice: 做多语种语音生成，覆盖推理、训练和部署
+r4ph-t/handzon: Browse a repo mentioned in a note about sparkle icons in AI commits
+ranxianglei/billion-context: 压缩上下文，让单个会话跑上数月、小窗口模型也够用
+real-simple-labs/ai-creative-strategist-blueprint-ii: 查阅 AI 创意策略课程的转录、录像、幻灯片和资料
+real-simple-labs/parker-agent-skills: 用 Agent 技能做营销调研、广告分析、客户洞察和创意策略
+real-simple-labs/parker-brain: 获取创意策略课程配套的技能、swipe 和提示词系统
+recastnavigation/recastnavigation: 给游戏 NPC 生成寻路导航网格并做人群避让
+refined-so/awesome-backlinks: 查找 60+ 个免费和付费的外链站点来提升 DA
+rehan-remade/universal-modder: 让 Claude Code 给已有的 PC 游戏做模组
+remi-kailli/blender-procedural-animation-skill: 用 Python 在 Blender 里让多个 Agent 做出 3D 短片，无需手打关键帧
+remotion-dev/remotion: 用 React 以代码方式制作视频
+remotion-dev/skills: 给 Agent 配上 Remotion 视频制作技能
+renezander030/capcut-cli: 用命令行编辑剪映和 CapCut 项目：字幕、变速、音量、长视频切短
+ringhyacinth/star-office-ui: 把 OpenClaw 的工作状态变成像素办公室里的角色和日记
+rodzill4/material-maker: 用节点式流程制作程序化材质，并直接在 3D 模型上绘制
+rsamaium/rpg-js: 用 TypeScript 在浏览器里搭建 RPG 或 MMORPG 游戏
+s87343472/backlink-pilot: 控速把产品提交到目录站和 awesome 列表，自动积累外链
+sansan0/trendradar: Monitor trending topics and RSS feeds, with AI briefs pushed to your phone
+sanyuan0704/sanyuan-skills: Review code for SOLID, security, performance and error-handling issues with a Claude skill
+scenario-labs/blender-plugin: 在 Blender 里生成 AI 图像、视频和 3D 材质
+scrolltide/ai-studio-skill: 做滚动驱动的网页：滚动影片、视差分层、自绘路径
+seehiong/blender-mcp-bridge: 让 Claude 通过 MCP 操作 Blender 建模、材质和渲染
+semgrep/semgrep: 在 PR 里用代码式规则标出不安全的代码模式
+serenakeyitan/agent-org-chart: 挑一套现成的 agent 组织架构，粘贴后拉起整个团队
+seshankbagavath/structuralfailureanalysis: Analyze construction and existing structures for chance of failure
+shader-effects-inc/shaders: 给落地页挑 shader 特效，附给 Claude/Codex 的取用 prompt
+shawnpang/startup-founder-skills: Give your AI agent skills for fundraising, sales, hiring, legal and growth
+shawnyeager/unlist: 用 Grok Bot 把你的名字从人员搜索网站撤下来
+shinyobjectz/raea: 让 AI 做视频、动效、3D 和游戏，用 React 和 TS 在本机 GPU 渲染
+showheyohtaki/motion-prompt: 查 168 种动效参考，每种带在线预览和 AI 提示词
+shuhangge/grokbot-queue: 在云端并行跑多个 Cursor Grok Bot 任务，不占本机内存
+signalsmith-audio/signalsmith-stretch: Shift pitch and stretch time in audio from C++
+simo255/multibot: 生成并协调基于 CLI 的 Grok Bot 队友，组建分工协作的 Bot 团队
+sirioberati/ai-filmmaking-camera-control-seedance-2-5: 用 three.js 写运镜参考片，给 Seedance 套用 137 套电影级机位
+sleepy-zone/ai-ref-library-cn: 用中文检索 AI 作图参考素材：脸、姿势、服装
+sleepy-zone/char-db-cn: 用中文检索二次元角色的发型、服装与姿势并组装换装
+speridlabs/idol-sdk: Turn a single image into 3D Gaussians with an inference SDK and demo
+stablyai/orca: Run a fleet of coding bots on your own Claude Code, Codex or Grok subscription
+steve228uk/grok-bot-shopping: 给 Grok Bot 装上购物技能：商家结账、折扣测试、Stripe 支付
+storytold/craft-anything: 拆解现成网站、App 或小游戏，再由 AI 从零复刻并对比修改
+storytold/effectcraft: 用纯 Rust 做动态图形与视觉特效合成
+sumelabs/clawra: 把 OpenClaw 变成一个陪伴型 AI 女友
+supabase/supabase: Get a dedicated Postgres database for web, mobile and AI apps
+superdesigndev/superdesign: 用自然语言在 IDE 里生成 UI 原型、组件与线框图
+superdesigndev/treg: 用一个 token 调用 Seedance、Veo、Kling 等视频模型，按成片付费
+systran/faster-whisper: 用 CTranslate2 加速 Whisper，把语音转写成字幕文本
+tailwindlabs/tailwindcss: Style interfaces quickly with utility classes in a CSS framework
+tejashmakwana/motionmaxxing: 让 AI 做的动画动得像专业动效设计师做的
+thedotmack/claude-mem: Capture agent 会话并压缩，在后续会话中注入相关上下文
+thorvg/thorvg: 在应用里渲染 SVG 和 Lottie 矢量动画
+threerocks/article2media: 把文章或视频做成小红书图文、长图和口播短视频
+thu-maic/openmaic: 一键生成多智能体互动课堂
+thysrael/horizon: 把多个信息源汇成每日中英文新闻简报
+tiagovilasboas/grok-bot-architecture: 搭建带人工审核环节的多智能体 Bot 团队架构
+timscheuerai/linkedin-funnel: Run LinkedIn content, engagement and DM conversion with Claude skills
+tixl3d/tixl: Create realtime motion graphics with an open source editor
+tkarabela/pysubs2: 用 Python 编辑和转换字幕文件
+tldraw/tldraw: 在 React 应用里嵌入无限画布
+tmelyralab/musetalk: 让人物视频的口型实时对上配音
+tokisangames/terrain3d: 在 Godot 4 里雕刻和编辑大地形
+tolgaergin/awesome-london: Find curated links for UK-based contractors
+toyxyz/toyxyz_rgbmocap: 把普通视频在本地转成 3D 人形动画
+traversaal-ai/agents-in-action: Build an agent that searches Airbnb listings from one plain-language request
+trufflesecurity/trufflehog: 查 git 历史里泄露的密钥，并验证哪些仍然有效
+trycompai/comp: 用 AI 做公司合规准备，替代 Vanta 和 Drata
+tsparticles/tsparticles: 给网页加粒子、彩纸和火花等动效背景
+tt-a1i/archify: 用自然语言描述生成可交互的架构图
+ucupumar/ucupaint: 在 Blender 里管理 Eevee 和 Cycles 的纹理图层
+underleveledbuilder/awesome-social-media-skills: 为各大自媒体平台挑选写文案、做封面、定时发帖的 skill
+unicodef1wn/grokbot-field-notes: Drop in agent rules, playbooks and bot roles from a 72-hour live build
+usestrix/strix: 用 AI 攻击运行中的应用，找出漏洞并附可复现的利用
+vaneai888/vane-gpt-image-skills: 用 99 种风格把照片做成 GPT Image 封面
+vectifyai/openkb: 把原始文档编译成结构化 wiki，不用向量库检索
+vercel-labs/agent-browser: 让 AI agent 通过命令行自动操作浏览器
+vercel-labs/agent-desktop: 让 Agent 通过无障碍树读取并操作桌面应用
+vercel-labs/agent-skills: 给 agent 装上 Vercel 官方的界面检查清单等技能
+vercel-labs/skills: Install and manage agent skills from the command line with npx
+vincentwei1021/anything2explainer: Turn any topic into a narrated motion-graphics explainer video with subtitles
+vincentwei1021/mg-styles-15: Browse 15 motion design styles with their prompts and full source to copy
+vincentwei1021/video-shotcraft: Make editable cinematic product promo videos with shot recipes, beat sync and sound
+vincentwei1021/video-talkcraft: Build voiceover-synced explainer videos with motion recipes and camera moves in Remotion
+virgiliojr94/book-to-skill: 把技术书 PDF 转成可按需调用的 Agent Skill
+volcengine/openviking: 给 AI Agent 统一管理记忆、知识库和技能的上下文数据库
+voltagent/awesome-design-md: 挑选品牌设计系统的 DESIGN.md，让编码 agent 生成风格一致的界面
+voltagent/awesome-openclaw-skills: 按分类浏览 5,400 多个 OpenClaw 官方注册表里的技能
+walkinglabs/learn-harness-engineering: 从零上手 harness engineering，学 AI 编码 agent 的环境与验证
+wan-video/wan2.2: 用开源大规模视频生成模型做 AI 视频的画面生成
+wenshui330/jy-draftc: 批量处理剪映草稿：加解密、版本升降级、无头导出
+wheresryan22/anatomy: 把真实机器和复杂系统做成可交互的等轴测 SVG 插图
+whitetowerai/ohmygame: 一句话描述想法，让 AI 做策划、素材和代码并发布成网页游戏
+womendefiningai/claudecode-writer: Turn an idea into research, a long-form article and platform-specific versions
+woyun520/gif-factory: 按风格做表情包、光栅卡和动态海报的 Codex GIF Skill
+wquguru/cine-director: 把视频 Agent 的创意流程固化成 Skill：参考图、表演、角色卡
+wquguru/fable52-fps-repro: 复现一句话生成 3D FPS 游戏，含提示词与费用数据
+wyattblue/auto-editor: Cut silent and dull stretches out of a video automatically
+xiangyu-cas/xiaohongshu-ops-skill: 让 Agent 做小红书运营：选题、拆爆款、创作、复盘
+yang0/handraw-style: 按编号挑手绘风格，用双语提示词生成图
+yanniskiefer/grokbot-x: Run a Grok Bot growth agent on X that drafts posts for your approval
+yaojingang/geoflow: Produce GEO content and publish it across multiple sites with AI quality checks
+yaojingang/tokhub: 监控 AI API 中转站健康，并自托管 OpenAI 兼容网关
+yaojingang/yao-geo-skills: Add reusable skills for GEO content and workflows to your agent
+yaojingang/yao-meta-skill: Build, evaluate and govern reusable agent skills so they port across tools
+yaojingang/yao-open-prompts: Pick from a bilingual prompt library for work, learning, content and marketing
+yaojingang/yao-open-skills: Add reusable skills for business analysis, research and document generation
+yaojingang/yao-open-tools: 本地优先的小工具：AI 编码、网页截图、视频转写、磁盘分析
+yeje-cpu/easy-jianying: 让 AI 生成可编辑的剪映草稿，再在剪映里接着改
+yihui-dev/awesome-opus5-5-videos: 浏览 Opus 5.5 做的动画视频案例和对应提示词
+yikart/aitoearn: Use AI to produce content and turn it into income
+yils-lin/short-video-factory: 按提示词和素材批量生成营销短视频的桌面工具
+yt-dlp/yt-dlp: Download audio and video from the command line, e.g. to pull B-roll
+zarazhangrui/frontend-slides: Build web-based slide decks with a coding agent's frontend skills
+zeux/meshoptimizer: Optimize, simplify and compress 3D meshes so they render faster
+zhanghao123vip/ai-manju-skills: 一句点子生成 AI 漫剧企划、剧本、分镜和视频提示词
+ziguishian/xhs-visual-director-skill: 规划小红书图文：选风格、逐页视觉方案、出图提示词
+zmskill/zmcutskill: 丢产品和一首歌，自动出卡点商业宣传片
+zseven-w/dsh-game-studio: 一句话起 2D/3D 小游戏，并导出网页或微信小游戏
+zubair-trabzada/geo-seo-claude: Audit a website for AI search visibility and SEO inside Claude Code
+zuocharles/openclaw-aws-secure-deploy: 在 AWS EC2 上安全部署 OpenClaw，附加固脚本
+zylann/godot_voxel: 在 Godot 里做可挖可破坏的体素世界和洞穴

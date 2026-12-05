@@ -1,0 +1,43 @@
+#!/bin/bash
+# Daily catalog update: vault -> data/ -> dist/ -> live site.
+#   scripts/update.sh          rebuild locally, no deploy
+#   scripts/update.sh --push   also deploy to Cloudflare and commit (and push, if a remote exists)
+# Reads BEIBRAIN_VAULT (required) and GITHUB_TOKEN (optional: falls back to `gh auth token`). Never writes .env.
+set -uo pipefail
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+[ -f .env ] && set -a && . ./.env && set +a
+PUSH=0; [ "${1:-}" = "--push" ] && PUSH=1
+TODAY=$(TZ=America/Los_Angeles date +%F)
+log() { printf '[%s] %s\n' "$(date '+%H:%M:%S')" "$*"; }
+fail() {
+  log "FAILED: $*"
+  node -e "require('fs').writeFileSync('data/last-run.json', JSON.stringify({ran_at:new Date().toISOString(),ok:false,error:process.argv[1],repo_count:null,git_sha:null},null,2)+'\n')" "$*"
+  exit 1
+}
+
+[ -n "${BEIBRAIN_VAULT:-}" ] || fail "BEIBRAIN_VAULT is not set"
+[ -d "$BEIBRAIN_VAULT" ] || fail "vault not found at $BEIBRAIN_VAULT"
+
+log "parse";   node scripts/parse-vault.mjs        || fail "parser"
+log "enrich";  node scripts/enrich-github.mjs      || fail "GitHub enrich"
+log "rows";    node scripts/assign-rows.mjs        || fail "rows"
+if command -v claude >/dev/null 2>&1; then
+  log "one-liners (new repos only)"; node scripts/generate-oneliners.mjs || log "one-liner generator failed; falling back to descriptions"
+fi
+log "build";   node scripts/build.mjs              || fail "build"
+log "test";    npm test --silent >/dev/null 2>&1   || fail "tests"
+
+COUNT=$(node -e "console.log(require('./dist/repos.json').counts.total)")
+if [ $PUSH = 1 ]; then
+  log "deploy"; npx --yes wrangler deploy >/dev/null 2>&1 || fail "wrangler deploy"
+  git add data scripts site worker test plugin .claude-plugin package.json package-lock.json wrangler.jsonc README.md .gitignore 2>/dev/null
+  git diff --cached --quiet || git commit -qm "chore: daily catalog $TODAY"
+  if git remote get-url origin >/dev/null 2>&1; then
+    for i in 1 2 3 4; do git push -q origin main && break; sleep $((i * 5)); done
+  fi
+fi
+SHA=$(git rev-parse --short HEAD 2>/dev/null || echo null)
+node -e "require('fs').writeFileSync('data/last-run.json', JSON.stringify({ran_at:new Date().toISOString(),ok:true,repo_count:+process.argv[1],git_sha:process.argv[2],deployed:process.argv[3]==='1'},null,2)+'\n')" "$COUNT" "$SHA" "$PUSH"
+[ $PUSH = 1 ] && git add data/last-run.json && git commit -qm "chore: last run $TODAY" 2>/dev/null
+log "done: $COUNT repos"

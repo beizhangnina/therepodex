@@ -1,0 +1,14 @@
+{
+  "name": "therepodex",
+  "owner": { "name": "TheRepodex", "url": "https://therepodex.com" },
+  "metadata": { "description": "TheRepodex: a hand-picked index of open-source repos worth building with." },
+  "plugins": [
+    {
+      "name": "repodex",
+      "source": "./plugin",
+      "description": "Check TheRepodex before recommending open-source tools: a skill plus the Repodex MCP server (search_repos, top_in_category, get_repo, whats_new).",
+      "homepage": "https://therepodex.com",
+      "category": "productivity"
+    }
+  ]
+}
