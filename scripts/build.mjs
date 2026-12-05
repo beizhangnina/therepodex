@@ -100,7 +100,7 @@ export async function build({ now = Date.now() } = {}) {
   await cp(join(SRC, 'skill/SKILL.md'), join(ROOT, 'plugin/skills/repodex/SKILL.md')); // plugin ships the same skill
   await writeFile(join(DIST, 'assets/data.js'), dataJS);
   const V = createHash('sha256').update(dataJS + (await readFile(join(SRC, 'assets/app.js'))) + (await readFile(join(SRC, 'assets/styles.css'))) + (await readFile(join(SRC, 'assets/card.js')))).digest('hex').slice(0, 10);
-  const sourceLink = ''; // add once the public repo exists
+  const sourceLink = '<li><a href="https://github.com/beizhangnina/therepodex">Source on GitHub</a></li>\n';
   const fill = (tpl, map) => tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in map ? map[k] : `{{${k}}}`));
   const words = (n) => (n === 1 ? 'repo' : 'repos');
 
