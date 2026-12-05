@@ -3,10 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{{CAT}} repos worth building with — TheRepodex</title>
-  <meta name="description" content="{{DESC}}" />
-  <link rel="canonical" href="https://therepodex.com/{{SLUG}}/" />
-  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+{{HEAD}}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..640;1,9..144,380..640&family=Geist:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap" />
@@ -44,6 +41,7 @@
         <p class="cat-pos" id="cat-pos">{{POS}}</p>
         <h1 class="cat-title" id="cat-title">{{CAT}}</h1>
         {{SUB}}
+        <p class="cat-intro">{{INTRO}}</p>
       </div>
       <p class="cat-count-lg" id="cat-count"><span class="num">{{N}}</span>{{REPOS_WORD}}</p>
     </div>
@@ -81,6 +79,7 @@
       <ul class="foot-links">
         {{SOURCE_LINK}}        <li><a href="/repos.json"><span class="num">/repos.json</span></a></li>
         <li><a href="/llms.txt"><span class="num">/llms.txt</span></a></li>
+        <li><a href="/privacy">Privacy</a></li>
       </ul>
     </div>
   </footer>

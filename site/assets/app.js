@@ -29,14 +29,47 @@
   }
   function searchCard(r) { return C.card(r, { catName: CAT[r.cat].name }); }
 
+  /* ---------- analytics events (GA4; no PII) ---------- */
+  function track(name, params) {
+    if (typeof window.gtag === "function") window.gtag("event", name, params);
+  }
+  var BY_ID = {};
+  D.repos.forEach(function (r) { BY_ID[(r.owner + "/" + r.name).toLowerCase()] = r; });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href");
+    var m = /^https:\/\/github\.com\/([^\/?#]+\/[^\/?#]+)/.exec(href);
+    if (m) {
+      var r = BY_ID[m[1].toLowerCase()];
+      if (r) track("github_click", { repo: r.owner + "/" + r.name, category: CAT[r.cat].name, row: r.row || "catalog" });
+      return;
+    }
+    var path = href.replace(/^https:\/\/therepodex\.com/, "");
+    var target = { "/mcp": "mcp", "/llms.txt": "llms", "/llms-full.txt": "llms", "/repos.json": "repos_json" }[path];
+    if (target) track("agent_link_click", { target: target });
+  }, true);
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".copy-btn[data-key]");
+    if (b) track("agent_link_click", { target: "mcp" }); // the install command connects the MCP server
+  }, true);
+  var lastTerm = "", searchTimer = 0;
+  function trackSearch(term, now) {
+    clearTimeout(searchTimer);
+    if (term.length < 2 || term === lastTerm) return;
+    var send = function () { lastTerm = term; track("search", { search_term: term }); };
+    if (now) send(); else searchTimer = setTimeout(send, 1500); // live search has no submit: count a pause in typing
+  }
+
   /* ---------- shared search wiring ---------- */
   function wireSearch(input, clearBtn, onChange) {
     function sync() {
       clearBtn.hidden = !input.value;
       onChange(input.value.trim());
     }
-    input.addEventListener("input", sync);
+    input.addEventListener("input", function () { sync(); trackSearch(input.value.trim(), false); });
     input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") trackSearch(input.value.trim(), true);
       if (e.key === "Escape") {
         if (input.value) { input.value = ""; sync(); } else { input.blur(); }
       }

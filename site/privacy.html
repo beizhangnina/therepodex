@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+{{HEAD}}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..640;1,9..144,380..640&family=Geist:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/assets/styles.css?v={{V}}" />
+</head>
+<body data-page="privacy">
+  <header class="page">
+    <div class="topbar">
+      <a class="back" href="/" aria-label="Back to all categories">
+        <span class="arrow" aria-hidden="true">←</span>
+        <span class="wordmark"><span class="the">The</span>Repodex</span>
+      </a>
+      <div class="topbar-tools">
+        <a class="agent-link" href="/#agents">For agents</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="cat-head">
+      <div>
+        <h1 class="cat-title">Privacy</h1>
+        <p class="cat-sub-lg">Last updated {{UPDATED}}</p>
+      </div>
+    </div>
+
+    <article class="prose">
+      <p>TheRepodex is a public, read-only catalog of open-source GitHub repos. It has no accounts, no sign-up, no API keys and nothing to buy. This page covers the website at therepodex.com, the search API at <span class="num">/api/search</span>, the files at <span class="num">/repos.json</span> and <span class="num">/llms.txt</span>, and the remote MCP server at <span class="num">https://therepodex.com/mcp</span>.</p>
+
+      <h2>What we collect</h2>
+      <ul>
+        <li><strong>Website analytics.</strong> Pages load Google Analytics 4 and Cloudflare Web Analytics so we can see how many people visit and which pages they use. Google Analytics sets first-party cookies and receives your IP address, browser details and the pages you view; Cloudflare Web Analytics is cookieless. We also record a few anonymous events: which repo link you clicked, what you typed in the search box, and which agent link (MCP, <span class="num">llms.txt</span>, <span class="num">repos.json</span>) you used. We do not send names, emails or any account data, because there are none.</li>
+        <li><strong>Request logs.</strong> The site runs on Cloudflare Workers. Cloudflare processes each request, including your IP address, user agent and the URL requested, and keeps short-lived logs we use to debug errors.</li>
+        <li><strong>Rate limiting.</strong> The search API and MCP server allow 120 requests per minute per IP address. Your IP address is used as the counter key for that minute and is not stored by us beyond it.</li>
+        <li><strong>MCP and API queries.</strong> Search terms and tool arguments you send to <span class="num">/mcp</span> or <span class="num">/api/search</span> are answered from a static catalog. We do not store them in a database and do not tie them to a person; they may appear in the short-lived request logs above.</li>
+      </ul>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>We do not sell or rent personal data.</li>
+        <li>We do not share data with anyone except the services that host and measure the site: Cloudflare (hosting, logs, Web Analytics) and Google (Analytics).</li>
+        <li>We do not run advertising or ad tracking.</li>
+      </ul>
+
+      <h2>Retention</h2>
+      <p>Cloudflare request logs are kept for a few days. Google Analytics data is kept under the property's retention setting (the Google default). Rate-limit counters reset every minute.</p>
+
+      <h2>Your choices</h2>
+      <p>You can block cookies or analytics scripts in your browser and the site keeps working. Agents using the MCP server or API never load the analytics scripts.</p>
+
+      <h2>Contact</h2>
+      <p>Questions or requests: open an issue at <a href="https://github.com/beizhangnina/therepodex/issues">github.com/beizhangnina/therepodex</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="page">
+      <span>© 2026 TheRepodex</span>
+      <ul class="foot-links">
+        {{SOURCE_LINK}}        <li><a href="/repos.json"><span class="num">/repos.json</span></a></li>
+        <li><a href="/llms.txt"><span class="num">/llms.txt</span></a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

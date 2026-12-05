@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Build the static site into dist/: landing, five category pages, repos.json, llms.txt.
+// Build the static site into dist/: landing, five category pages, privacy, repos.json, llms.txt (+ llms-full.txt),
+// sitemap, robots, favicon/OG images and SEO head tags.
 // Retired repos are left out everywhere. Never reads the vault; only data/*.
 import { mkdir, readFile, writeFile, cp, rm } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -12,14 +13,62 @@ const SITE = 'https://therepodex.com';
 const SRC = join(ROOT, 'site');
 const DIST = join(ROOT, 'dist');
 const DAY = 86400000;
+const GA_ID = 'G-XJN5TYC12E';
+const CF_BEACON = '0ef7cd363ea04152ac3e91729a913ded';
+const INDEXNOW_KEY = 'ed2596b420ed43e29d8cb0e25ff0c138';
+const PRIVACY_UPDATED = '2026-12-05';
+// Files in site/ copied as-is to the web root.
+const STATIC_FILES = ['favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'icon.svg', 'icon-64.png', 'icon-128.png', 'icon-400.png', 'icon-512.png'];
 
 export const CAT_META = {
-  GTM: { slug: 'gtm', code: 'GTM', desc: 'Open-source repos for go-to-market work: SEO and GEO, outreach, ads, analytics and content ops.' },
-  Design: { slug: 'design', code: 'DSN', desc: 'Open-source repos for design work: UI kits, icons, type, design tools and agent design skills.' },
-  Build: { slug: 'build', code: 'BLD', desc: 'Open-source repos for building products: coding agents, skills, MCP servers and dev tooling.' },
-  Video: { slug: 'video', code: 'VID', sub: 'includes audio', desc: 'Open-source repos for video and audio: generation, editing, motion graphics, captions and music.' },
-  Game: { slug: 'game', code: 'GME', desc: 'Open-source repos for making games: engines, sprite and asset tools, and agent game builders.' },
+  GTM: { slug: 'gtm', code: 'GTM', desc: 'Open-source repos for go-to-market work: SEO and GEO, outreach, ads, analytics and content ops.',
+    title: 'GTM & SEO Skills and Repos for Builders | TheRepodex',
+    seo: 'Open-source GitHub repos for go-to-market: SEO and GEO skills, outreach, ads, analytics and content ops. Curated, with live stars and 30-day growth.' },
+  Design: { slug: 'design', code: 'DSN', desc: 'Open-source repos for design work: UI kits, icons, type, design tools and agent design skills.',
+    title: 'Design Skills, UI Kits & Tools on GitHub | TheRepodex',
+    seo: 'Open-source GitHub repos for design: UI kits, icons, type, design tools and Claude Code design skills. Curated, with live stars and 30-day growth.' },
+  Build: { slug: 'build', code: 'BLD', desc: 'Open-source repos for building products: coding agents, skills, MCP servers and dev tooling.',
+    title: 'Claude Code Skills, MCP Servers & Dev Tools | TheRepodex',
+    seo: 'Open-source GitHub repos for building products: Claude Code and Codex skills, MCP servers, coding agents and dev tooling. Curated and kept fresh.' },
+  Video: { slug: 'video', code: 'VID', sub: 'includes audio', desc: 'Open-source repos for video and audio: generation, editing, motion graphics, captions and music.',
+    title: 'Open-Source Video & Audio AI Repos | TheRepodex',
+    seo: 'Open-source GitHub repos for video and audio: generation, editing, motion graphics, captions and music. Curated, with live stars and 30-day growth.' },
+  Game: { slug: 'game', code: 'GME', desc: 'Open-source repos for making games: engines, sprite and asset tools, and agent game builders.',
+    title: 'Open-Source Game Dev Repos & Agents | TheRepodex',
+    seo: 'Open-source GitHub repos for making games: engines, sprite and asset tools, and agent game builders. Curated, with live stars and 30-day growth.' },
 };
+export const HOME_META = {
+  title: 'TheRepodex — Open-Source GitHub Repos for Builders',
+  seo: 'Hand-picked open-source GitHub repos for GTM, design, build, video and game work. Live stars, 30-day growth, and an MCP server for agents.',
+};
+
+export const hasCJK = (s) => /[\u3400-\u9fff]/.test(s || '');
+
+/** Shared <head> tags: title, description, canonical, robots, Open Graph, Twitter, icons, analytics, JSON-LD. */
+export function headTags({ title, desc, path, jsonld, extra = '' }) {
+  const url = SITE + path;
+  const t = escHTML(title), d = escHTML(desc), img = `${SITE}/og/default.png`;
+  // JSON-LD lives in a <script>; only "<" needs escaping there.
+  const ld = jsonld ? `\n  <script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : '';
+  return `  <title>${t}</title>
+  <meta name="description" content="${d}" />
+  <link rel="canonical" href="${url}" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+  <meta property="og:type" content="website" /><meta property="og:site_name" content="TheRepodex" />
+  <meta property="og:url" content="${url}" />
+  <meta property="og:title" content="${t}" /><meta property="og:description" content="${d}" />
+  <meta property="og:image" content="${img}" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="${t}" /><meta name="twitter:description" content="${d}" /><meta name="twitter:image" content="${img}" />
+  <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="llms-full.txt" />${extra}
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+  <script>
+  window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());gtag('config','${GA_ID}');
+  </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CF_BEACON}"}'></script>${ld}`;
+}
 
 const pad = (n, w) => String(n).padStart(w, '0');
 const escHTML = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -46,19 +95,26 @@ function assignCodes(live, existing) {
   return codes;
 }
 
+/** [line, source]: the first English line from override, generated, vault, GitHub description;
+    if none is English, the first line in any language. */
 export function oneLiner(r, overrides, generated) {
   const ov = Object.fromEntries(Object.entries(overrides.one_liners || {}).map(([k, v]) => [k.toLowerCase(), v]));
-  if (ov[r.id]) return [ov[r.id], 'override'];
-  if (generated[r.id]) return [generated[r.id], 'generated'];
-  if (r.vault_one_liner) return [r.vault_one_liner, 'vault'];
-  if (r.description) return [r.description, 'github'];
-  return [null, null];
+  const cands = [[ov[r.id], 'override'], [generated[r.id], 'generated'], [r.vault_one_liner, 'vault'], [r.description, 'github']]
+    .filter(([t]) => t && String(t).trim());
+  return cands.find(([t]) => !hasCJK(t)) || cands[0] || [null, null];
+}
+
+/** Chinese line for one_liner_zh: the archived generated line, else any Chinese candidate. */
+export function oneLinerZh(r, overrides, zhArchive) {
+  const ov = Object.fromEntries(Object.entries(overrides.one_liners || {}).map(([k, v]) => [k.toLowerCase(), v]));
+  return [zhArchive[r.id], ov[r.id], r.vault_one_liner, r.description].find((t) => hasCJK(t)) || null;
 }
 
 export async function build({ now = Date.now() } = {}) {
   const all = await readJSON(join(DATA, 'repos.generated.json'), []);
   const overrides = await loadOverrides();
   const generated = (await readYAML(join(DATA, 'one_liners.generated.yaml'), {})) || {};
+  const zhArchive = (await readYAML(join(DATA, 'one_liners_zh.yaml'), {})) || {};
   const live = all.filter((r) => r.row !== 'retired' && Number.isInteger(r.stars));
   const codes = assignCodes(live, (await readJSON(join(DATA, 'catalog-numbers.json'), {})) || {});
   await writeJSON(join(DATA, 'catalog-numbers.json'), Object.fromEntries(Object.entries(codes).sort()));
@@ -71,9 +127,10 @@ export async function build({ now = Date.now() } = {}) {
 
   const repos = live.map((r) => {
     const [line, src] = oneLiner(r, overrides, generated);
+    const zh = oneLinerZh(r, overrides, zhArchive);
     const age = r.created_at ? Math.max((now - Date.parse(r.created_at)) / DAY, 30) : 3650;
     const growth = Number.isInteger(r.star_delta_30d) ? r.star_delta_30d : null;
-    return { r, line, src, code: codes[r.id], growth, trend: growth ?? Math.round((r.stars / age) * 30) };
+    return { r, line, src, zh, en: line && !hasCJK(line) ? line : null, code: codes[r.id], growth, trend: growth ?? Math.round((r.stars / age) * 30) };
   });
 
   // ---- browser data (compact) ----
@@ -84,7 +141,7 @@ export async function build({ now = Date.now() } = {}) {
     repos: repos.map(({ r, line, code, growth, trend }) => ({
       cat: catId(r.category), owner: r.owner, name: r.name, stars: r.stars, growth, trend, code,
       ...(r.language ? { lang: r.language } : {}), ...(line ? { note: line } : {}),
-      ...(r.row === 'featured' ? { picked: true } : {}),
+      ...(r.row === 'featured' ? { picked: true } : {}), row: r.row,
       ...(r.tags?.length ? { tags: r.tags.filter((t) => !t.startsWith('also:')) } : {}),
     })),
     fieldNames: [],
@@ -97,12 +154,19 @@ export async function build({ now = Date.now() } = {}) {
   await cp(join(SRC, 'assets'), join(DIST, 'assets'), { recursive: true });
   await cp(join(SRC, 'skill'), join(DIST, 'skill'), { recursive: true });
   await cp(join(SRC, 'install.txt'), join(DIST, 'install.txt'));
+  for (const f of STATIC_FILES) await cp(join(SRC, f), join(DIST, f));
+  await cp(join(SRC, 'og'), join(DIST, 'og'), { recursive: true });
+  await cp(join(SRC, '.well-known'), join(DIST, '.well-known'), { recursive: true }).catch(() => {});
+  await writeFile(join(DIST, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY); // IndexNow key file: exactly the key
   await cp(join(SRC, 'skill/SKILL.md'), join(ROOT, 'plugin/skills/repodex/SKILL.md')); // plugin ships the same skill
   await writeFile(join(DIST, 'assets/data.js'), dataJS);
   const V = createHash('sha256').update(dataJS + (await readFile(join(SRC, 'assets/app.js'))) + (await readFile(join(SRC, 'assets/styles.css'))) + (await readFile(join(SRC, 'assets/card.js')))).digest('hex').slice(0, 10);
   const sourceLink = '<li><a href="https://github.com/beizhangnina/therepodex">Source on GitHub</a></li>\n';
   const fill = (tpl, map) => tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in map ? map[k] : `{{${k}}}`));
   const words = (n) => (n === 1 ? 'repo' : 'repos');
+  // Real change dates: the last day a repo joined the page (not "today" on every build).
+  const lastAdded = (list) => list.map((x) => firstSeen[x.r.id]).filter(Boolean).sort().at(-1) || today;
+  const longDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
   const Card = await loadCard();
   const toCard = (x) => ({ cat: catId(x.r.category), owner: x.r.owner, name: x.r.name, stars: x.r.stars, growth: x.growth, lang: x.r.language, note: x.line, picked: x.r.row === 'featured', code: x.code });
@@ -114,7 +178,14 @@ export async function build({ now = Date.now() } = {}) {
       + `<span class="cat-label"><span class="cat-name">${c}</span>${sub ? `<span class="cat-sub">${sub}</span>` : ''}</span>`
       + `<span class="cat-foot"><span class="cat-count"><span class="num">${n}</span>${words(n)}</span><span class="cat-go" aria-hidden="true">Open →</span></span></a></li>`;
   }).join('');
-  const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, CAT_TABS: tabs, SOURCE_LINK: sourceLink });
+  const homeLD = {
+    '@context': 'https://schema.org', '@type': 'WebSite', name: 'TheRepodex', url: `${SITE}/`,
+    description: 'A hand-picked index of open-source GitHub repos for builders and their agents.', inLanguage: 'en',
+    publisher: { '@type': 'Organization', name: 'TheRepodex', url: `${SITE}/`, logo: `${SITE}/icon-512.png`, sameAs: ['https://github.com/beizhangnina/therepodex'] },
+    potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' },
+  };
+  const HEAD_HOME = headTags({ title: HOME_META.title, desc: HOME_META.seo, path: '/', jsonld: homeLD });
+  const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink });
   await writeFile(join(DIST, 'index.html'), index);
 
   const catTpl = await readFile(join(SRC, 'category.html'), 'utf8');
@@ -122,8 +193,28 @@ export async function build({ now = Date.now() } = {}) {
     const inCat = repos.filter((x) => x.r.category === c);
     const featured = inCat.filter((x) => x.r.row === 'featured').sort((a, b) => a.r.featured_rank - b.r.featured_rank);
     const hot = inCat.slice().sort((a, b) => b.r.stars - a.r.stars || a.r.name.localeCompare(b.r.name));
+    const m = CAT_META[c], path = `/${catId(c)}/`;
+    const catLD = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'CollectionPage', name: m.title, url: SITE + path, description: m.seo, inLanguage: 'en',
+          dateModified: lastAdded(inCat), isPartOf: { '@type': 'WebSite', url: `${SITE}/` },
+          mainEntity: {
+            '@type': 'ItemList', numberOfItems: inCat.length,
+            itemListElement: [...featured, ...hot.filter((x) => x.r.row !== 'featured')].slice(0, 25)
+              .map((x, k) => ({ '@type': 'ListItem', position: k + 1, name: x.r.full_name, url: x.r.html_url, ...(x.en ? { description: x.en } : {}) })),
+          },
+        },
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'TheRepodex', item: `${SITE}/` },
+          { '@type': 'ListItem', position: 2, name: c, item: SITE + path },
+        ] },
+      ],
+    };
+    const intro = `${inCat.length} hand-picked ${m.desc.replace(/^Open-source repos/, 'open-source GitHub repos')} Stars refresh daily; last repo added ${longDate(lastAdded(inCat))}.`;
     const html = fill(catTpl, {
-      V, CAT: c, SLUG: catId(c), DESC: escHTML(CAT_META[c].desc), POS: `${pad(i + 1, 2)} / ${pad(CATEGORIES.length, 2)}`,
+      V, HEAD: headTags({ title: m.title, desc: m.seo, path, jsonld: catLD }), INTRO: escHTML(intro), CAT: c, SLUG: catId(c), DESC: escHTML(CAT_META[c].desc), POS: `${pad(i + 1, 2)} / ${pad(CATEGORIES.length, 2)}`,
       SUB: CAT_META[c].sub ? `<p class="cat-sub-lg" id="cat-sub">${CAT_META[c].sub}</p>` : '',
       N: String(inCat.length), REPOS_WORD: words(inCat.length),
       FEAT_HIDDEN: featured.length ? '' : ' hidden', ALL_NO: featured.length ? '02' : '01',
@@ -135,6 +226,13 @@ export async function build({ now = Date.now() } = {}) {
     await writeFile(join(DIST, catId(c), 'index.html'), html);
   }
 
+  // ---- privacy ----
+  const privacy = fill(await readFile(join(SRC, 'privacy.html'), 'utf8'), {
+    V, HEAD: headTags({ title: 'Privacy | TheRepodex', desc: 'What TheRepodex, its search API and its MCP server collect: no accounts, no cookies of our own, aggregate analytics and short-lived request logs.', path: '/privacy' }),
+    UPDATED: longDate(PRIVACY_UPDATED), SOURCE_LINK: sourceLink,
+  });
+  await writeFile(join(DIST, 'privacy.html'), privacy);
+
   // ---- repos.json ----
   const generatedAt = new Date(now).toISOString();
   const order = { featured: 0, rising: 1, hot: 2, catalog: 3 };
@@ -144,10 +242,10 @@ export async function build({ now = Date.now() } = {}) {
   const json = {
     version: 1, generated_at: generatedAt, site: SITE, categories: CATEGORIES,
     counts: { ...counts, total: repos.length },
-    repos: sorted.map(({ r, line, src, code }) => ({
+    repos: sorted.map(({ r, line, src, zh, en, code }) => ({
       id: r.full_name, name: r.name, owner: r.owner, url: r.html_url, category: r.category, catalog_no: code,
       tags: (r.tags || []).filter((t) => !t.startsWith('also:')),
-      one_liner: line, one_liner_source: src,
+      one_liner: line, one_liner_en: en, one_liner_zh: zh, one_liner_source: src,
       stars: r.stars, star_delta_30d: r.star_delta_30d ?? null, forks: r.forks, language: r.language, license: r.license,
       created_at: r.created_at, pushed_at: r.pushed_at, archived: r.archived, topics: r.topics, homepage: r.homepage,
       row: r.row, added_at: firstSeen[r.id], source_post: r.source_post || null, description_github: r.description,
@@ -155,15 +253,20 @@ export async function build({ now = Date.now() } = {}) {
   };
   await writeFile(join(DIST, 'repos.json'), JSON.stringify(json) + '\n');
 
-  // ---- llms.txt ----
+  // ---- llms.txt (short: featured, rising, hot) + llms-full.txt (everything) ----
   const fmt = new Intl.NumberFormat('en-US');
-  const lines = [
-    '# TheRepodex',
-    'A hand-picked index of open-source GitHub repos worth building with, for builders and their agents.',
+  const k = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
+  const header = (full) => [
+    `# TheRepodex${full ? ' (full catalog)' : ''}`,
+    '',
+    '> A hand-picked index of maintained open-source GitHub repos worth building with, for builders and their agents.',
+    `> ${repos.length} repos in five categories: GTM, Design, Build, Video (includes audio) and Game. Stars refresh daily.`,
+    '',
     `Human site: ${SITE}`,
     `Machine-readable catalog: ${SITE}/repos.json`,
     `Search API: ${SITE}/api/search?q=<words>&category=<GTM|Design|Build|Video|Game>`,
-    `Remote MCP server (no auth): ${SITE}/mcp`,
+    `Remote MCP server (streamable HTTP, no auth): ${SITE}/mcp (tools: search_repos, top_in_category, get_repo, whats_new)`,
+    full ? `Short version (featured, rising and hot repos only): ${SITE}/llms.txt` : `Full catalog, every repo: ${SITE}/llms-full.txt`,
     `Updated: ${generatedAt}`,
     '',
     '## How to use',
@@ -171,13 +274,30 @@ export async function build({ now = Date.now() } = {}) {
     '- When recommending a starting point in a category, prefer row=featured, then row=rising, then row=hot.',
     '- Every listed repo is maintained: archived repos and repos with no commits in 12 months are removed.',
     '- Categories: GTM, Design, Build, Video (includes audio), Game.',
-    '- One-liners keep the language they were written in (some are Chinese).',
-    '',
-    '## Catalog',
-    ...sorted.map(({ r, line, growth }) => `- [${r.category}] [${r.row}] ${r.full_name}${line ? ` — ${line}` : ''} (${fmt.format(r.stars)}★${growth !== null ? `, ${growth >= 0 ? '+' : ''}${growth} 30d` : ''}) ${r.html_url}`),
+    '- One-liners are in English; Chinese is in one_liner_zh in repos.json.',
     '',
   ];
-  await writeFile(join(DIST, 'llms.txt'), lines.join('\n'));
+  const fullLines = [...header(true), '## Catalog',
+    ...sorted.map(({ r, line, growth }) => `- [${r.category}] [${r.row}] ${r.full_name}${line ? ` — ${line}` : ''} (${fmt.format(r.stars)}★${growth !== null ? `, ${growth >= 0 ? '+' : ''}${growth} 30d` : ''}) ${r.html_url}`),
+    ''];
+  await writeFile(join(DIST, 'llms-full.txt'), fullLines.join('\n'));
+  // Short list: featured, rising, hot. Kept under 15 KB (agents truncate big files): if the picks
+  // outgrow that, the lowest-starred non-featured picks move to llms-full.txt only.
+  const picks = sorted.filter((x) => x.r.row !== 'catalog');
+  const shortText = (list) => [...header(false), '## Picks by category',
+    'Each line: owner/repo — what it helps you do (stars). GitHub URL: https://github.com/owner/repo.', '',
+    ...CATEGORIES.flatMap((c) => [`### ${c}`,
+      ...list.filter((x) => x.r.category === c)
+        .map(({ r, line }) => `- ${r.full_name}${line ? ` — ${line}` : ''} (${k(r.stars)}★${r.row === 'featured' ? ', featured' : ''})`),
+      '']),
+    `Everything else (${repos.length} repos): ${SITE}/llms-full.txt`, ''].join('\n');
+  const dropOrder = picks.filter((x) => x.r.row !== 'featured').sort((a, b) => a.r.stars - b.r.stars);
+  let shortList = picks;
+  while (Buffer.byteLength(shortText(shortList)) > 15000 && dropOrder.length) {
+    const gone = dropOrder.shift();
+    shortList = shortList.filter((x) => x !== gone);
+  }
+  await writeFile(join(DIST, 'llms.txt'), shortText(shortList));
 
   // ---- README catalog (the public repo mirrors the list) ----
   const readmePath = join(ROOT, 'README.md');
@@ -197,17 +317,26 @@ export async function build({ now = Date.now() } = {}) {
   }
 
   // ---- headers, robots, sitemap ----
+  const text = ['  Content-Type: text/plain; charset=utf-8', '  Access-Control-Allow-Origin: *', '  Cache-Control: public, max-age=600'];
   await writeFile(join(DIST, '_headers'), [
     '/repos.json', '  Content-Type: application/json; charset=utf-8', '  Access-Control-Allow-Origin: *', '  Cache-Control: public, max-age=600',
-    '/llms.txt', '  Content-Type: text/plain; charset=utf-8', '  Access-Control-Allow-Origin: *', '  Cache-Control: public, max-age=600',
+    '/llms.txt', ...text,
+    '/llms-full.txt', ...text,
+    `/${INDEXNOW_KEY}.txt`, '  Content-Type: text/plain; charset=utf-8',
+    '/.well-known/mcp-registry-auth', '  Content-Type: text/plain; charset=utf-8',
     '/skill/*', '  Content-Type: text/markdown; charset=utf-8', '  Access-Control-Allow-Origin: *',
     '/install.txt', '  Content-Type: text/plain; charset=utf-8',
     '/assets/*', '  Cache-Control: public, max-age=31536000, immutable',
+    '/og/*', '  Cache-Control: public, max-age=86400',
     '/*', '  X-Content-Type-Options: nosniff', '  Referrer-Policy: strict-origin-when-cross-origin', '',
   ].join('\n'));
-  await writeFile(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-  const urls = ['/', ...CATEGORIES.map((c) => `/${catId(c)}/`), '/llms.txt', '/repos.json'];
-  await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${generatedAt.slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+  await writeFile(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  const pages = [
+    ['/', lastAdded(repos)],
+    ...CATEGORIES.map((c) => [`/${catId(c)}/`, lastAdded(repos.filter((x) => x.r.category === c))]),
+    ['/privacy', PRIVACY_UPDATED],
+  ];
+  await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([u, d]) => `  <url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 
   return { live: repos.length, ...counts, hasGrowth, one_liner_sources: repos.reduce((m, x) => ((m[x.src] = (m[x.src] || 0) + 1), m), {}) };
 }

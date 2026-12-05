@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { build, oneLiner } from '../scripts/build.mjs';
+import { build, oneLiner, oneLinerZh } from '../scripts/build.mjs';
 import { ROOT, readJSON } from '../scripts/lib/io.mjs';
 
 test('one-liner priority: override, generated, vault, GitHub description', () => {
@@ -11,6 +11,13 @@ test('one-liner priority: override, generated, vault, GitHub description', () =>
   assert.deepEqual(oneLiner(r, {}, { 'a/b': 'gen' }), ['gen', 'generated']);
   assert.deepEqual(oneLiner(r, {}, {}), ['vault', 'vault']);
   assert.deepEqual(oneLiner({ id: 'a/b', description: 'gh' }, {}, {}), ['gh', 'github']);
+});
+
+test('one-liner: the first English line wins over a Chinese one; Chinese only when nothing else exists', () => {
+  assert.deepEqual(oneLiner({ id: 'a/b', vault_one_liner: '中文', description: 'gh' }, {}, {}), ['gh', 'github']);
+  assert.deepEqual(oneLiner({ id: 'a/b', description: 'gh' }, { one_liners: { 'a/b': '中文' } }, { 'a/b': 'gen' }), ['gen', 'generated']);
+  assert.deepEqual(oneLiner({ id: 'a/b', description: '只有中文' }, {}, {}), ['只有中文', 'github']);
+  assert.equal(oneLinerZh({ id: 'a/b', description: 'gh' }, {}, { 'a/b': '中文' }), '中文');
 });
 
 test('build: retired repos are nowhere; repos.json has the required fields; pages exist', async () => {
@@ -38,4 +45,29 @@ test('build: retired repos are nowhere; repos.json has the required fields; page
   const home = await readFile(join(ROOT, 'dist/index.html'), 'utf8');
   assert.doesNotMatch(home, /\{\{\w+\}\}|\bBei\b/);
   assert.ok(Buffer.byteLength(llms) < 1e6);
+
+  // SEO: every page has analytics, share tags, icons and JSON-LD; nothing Chinese in meta or JSON-LD.
+  for (const f of ['index.html', 'gtm/index.html', 'design/index.html', 'build/index.html', 'video/index.html', 'game/index.html', 'privacy.html']) {
+    const html = await readFile(join(ROOT, 'dist', f), 'utf8');
+    for (const needle of ['G-XJN5TYC12E', '0ef7cd363ea04152ac3e91729a913ded', 'og:title', 'twitter:card', 'rel="icon"', 'rel="canonical"']) assert.ok(html.includes(needle), `${f} ${needle}`);
+    assert.doesNotMatch(html, /\{\{\w+\}\}/, f);
+    const title = html.match(/<title>(.*?)<\/title>/)[1].replace(/&amp;/g, '&');
+    const desc = html.match(/name="description" content="(.*?)"/)[1];
+    assert.ok(title.length <= 60 && desc.length <= 160, f);
+    const lds = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    if (f !== 'privacy.html') assert.equal(lds.length, 1, f);
+    assert.doesNotMatch([...html.matchAll(/<meta[^>]*>/g)].join('') + JSON.stringify(lds), /[\u3400-\u9fff]/, f);
+  }
+  // English one-liners everywhere, Chinese kept in one_liner_zh.
+  assert.ok(json.repos.filter((r) => !r.one_liner_en).length < json.repos.length * 0.05);
+  // llms.txt short, llms-full.txt complete; sitemap has pages only; IndexNow key file is exactly the key.
+  const full = await readFile(join(ROOT, 'dist/llms-full.txt'), 'utf8');
+  assert.ok(Buffer.byteLength(llms) < 15360, `llms.txt is ${Buffer.byteLength(llms)} bytes`);
+  assert.ok(llms.includes('/llms-full.txt'));
+  for (const r of json.repos) assert.ok(full.includes(r.url), r.id);
+  const sitemap = await readFile(join(ROOT, 'dist/sitemap.xml'), 'utf8');
+  assert.doesNotMatch(sitemap, /\.(txt|json)</);
+  for (const m of sitemap.matchAll(/<lastmod>(.*?)<\/lastmod>/g)) assert.match(m[1], /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(await readFile(join(ROOT, 'dist/ed2596b420ed43e29d8cb0e25ff0c138.txt'), 'utf8'), 'ed2596b420ed43e29d8cb0e25ff0c138');
+  assert.equal(await readFile(join(ROOT, 'dist/robots.txt'), 'utf8'), 'User-agent: *\nAllow: /\n\nSitemap: https://therepodex.com/sitemap.xml\n');
 });

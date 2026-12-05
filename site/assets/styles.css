@@ -635,3 +635,11 @@ main.page { flex: 1 0 auto; }
 
 .cmd-alt { margin-top: 6px; font-size: var(--t-small); color: var(--muted); }
 .cmd-alt .num { color: var(--ink-2); overflow-wrap: anywhere; }
+
+/* ---------- category intro + privacy prose ---------- */
+.cat-intro { margin: var(--s-3) 0 0; max-width: 64ch; font-size: var(--t-body); color: var(--ink-2); }
+.prose { max-width: 68ch; padding: var(--s-5) 0 var(--s-9); color: var(--ink-2); }
+.prose h2 { margin: var(--s-7) 0 var(--s-3); font-size: var(--t-h3); font-weight: 560; color: var(--ink); }
+.prose ul { padding-left: 1.2em; }
+.prose li + li { margin-top: var(--s-2); }
+.prose strong { color: var(--ink); font-weight: 560; }
