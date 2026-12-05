@@ -32,7 +32,6 @@ anthropics/knowledge-work-plugins: Add plugins for knowledge work in Claude Cowo
 anthropics/skills: Agent Skills 官方仓库，给 Claude 装现成技能
 aquasecurity/trivy: 扫描容器、K8s、Terraform 里的漏洞依赖和高风险配置
 archive228/foreman: 管理 Grok Bot 团队的运行框架，不许瞎猜
-arekejoker/qwen21-nsfw-pose-skill: 用 Qwen-Image 2.1 出成人向图并切换 136 种 3D 姿势
 arjun988/blender-skills: 用 94 个 Blender skill 走完从白模到引擎导出
 arminando/actionposer: 给 Blender 绑定里基于 Action 的姿势做简化设置
 aronhy/marketing-skill-hub: 用 skill 做出海营销：投放、广告文案、开发信

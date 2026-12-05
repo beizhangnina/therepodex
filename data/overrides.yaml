@@ -25,7 +25,8 @@ never_retire: []
 force_retire: []
 
 # Drop from the site entirely (false positives, typo URLs).
-hide: []
+hide:
+  - Arekejoker/qwen21-nsfw-pose-skill   # adult content; hidden pending your call
 
 # Typo / rename map: "wrong/id": "right/id".
 aliases:
