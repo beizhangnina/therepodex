@@ -81,13 +81,10 @@ deepseek-ai/chat-demo: Build
 dichenxiang/muse-video-prompt: Video
 dimforge/rapier: Game
 dimpurr/grok-bot-gateway: Build
-djsaunders1997/gpteasers: Build
 donchitos/claude-code-game-studios: Game
-dr-mushtaq/awesome-job-search-resources: Build
 dragonbones/dragonbonesjs: Game
 dreammis/social-auto-upload: GTM
 drost-ai/tinker-ai-skill: Build
-duyunzhoudyz/dyz-med-paper-skills: Build
 earendil-works/pi: Build
 eatthefuture/camera_shakify: Video
 effekseer/effekseer: Game
@@ -119,7 +116,6 @@ frankdierolf/logo-generator: Design
 freckle-io/deal-closed-analysis-skill: GTM
 fujiwarachoki/moneyprinterv2: GTM
 function1st/phonezero: Build
-galleonlabs/hypergrok-trading-desk: Build
 gamedev-skills/awesome-gamedev-agent-skills: Game
 garrytan/gbrain: Build
 garrytan/gstack: Build
@@ -200,7 +196,6 @@ lottiefiles/motion-design-skill: Design
 louisedesadeleer/clipify: Video
 luca-blight/thin-grok-bot-deep-work-on-cli: Build
 lucide-icons/lucide: Design
-lukasz-madon/awesome-remote-job: Build
 lunarxuan/image-prompt-reverse: Design
 luongnv89/claude-howto: Build
 m-bain/whisperx: Video
@@ -253,7 +248,6 @@ nexu-io/opengame: Game
 nexu-io/openmotion: Video
 niazmorshed2007/reanimate: Design
 nigo-studio/ai-film-skills: Video
-noamseg/interview-coach-skill: Build
 nolly-studio/cult-ui: Design
 nortikin/sverchok: Design
 nousresearch/hermes-agent: Build
@@ -265,7 +259,6 @@ obra/superpowers: Build
 obsproject/obs-studio: Video
 oil-oil/oil-motion: Design
 oil-oil/oil-ui: Design
-open-dev-society/openstock: Build
 openai/codex-security: Build
 openai/openai-apps-sdk-examples: Build
 openclaw/openclaw: Build
@@ -281,7 +274,6 @@ patriciogonzalezvivo/lygia: Design
 patrickjs/awesome-cursorrules: Build
 paveldogreat/webgl-fluid-simulation: Design
 pbakaus/impeccable: Design
-petergyang/fuck-cancer: Build
 petergyang/human-review: Build
 petergyang/no-ai-slop: GTM
 petergyang/video-explainer: Video
@@ -299,7 +291,6 @@ profrino/blender-mcp-assembly-skill: Design
 projectdiscovery/nuclei: Build
 quantumnous/new-api: Build
 qwenaudio/cosyvoice: Video
-r4ph-t/handzon: Build
 ranxianglei/billion-context: Build
 real-simple-labs/ai-creative-strategist-blueprint-ii: GTM
 real-simple-labs/parker-agent-skills: GTM
@@ -324,10 +315,8 @@ scrolltide/ai-studio-skill: Design
 seehiong/blender-mcp-bridge: Design
 semgrep/semgrep: Build
 serenakeyitan/agent-org-chart: Build
-seshankbagavath/structuralfailureanalysis: Build
 shader-effects-inc/shaders: Design
 shawnpang/startup-founder-skills: GTM
-shawnyeager/unlist: Build
 shinyobjectz/raea: Video
 showheyohtaki/motion-prompt: Design
 shuhangge/grokbot-queue: Build
@@ -341,7 +330,6 @@ stablyai/orca: Build
 steve228uk/grok-bot-shopping: Build
 storytold/craft-anything: Build
 storytold/effectcraft: Video
-sumelabs/clawra: Build
 supabase/supabase: Build
 superdesigndev/superdesign: Design
 superdesigndev/treg: Build
@@ -361,7 +349,6 @@ tkarabela/pysubs2: Video
 tldraw/tldraw: Design
 tmelyralab/musetalk: Video
 tokisangames/terrain3d: Game
-tolgaergin/awesome-london: Build
 toyxyz/toyxyz_rgbmocap: Video
 traversaal-ai/agents-in-action: Build
 trufflesecurity/trufflehog: Build

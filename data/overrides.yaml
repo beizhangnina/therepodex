@@ -27,6 +27,20 @@ force_retire: []
 # Drop from the site entirely (false positives, typo URLs).
 hide:
   - Arekejoker/qwen21-nsfw-pose-skill   # adult content; hidden pending your call
+  # Off-topic for builders (Bei, 2026-12-04: hide what isn't relevant)
+  - lukasz-madon/awesome-remote-job
+  - dr-mushtaq/Awesome-Job-Search-Resources
+  - noamseg/interview-coach-skill
+  - tolgaergin/awesome-london
+  - petergyang/fuck-cancer
+  - seshankbagavath/StructuralFailureAnalysis
+  - DJSaunders1997/GPTeasers
+  - duyunzhoudyz/dyz-med-paper-skills
+  - Open-Dev-Society/OpenStock
+  - galleonlabs/hypergrok-trading-desk
+  - sumelabs/clawra
+  - shawnyeager/unlist
+  - R4ph-t/handzon
 
 # Typo / rename map: "wrong/id": "right/id".
 aliases:
