@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Make a product launch or demo video</title>
+<desc id="d">Sketchbook ink drawing: a clapperboard, a film strip unrolling into a browser frame with a play symbol, a studio microphone beside a waveform, and an editing timeline with keyframes whose record dot is washed in rust.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="63" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="6" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- film strip unrolling from clapper into the browser -->
+  <path id="film" d="M470 300C520 380 560 420 610 380S640 260 690 250" stroke="#17150F" stroke-width="48"/>
+  <path d="M470 300C520 380 560 420 610 380S640 260 690 250" stroke="#F3F0E8" stroke-width="40" stroke-dasharray="8 8"/>
+  <path d="M470 300C520 380 560 420 610 380S640 260 690 250" stroke="#F3F0E8" stroke-width="26"/>
+  <path d="M470 300C520 380 560 420 610 380S640 260 690 250" stroke="#17150F" stroke-width="28" stroke-dasharray="2 34"/>
+  <path d="M470 300C520 380 560 420 610 380S640 260 690 250" stroke="url(#hl)" stroke-width="22"/>
+
+  <!-- clapperboard -->
+  <g transform="translate(270 230)">
+    <path d="M0 50H220V230H0Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M0 50H220V80H0Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M10 50l20 30h26l-20-30zM66 50l20 30h26l-20-30zM122 50l20 30h26l-20-30zM178 50l20 30h22v-8l-14-22z" fill="#17150F" stroke-width="1"/>
+    <!-- arm, open -->
+    <g transform="rotate(-18)">
+      <path d="M0 20H220V48H0Z" fill="#F3F0E8" stroke-width="2"/>
+      <path d="M14 20l18 28h24l-18-28zM70 20l18 28h24l-18-28zM126 20l18 28h24l-18-28zM182 20l18 28h20v-6l-14-22z" fill="#17150F" stroke-width="1"/>
+    </g>
+    <circle cx="8" cy="50" r="6" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M20 110H200M20 150H200M20 190H200M110 110V230" stroke="#3F3B33" stroke-width="1.5"/>
+    <path d="M30 130h50M130 130h40M30 172h30M130 172h56" stroke="#6B665B" stroke-width="1.3"/>
+    <path d="M0 200H220V230H0Z" fill="url(#x)" stroke="none" opacity=".7"/>
+  </g>
+
+  <!-- browser shadow + frame -->
+  <path d="M708 148H1238V488H708Z" fill="url(#x)" stroke="none" opacity=".5"/>
+  <g transform="translate(690 130)">
+    <path d="M0 0H530V340H0Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M0 36H530" stroke-width="2"/>
+    <circle cx="20" cy="18" r="6"/><circle cx="40" cy="18" r="6"/><circle cx="60" cy="18" r="6"/>
+    <path d="M150 10H430V26H150Z" fill="#EAE5D9" stroke-width="1.4"/>
+    <!-- product shot inside -->
+    <path d="M30 60H500V300H30Z" fill="url(#hl)" stroke-width="1.6"/>
+    <path d="M60 90H240V270H60Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M80 116h120M80 136h90M80 210h60v24H80Z" stroke="#3F3B33" stroke-width="2"/>
+    <path d="M280 90H470V180H280ZM280 196H470V270H280Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M280 180L340 130L380 160L420 120L470 160" stroke="#3F3B33" stroke-width="1.6"/>
+    <!-- big play symbol over the shot -->
+    <circle cx="265" cy="180" r="48" fill="#F3F0E8" stroke-width="2.6"/>
+    <path d="M250 154v52l42-26z" fill="#17150F" stroke-width="2"/>
+    <!-- scrub bar -->
+    <path d="M30 318H500" stroke="#6B665B" stroke-width="2"/>
+    <path d="M30 318H220" stroke-width="3"/>
+  </g>
+
+  <!-- microphone -->
+  <g stroke-width="2.2">
+    <path d="M1300 120C1300 92 1360 92 1360 120V210C1360 238 1300 238 1300 210Z" fill="url(#x)"/>
+    <path d="M1300 150h60M1300 180h60" stroke="#F3F0E8" stroke-width="3"/>
+    <path d="M1286 186v18c0 30 22 46 44 46s44-16 44-46v-18" />
+    <path d="M1330 250v150M1290 400h80" stroke-width="2.6"/>
+    <path d="M1300 408h60v8h-60z" fill="url(#h)" stroke-width="1.6"/>
+  </g>
+  <!-- waveform beside the mic -->
+  <path d="M1250 300v16M1262 288v40M1274 296v24M1286 276v64M1298 292v32M1310 300v16M1350 296v24M1362 280v56M1374 290v36M1386 272v72M1398 292v32M1410 300v16M1422 296v24" stroke="#3F3B33" stroke-width="3"/>
+
+  <!-- timeline -->
+  <g>
+    <path d="M300 540H1420V640H300Z" fill="#F3F0E8" stroke-width="2.2"/>
+    <path d="M300 562H1420" stroke-width="1.6"/>
+    <path d="M340 540v10M400 540v22M460 540v10M520 540v10M580 540v22M640 540v10M700 540v10M760 540v22M820 540v10M880 540v10M940 540v22M1000 540v10M1060 540v10M1120 540v22M1180 540v10M1240 540v10M1300 540v22M1360 540v10" stroke-width="1.3"/>
+    <!-- video track clips -->
+    <path d="M320 574H560V600H320ZM570 574H830V600H570ZM840 574H1100V600H840ZM1110 574H1360V600H1110Z" fill="url(#h)" stroke-width="1.6"/>
+    <!-- audio track -->
+    <path d="M320 620c10-10 20 10 30 0s20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0 20 10 30 0" stroke="#6B665B" stroke-width="1.4"/>
+    <!-- keyframes -->
+    <path d="M440 516l8 8-8 8-8-8zM620 516l8 8-8 8-8-8zM700 516l8 8-8 8-8-8zM1040 516l8 8-8 8-8-8zM1200 516l8 8-8 8-8-8z" fill="#17150F" stroke-width="1.4"/>
+    <path d="M440 524H1200" stroke="#6B665B" stroke-width="1.2" stroke-dasharray="3 7"/>
+  </g>
+  <!-- playhead with the rust record dot -->
+  <path d="M900 500V650" stroke-width="2.4"/>
+  <circle cx="900" cy="490" r="20" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".94"/>
+  <circle cx="900" cy="490" r="20" stroke-width="2.6"/>
+  <path d="M928 470c8 6 12 12 12 20s-4 14-12 20M940 458c12 8 18 20 18 32s-6 24-18 32" stroke="#3F3B33" stroke-width="1.6"/>
+</g>
+</svg>

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { searchRepos, topInCategory, getRepo, whatsNew } from '../worker/catalog.mjs';
+import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase } from '../worker/catalog.mjs';
 
 const day = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
 const cat = {
@@ -11,6 +11,8 @@ const cat = {
     { id: 'c/pick', name: 'pick', owner: 'c', url: 'u', category: 'Video', row: 'featured', one_liner: 'Hand-picked editor', stars: 10, star_delta_30d: null, added_at: day(3) },
     { id: 'd/seo', name: 'seo', owner: 'd', url: 'u', category: 'GTM', row: 'rising', one_liner: 'SEO audit', stars: 500, star_delta_30d: 300, added_at: day(2) },
   ],
+  use_cases: [{ slug: 'promo', title: 'Make a promo', intro: 'i', url: 'https://therepodex.com/use/promo/',
+    steps: [{ name: 'Edit', repos: [{ id: 'b/big-editor', why: 'cuts' }, { id: 'gone/repo', why: 'x' }, { id: 'c/pick', why: 'picks' }] }] }],
 };
 
 test('search: every term must match; name hits rank first; category filter is case-insensitive', () => {
@@ -34,4 +36,12 @@ test('get_repo accepts owner/repo or a GitHub URL', () => {
 
 test('whats_new: window and newest first', () => {
   assert.deepEqual(whatsNew(cat, { days: 14 }).results.map((x) => x.id), ['a/whisper-subs', 'd/seo', 'c/pick']);
+});
+
+test('use cases: list, get by slug or URL, unknown repos skipped with the right why', () => {
+  assert.deepEqual(listUseCases(cat).results[0], { slug: 'promo', title: 'Make a promo', intro: 'i', url: 'https://therepodex.com/use/promo/', steps: ['Edit'], repos: 3 });
+  const u = getUseCase(cat, 'https://therepodex.com/use/promo/');
+  assert.equal(u.found, true);
+  assert.deepEqual(u.steps[0].repos.map((r) => [r.id, r.why]), [['b/big-editor', 'cuts'], ['c/pick', 'picks']]);
+  assert.equal(getUseCase(cat, 'nope').found, false);
 });

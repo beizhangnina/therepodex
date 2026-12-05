@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Secure your app before launch</title>
+<desc id="d">Sketchbook ink drawing: a small house-shaped browser window with a padlocked door, a watchtower keeping watch, a magnifying glass over code revealing a bug, and a git-history scroll in which a rust key has been found.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="10" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+  <clipPath id="lens"><circle cx="840" cy="372" r="74"/></clipPath>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- calm left: distant horizon, two birds -->
+  <path d="M40 548C180 530 300 540 420 528S580 536 640 540" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M120 566H520" stroke="#D8D2C4" stroke-width="1.2"/>
+  <path d="M300 220c8-8 14-8 18 0c4-8 10-8 18 0M380 250c6-6 10-6 13 0c3-6 8-6 13 0" stroke="#6B665B" stroke-width="1.5"/>
+
+  <!-- ground + hill -->
+  <path d="M640 540C760 528 880 520 1000 512C1120 506 1260 508 1380 520C1460 528 1520 534 1580 538" stroke-width="2"/>
+  <path d="M1000 512C1120 506 1260 508 1380 520L1380 548H1000Z" fill="url(#hl)" stroke="none"/>
+  <path d="M700 552l6-10M760 548l5-9M1460 552l5-10M1520 556l6-9M1540 552l4-8" stroke="#6B665B" stroke-width="1.4"/>
+
+  <!-- watchtower -->
+  <g stroke-width="2">
+    <path d="M1342 520L1374 250M1462 520L1430 250" />
+    <path d="M1350 450L1452 380M1454 450L1352 380M1360 370L1442 300M1444 370L1362 300" stroke="#3F3B33" stroke-width="1.5"/>
+    <path d="M1356 380H1450M1366 300H1438" stroke="#3F3B33" stroke-width="1.5"/>
+    <path d="M1352 192H1452V252H1352Z" fill="#F3F0E8"/>
+    <path d="M1352 222H1452" />
+    <path d="M1362 196h26v24h-26z" fill="url(#x)" stroke-width="1.4"/>
+    <path d="M1420 196h26v24h-26z" fill="url(#h)" stroke-width="1.4"/>
+    <path d="M1340 194L1402 132L1464 194Z" fill="url(#x)"/>
+    <path d="M1402 132v-18" />
+    <path d="M1402 114l16 6-16 6" stroke-width="1.6"/>
+    <!-- lookout's sightline toward the house -->
+    <path d="M1352 234L1250 290M1352 244L1262 320" stroke="#6B665B" stroke-width="1.2" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- house-shaped app window: shadow -->
+  <path d="M1272 300V530H1292V318Z" fill="url(#x)" stroke="none"/>
+  <!-- house body -->
+  <g stroke-width="2.3">
+    <path d="M1012 300H1272V530H1012Z" fill="#F3F0E8"/>
+    <path d="M992 306L1142 188L1292 306" />
+    <path d="M1012 290L1142 196L1272 290Z" fill="url(#h)" stroke="none"/>
+    <path d="M1012 300H1272M1012 332H1272" stroke-width="1.8"/>
+    <circle cx="1032" cy="316" r="5" stroke-width="1.5"/><circle cx="1050" cy="316" r="5" stroke-width="1.5"/><circle cx="1068" cy="316" r="5" stroke-width="1.5"/>
+    <path d="M1092 310h160v12h-160z" fill="#EAE5D9" stroke-width="1.3"/>
+    <!-- window panes as UI blocks -->
+    <path d="M1034 356h72v56h-72zM1178 356h72v56h-72z" stroke-width="1.8"/>
+    <path d="M1070 356v56M1034 384h72M1214 356v56M1178 384h72" stroke="#3F3B33" stroke-width="1.3"/>
+    <!-- door -->
+    <path d="M1112 430h60v100h-60z" fill="url(#hl)" stroke-width="2"/>
+    <!-- padlock -->
+    <path d="M1132 474v-12c0-14 20-14 20 0v12" stroke-width="2.4"/>
+    <path d="M1126 474h32v28h-32z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M1142 484v8" stroke-width="2.6"/>
+  </g>
+
+  <!-- code sheet -->
+  <g transform="translate(694 236) rotate(-3)">
+    <path d="M0 0H240V270H0Z" fill="#F3F0E8" stroke="#3F3B33" stroke-width="1.8"/>
+    <path d="M8 274H246V8" stroke="#6B665B" stroke-width="1.1"/>
+    <g stroke="#6B665B" stroke-width="3">
+      <path d="M22 28h60M90 28h40M38 50h90M38 72h50M96 72h70M54 94h80M54 116h40M38 138h110M22 160h30M22 190h70M38 212h120M38 234h60M22 254h40"/>
+    </g>
+  </g>
+
+  <!-- magnified view inside lens -->
+  <circle cx="840" cy="372" r="74" fill="#F3F0E8" stroke="none"/>
+  <g clip-path="url(#lens)">
+    <path d="M760 322h120M790 352h70M760 412h150M790 442h60" stroke="#3F3B33" stroke-width="6"/>
+    <!-- the bug -->
+    <g stroke-width="2.2">
+      <ellipse cx="840" cy="382" rx="20" ry="26" fill="url(#x)"/>
+      <circle cx="840" cy="350" r="10" fill="#17150F"/>
+      <path d="M840 358v50"/>
+      <path d="M822 370l-18-8M820 384h-20M822 398l-16 12M858 370l18-8M860 384h20M858 398l16 12"/>
+      <path d="M834 342l-8-14M846 342l8-14"/>
+    </g>
+  </g>
+  <!-- magnifier rim + handle -->
+  <circle cx="840" cy="372" r="74" stroke-width="3"/>
+  <circle cx="840" cy="372" r="82" stroke-width="2"/>
+  <path d="M790 324c10-12 26-20 40-22" stroke="#6B665B" stroke-width="1.6"/>
+  <path d="M898 430L968 500" stroke-width="3"/>
+  <path d="M906 422l70 70l-14 16l-70-70z" fill="url(#x)" stroke="none"/>
+  <path d="M948 486l26 26l-14 14l-26-26z" fill="#3F3B33" stroke-width="2"/>
+
+  <!-- git history scroll (foreground) -->
+  <path d="M660 590H1500V670H660Z" fill="#F3F0E8" stroke-width="2"/>
+  <path d="M660 662H1500V670H660Z" fill="url(#h)" stroke="none"/>
+  <ellipse cx="660" cy="630" rx="14" ry="46" fill="#EAE5D9" stroke-width="2"/>
+  <ellipse cx="660" cy="630" rx="5" ry="18" stroke-width="1.4"/>
+  <ellipse cx="1500" cy="630" rx="14" ry="46" fill="url(#x)" stroke-width="2"/>
+  <!-- commit graph -->
+  <path d="M700 626H1460" stroke-width="2"/>
+  <path d="M870 626C900 626 900 604 930 604H1040C1070 604 1070 626 1100 626" stroke="#3F3B33" stroke-width="1.8"/>
+  <g stroke-width="2" fill="#F3F0E8">
+    <circle cx="720" cy="626" r="7"/><circle cx="790" cy="626" r="7"/><circle cx="860" cy="626" r="7"/>
+    <circle cx="950" cy="604" r="7"/><circle cx="1020" cy="604" r="7"/><circle cx="1120" cy="626" r="7"/>
+    <circle cx="1300" cy="626" r="7"/><circle cx="1370" cy="626" r="7"/><circle cx="1440" cy="626" r="7"/>
+  </g>
+  <path d="M706 648h30M776 648h40M846 648h24M940 582h30M1008 582h36M1106 648h32M1286 648h36M1356 648h28M1426 648h30" stroke="#6B665B" stroke-width="1.4"/>
+
+  <!-- the found key: single rust focal point -->
+  <g transform="translate(1210 626) rotate(-14)">
+    <circle cx="-20" cy="0" r="17" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <path d="M-3 -5H52V5H-3Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <circle cx="-20" cy="0" r="17" stroke-width="2.2"/>
+    <circle cx="-20" cy="0" r="6" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M-3 -5H52V5H-3ZM34 5v12h8V5M46 5v9" stroke-width="2.2"/>
+  </g>
+  <!-- dig marks around the find -->
+  <path d="M1160 590c-6-8-6-14 0-20M1258 590c6-8 6-14 0-20M1210 574v-14" stroke="#3F3B33" stroke-width="1.6"/>
+  <path d="M1150 650c30 22 90 22 120 0" stroke="#3F3B33" stroke-width="1.4" stroke-dasharray="5 6"/>
+</g>
+</svg>

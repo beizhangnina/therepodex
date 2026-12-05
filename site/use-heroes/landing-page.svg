@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Build a landing page</title>
+<desc id="d">Sketchbook ink drawing: a hand pencils a wireframe on loose paper, which becomes a finished browser window with a rust call-to-action button, surrounded by a moodboard of type, swatches and icons, while an eraser rubs out a generic template card.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- calm left: a few notebook rules + margin -->
+  <g stroke="#D8D2C4" stroke-width="1.3">
+    <path d="M60 470H560M60 510H600M60 550H590M60 590H610M60 630H600"/>
+    <path d="M110 440V680" stroke="#D8D2C4"/>
+  </g>
+  <path d="M150 600c18-14 30 10 48-4s28 8 44-2" stroke="#6B665B" stroke-width="1.3"/>
+
+  <!-- loose sketch sheet -->
+  <g transform="translate(380 230) rotate(-4)">
+    <path d="M0 0H385V300H0Z" fill="#F3F0E8" stroke="#3F3B33" stroke-width="1.6"/>
+    <path d="M10 304H392V8" stroke="#6B665B" stroke-width="1.1"/>
+    <g stroke="#3F3B33" stroke-width="1.5">
+      <path d="M24 26H70M260 26h22M296 26h22M332 26h26"/>
+      <path d="M24 64H200M24 86H170"/>
+      <path d="M24 114H150M24 128H130" stroke="#6B665B" stroke-width="1.2"/>
+      <path d="M24 152h82v28H24Z"/>
+      <path d="M220 56H362V178H220ZM220 56l142 122M362 56L220 178"/>
+      <path d="M24 214h100v64H24ZM142 214h100v64H142ZM260 214h100v64H260Z"/>
+      <circle cx="44" cy="236" r="9"/><circle cx="162" cy="236" r="9"/><circle cx="280" cy="236" r="9"/>
+      <path d="M40 262h60M158 262h60M276 262h60" stroke="#6B665B" stroke-width="1.1"/>
+    </g>
+  </g>
+
+  <!-- pencil -->
+  <g transform="translate(662 452) rotate(47.9)">
+    <path d="M0 0L26 -8V8Z" fill="#EAE5D9" stroke-width="1.6"/>
+    <path d="M0 0l8-2.5v5z" fill="#17150F"/>
+    <path d="M26 -8H220V8H26Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M26 -8H220V-2H26Z" fill="url(#h)" stroke="none"/>
+    <path d="M220 -8h22v16h-22" stroke-width="1.6"/>
+  </g>
+
+  <!-- hand -->
+  <path d="M905 722C880 668 850 628 808 606C778 590 742 578 720 552C708 538 702 520 714 514C730 508 744 528 756 542C760 530 770 524 782 528M756 542C738 550 716 562 716 580C718 598 748 604 774 612C796 642 808 688 812 722Z" fill="#F3F0E8" stroke-width="2.1"/>
+  <path d="M776 612C790 618 808 622 822 640L834 700Z" fill="url(#x)" stroke="none"/>
+  <path d="M782 528c14 4 26 14 34 26M808 560c12 6 20 14 26 26M722 588c10 6 24 8 34 6" stroke-width="1.5"/>
+
+  <!-- arrow: sketch becomes product -->
+  <path d="M752 196C790 150 836 146 870 168" stroke="#3F3B33" stroke-width="1.7" stroke-dasharray="7 7"/>
+  <path d="M854 152l18 17-24 6" stroke="#3F3B33" stroke-width="1.7"/>
+
+  <!-- browser shadow (cross-hatch) -->
+  <path d="M898 140H1458V560H898Z" fill="url(#x)" stroke="none" opacity=".55"/>
+
+  <!-- polished browser window -->
+  <g transform="translate(880 120)">
+    <path d="M0 0H560V420H0Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M0 38H560" stroke-width="2"/>
+    <circle cx="22" cy="19" r="6"/><circle cx="42" cy="19" r="6"/><circle cx="62" cy="19" r="6"/>
+    <path d="M150 10H460V28H150Z" fill="#EAE5D9" stroke-width="1.4"/>
+    <!-- nav -->
+    <path d="M34 62h22v22H34Z" fill="#17150F"/>
+    <path d="M330 73h40M390 73h40M450 73h40" stroke="#3F3B33" stroke-width="2"/>
+    <!-- headline -->
+    <path d="M34 128H270M34 162H232" stroke-width="9"/>
+    <path d="M34 200H262M34 218H236M34 236H200" stroke="#6B665B" stroke-width="2"/>
+    <!-- CTA wash: the single rust focal point -->
+    <path d="M34 264H190V312H34Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".92"/>
+    <path d="M30 262H192V314H30Z" stroke-width="2.2"/>
+    <path d="M60 288h70M134 280l12 8-12 8" stroke="#F3F0E8" stroke-width="3"/>
+    <path d="M212 288h70" stroke="#3F3B33" stroke-width="2"/>
+    <path d="M212 296h70" stroke="#3F3B33" stroke-width="1.2"/>
+    <!-- hero image block -->
+    <path d="M308 104H528V292H308Z" stroke-width="2"/>
+    <path d="M308 292V220C350 170 380 160 420 200S500 180 528 150V292Z" fill="url(#x)" stroke-width="1.6"/>
+    <circle cx="474" cy="146" r="18" stroke-width="1.8"/>
+    <!-- feature row -->
+    <g stroke-width="1.8">
+      <path d="M34 340H190V398H34ZM202 340H358V398H202ZM370 340H526V398H370Z"/>
+      <path d="M52 356h16v16H52Z" fill="url(#h)"/>
+      <path d="M228 356l9 16h-18z" fill="url(#h)"/>
+      <circle cx="396" cy="364" r="9" fill="url(#h)"/>
+      <path d="M82 360h88M82 376h70M250 360h88M250 376h70M418 360h88M418 376h70" stroke="#6B665B" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- moodboard: type specimen -->
+  <g transform="translate(1400 70) rotate(5)">
+    <path d="M0 0H160V130H0Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M12 6H148V18H12Z" fill="url(#hl)" stroke="none"/>
+    <!-- "Aa" drawn as strokes -->
+    <path d="M22 104L52 32L82 104M33 80H72" stroke-width="5"/>
+    <path d="M128 104V74C128 62 120 58 110 58C100 58 94 64 94 70M128 86C120 80 94 80 94 94C94 106 112 108 128 96" stroke-width="4"/>
+    <path d="M22 118h116" stroke="#6B665B" stroke-width="1.2"/>
+    <circle cx="80" cy="-2" r="5" fill="#3F3B33" stroke="none"/>
+  </g>
+
+  <!-- moodboard: swatch fan -->
+  <g transform="translate(1470 300)">
+    <g transform="rotate(-18)"><path d="M-22 -60H22V40H-22Z" fill="#EAE5D9" stroke-width="1.6"/></g>
+    <g transform="rotate(-6)"><path d="M-22 -60H22V40H-22Z" fill="#D8D2C4" stroke-width="1.6"/></g>
+    <g transform="rotate(6)"><path d="M-22 -60H22V40H-22Z" fill="#6B665B" stroke-width="1.6"/></g>
+    <g transform="rotate(18)"><path d="M-22 -60H22V40H-22Z" fill="#17150F" stroke-width="1.6"/><path d="M-14 22h28" stroke="#F3F0E8" stroke-width="1.4"/></g>
+    <circle cx="0" cy="34" r="4" fill="#F3F0E8" stroke-width="1.6"/>
+  </g>
+
+  <!-- moodboard: icon set card -->
+  <g transform="translate(1440 410) rotate(-3)">
+    <path d="M0 0H140V110H0Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <g stroke-width="2">
+      <circle cx="28" cy="32" r="12"/>
+      <path d="M58 44l14-24 14 24z"/>
+      <path d="M100 20h24v24h-24z"/>
+      <path d="M16 80h24M28 68v24"/>
+      <path d="M60 70c8-8 20-8 26 4c-6 12-18 12-26 4z"/>
+      <path d="M102 80l8 8 16-18"/>
+    </g>
+  </g>
+
+  <!-- generic template card being erased -->
+  <g transform="translate(940 588) rotate(-2)">
+    <path d="M0 0H250V110H0Z" fill="#F3F0E8" stroke="#6B665B" stroke-width="1.6"/>
+    <path d="M18 20h90v50H18Z" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M18 20l90 50M108 20L18 70" stroke="#6B665B" stroke-width="1"/>
+    <path d="M124 26h70M124 42h96M124 58h50M18 88h60" stroke="#6B665B" stroke-width="1.6"/>
+    <!-- erased streak -->
+    <path d="M150 6C190 20 220 50 246 100" stroke="#F3F0E8" stroke-width="40"/>
+    <path d="M146 10c26 30 50 50 96 94" stroke="#D8D2C4" stroke-width="1" stroke-dasharray="3 6"/>
+  </g>
+  <!-- eraser -->
+  <g transform="translate(1238 600) rotate(-28)">
+    <path d="M0 0H96V40H0Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M0 0H34V40H0Z" fill="url(#x)" stroke-width="2"/>
+    <path d="M96 0l10-8H10L0 0" fill="#EAE5D9" stroke-width="1.6"/>
+    <path d="M96 40l10-8V-8" stroke-width="1.6"/>
+  </g>
+  <!-- crumbs + motion marks -->
+  <g stroke-width="1.6">
+    <path d="M1222 684c3-3 7-1 8 2M1246 692c2-4 7-3 7 1M1206 698c3-2 6 0 6 3M1262 676c2-3 6-2 6 2"/>
+    <path d="M1318 610c10 6 16 14 18 24M1330 596c12 6 20 16 24 28" stroke="#6B665B" stroke-width="1.3"/>
+  </g>
+
+  <!-- tiny hand-lettered tick next to the CTA -->
+  <path d="M1086 448c6 6 9 10 12 12 8-14 16-24 28-34" stroke="#3F3B33" stroke-width="1.8"/>
+</g>
+</svg>

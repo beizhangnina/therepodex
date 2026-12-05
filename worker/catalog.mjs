@@ -92,3 +92,21 @@ export function whatsNew(catalog, { days = 14, category, limit } = {}) {
     .sort((a, b) => Date.parse(b.added_at) - Date.parse(a.added_at) || b.stars - a.stars);
   return { days: d, category: cat || null, total: list.length, results: list.slice(0, clampLimit(limit, 20)).map((r) => ({ ...brief(r), added_at: r.added_at })), catalog_updated: catalog.generated_at };
 }
+
+export function listUseCases(catalog) {
+  const list = catalog.use_cases || [];
+  return { total: list.length, results: list.map((u) => ({ slug: u.slug, title: u.title, intro: u.intro, url: u.url, steps: u.steps.map((s) => s.name), repos: u.steps.reduce((n, s) => n + s.repos.length, 0) })), catalog_updated: catalog.generated_at };
+}
+
+export function getUseCase(catalog, slug) {
+  const key = String(slug || '').trim().toLowerCase().replace(/^.*\/use\//, '').replace(/\/+$/, '');
+  const list = catalog.use_cases || [];
+  const u = list.find((x) => x.slug === key);
+  if (!u) return { found: false, slug: key, note: `No such use case. Available: ${list.map((x) => x.slug).join(', ')}` };
+  const byId = new Map(catalog.repos.map((r) => [r.id.toLowerCase(), r]));
+  return {
+    found: true, slug: u.slug, title: u.title, intro: u.intro, url: u.url,
+    steps: u.steps.map((s, i) => ({ step: i + 1, name: s.name, repos: s.repos.map((e) => [byId.get(e.id.toLowerCase()), e.why]).filter(([r]) => r).map(([r, why]) => ({ ...brief(r), why })) })),
+    catalog_updated: catalog.generated_at,
+  };
+}

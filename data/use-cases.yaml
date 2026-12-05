@@ -1,0 +1,269 @@
+# Hand-edited. Use-case pages at /use/<slug>/. Drafted by Claude 2026-12-05, Bei reviews.
+# Each step lists catalog repos ("owner/repo") with a one-line "why" for that step.
+# Official/vendor repos are fine here (the no-official rule applies to Featured only).
+# Every repo must be in the live catalog; the build should warn and skip any that is not.
+
+- slug: landing-page
+  title: Build a landing page or homepage
+  intro: Go from a blank repo to a homepage that looks designed, not generated.
+  lede: "Pick a visual direction first, let a coding agent with real design skills build the page, then strip out the generic AI look. These are the open-source repos for each of those steps, from DESIGN.md style files to Tailwind, motion libraries and the skills that catch template-looking UI before you ship."
+  ask: "What should I use to build a landing page?"
+  steps:
+    - name: Pick a look
+      repos:
+        - {repo: VoltAgent/awesome-design-md, why: "Start from a real brand's DESIGN.md so the agent has a style to follow"}
+        - {repo: google-labs-code/design.md, why: "Write your own visual rules in a format agents read"}
+    - name: Generate the page
+      repos:
+        - {repo: nextlevelbuilder/ui-ux-pro-max-skill, why: "Gives the agent UI/UX knowledge across platforms"}
+        - {repo: Leonxlnx/taste-skill, why: "Art direction plus a browser check before it calls the page done"}
+        - {repo: elayadesign/ai-design-skills, why: "Landing-page structure and copy in one skill"}
+    - name: Components and motion
+      repos:
+        - {repo: tailwindlabs/tailwindcss, why: "The styling layer most agents write best"}
+        - {repo: magicuidesign/magicui, why: "Copy-paste animated sections"}
+        - {repo: motiondivision/motion, why: "Smooth, controllable animation in React"}
+        - {repo: lucide-icons/lucide, why: "One consistent open icon set"}
+    - name: Remove the AI look
+      repos:
+        - {repo: pbakaus/impeccable, why: "Design vocabulary plus checks that catch generic AI UI"}
+        - {repo: Nutlope/hallmark, why: "Strips template feel from agent-built pages"}
+        - {repo: jakubkrehel/make-interfaces-feel-better, why: "Fixes the small interaction details"}
+    - name: If you already have a design
+      repos:
+        - {repo: GLips/Figma-Context-MCP, why: "Feeds Figma layouts straight to the agent"}
+
+- slug: web-game
+  title: Make a small web game
+  intro: Describe the idea, let agents build it, and ship it to a browser or a mini-game platform.
+  lede: "Agent game studios can now take a one-line idea to a playable browser game. Start with an agent workflow, pick an engine your agent can read, generate sprites and effects, then publish to the web or to mini-game platforms. Every repo below is open source and actively maintained."
+  ask: "Help me make a small web game"
+  steps:
+    - name: Run the build with agents
+      repos:
+        - {repo: htdt/godogen, why: "Game-dev skills that build, screenshot and check the game"}
+        - {repo: Donchitos/Claude-Code-Game-Studios, why: "A full studio of agents and workflows inside Claude Code"}
+        - {repo: WhiteTowerAI/ohmygame, why: "One sentence to design, assets, code and a playable web build"}
+    - name: Pick an engine
+      repos:
+        - {repo: phaserjs/phaser, why: "The standard for 2D browser games"}
+        - {repo: majidmanzarpour/threejs-game-skills, why: "Skills for 3D web games, including auto-playtesting"}
+        - {repo: godotengine/godot, why: "Text-based scenes and scripts that agents can read"}
+        - {repo: hi-godot/godot-ai, why: "Lets the agent drive the Godot editor over MCP"}
+    - name: Art and effects
+      repos:
+        - {repo: 0x0funky/agent-sprite-forge, why: "One drawing to a full pixel sprite sheet"}
+        - {repo: aldegad/sprite-gen, why: "Sprites and animation atlases"}
+        - {repo: patch-gg/pixelfx, why: "244 code-only pixel effects with a Claude Code skill"}
+    - name: Publish
+      repos:
+        - {repo: nexu-io/opengame, why: "Ships to WeChat, Douyin, TikTok and other mini-game stores"}
+
+- slug: secure-app
+  title: Secure your app before launch
+  intro: Find the holes in your code, secrets and dependencies before someone else does.
+  lede: "Before launch, run four checks: review the code for vulnerabilities, scan git history for leaked keys, check dependencies and config, then attack the running app the way an outsider would. If your product calls an LLM, test it for prompt injection too. These open-source tools cover each check."
+  ask: "What should I check before launching my app?"
+  steps:
+    - name: Review the code
+      repos:
+        - {repo: cloudflare/security-audit-skill, why: "Multi-agent audit that re-checks each finding"}
+        - {repo: anthropics/claude-code-security-review, why: "AI security review on every pull request"}
+        - {repo: openai/codex-security, why: "Finds, validates and fixes vulnerabilities"}
+        - {repo: semgrep/semgrep, why: "Rule-based checks for unsafe patterns in CI"}
+    - name: Secrets
+      repos:
+        - {repo: trufflesecurity/trufflehog, why: "Finds leaked keys in git history and checks if they still work"}
+        - {repo: Infisical/infisical, why: "Keep keys and certificates out of the code"}
+    - name: Dependencies and config
+      repos:
+        - {repo: aquasecurity/trivy, why: "Scans containers, Kubernetes and Terraform"}
+    - name: Attack it
+      repos:
+        - {repo: usestrix/strix, why: "AI attacks the running app and writes a reproducible exploit"}
+        - {repo: projectdiscovery/nuclei, why: "Scans live services for known vulnerabilities"}
+    - name: If your app uses AI
+      repos:
+        - {repo: microsoft/PyRIT, why: "Automated jailbreak and prompt-injection tests"}
+        - {repo: NVIDIA/SkillSpector, why: "Scan an agent skill before you install it"}
+    - name: Compliance
+      repos:
+        - {repo: trycompai/comp, why: "Open-source SOC 2 prep instead of Vanta or Drata"}
+
+- slug: logo-brand
+  title: Design a logo and brand look
+  intro: Get a logo, colors, icons and a written style the rest of your tools can follow.
+  lede: "A small team can get a logo, an accessible palette, matching icons and a written style guide without a design agency. Explore logo directions with an agent skill, build colours that pass contrast, then write the brand into a DESIGN.md that every coding agent reads before it designs."
+  ask: "How do I design a logo and brand look?"
+  steps:
+    - name: Logo
+      repos:
+        - {repo: neonwatty/logo-designer-skill, why: "Guided SVG logo exploration and refinement"}
+    - name: Colors and type
+      repos:
+        - {repo: adobe/leonardo, why: "Palettes built to hit contrast targets"}
+        - {repo: chenglou/pretext, why: "Fast, accurate text measurement and layout"}
+    - name: Write the brand down
+      repos:
+        - {repo: google-labs-code/design.md, why: "One file every agent reads before it designs"}
+        - {repo: VoltAgent/awesome-design-md, why: "Examples from real brands to start from"}
+    - name: Icons and imagery
+      repos:
+        - {repo: lucide-icons/lucide, why: "A consistent icon set to pair with the logo"}
+        - {repo: kubai087/kubai-icons, why: "Generate a matching animated icon set"}
+        - {repo: danielgatis/rembg, why: "Clean cut-outs for brand imagery"}
+        - {repo: yang0/handraw-style, why: "Pick a hand-drawn illustration style by number"}
+
+- slug: b2b-outbound
+  title: Run B2B outbound and sales
+  intro: Find the right accounts, reach them, and learn from the deals you close.
+  lede: "Sharpen your positioning, find accounts that match it, reach them on email and LinkedIn, and learn from the deals you win. These open-source agents and skills handle each step, from copy frameworks to lead finding, a self-hosted inbox and closed-won analysis."
+  ask: "What open-source tools help with B2B outbound?"
+  steps:
+    - name: Positioning and copy
+      repos:
+        - {repo: coreyhaines31/marketingskills, why: "Growth, copy and conversion skills"}
+        - {repo: shawnpang/startup-founder-skills, why: "Sales, fundraising and hiring playbooks for your agent"}
+    - name: Find and reach accounts
+      repos:
+        - {repo: eracle/OpenOutreach, why: "Describe your product, get matching B2B leads and send email"}
+        - {repo: timscheuerai/linkedin-funnel, why: "LinkedIn content, engagement and DM conversion"}
+        - {repo: hieunc229/mailflare, why: "Self-hosted inbox on your own domain"}
+    - name: Content that supports sales
+      repos:
+        - {repo: langchain-ai/social-media-agent, why: "Turns links into X and LinkedIn drafts you approve"}
+        - {repo: gooseworks-ai/goose-skills, why: "Ads, content, lead gen and scraping from one skill set"}
+    - name: Learn from wins
+      repos:
+        - {repo: freckle-io/deal-closed-analysis-skill, why: "Finds patterns in closed-won deals to sharpen targeting"}
+
+- slug: get-found
+  title: Get found on Google and in AI answers
+  intro: Fix technical SEO, track rankings, and show up when people ask ChatGPT or Perplexity.
+  lede: "Search now happens on Google and inside ChatGPT, Perplexity and Google's AI answers. Audit your site for both, track keywords and rankings, see how AI engines describe you and your competitors, then build links. These open-source tools do it without a paid SEO suite."
+  ask: "How do I get found in Google and AI answers?"
+  steps:
+    - name: Audit
+      repos:
+        - {repo: zubair-trabzada/geo-seo-claude, why: "SEO and AI-search audit inside Claude Code"}
+        - {repo: Illyism/seo-skills, why: "Technical SEO, SERP and GEO workflows for agents"}
+    - name: Research and track
+      repos:
+        - {repo: every-app/open-seo, why: "Self-hosted keywords, rank tracking and backlinks"}
+        - {repo: chainepic/gsc-bing-yandex-dashboard, why: "Google, Bing and Yandex webmaster data in one place"}
+    - name: AI answers (GEO)
+      repos:
+        - {repo: BeatAPI/BeatGEO, why: "Tracks brand mentions in AI answers and crawler access"}
+        - {repo: Albert-Weasker/niubigeo, why: "See how AI describes you and your competitors"}
+        - {repo: aaron-he-zhu/seo-geo-claude-skills, why: "SEO and GEO tasks as agent skills"}
+    - name: Links
+      repos:
+        - {repo: flaqai/backlink_skills, why: "Submits your product to 743 directories"}
+        - {repo: s87343472/backlink-pilot, why: "Paced submissions to directories and awesome lists"}
+
+- slug: launch-video
+  title: Make a product launch or demo video
+  intro: Code your promo video, record a clean demo, and add voice and music.
+  lede: "The fastest launch videos today are written as code: HTML or React that renders to MP4, driven by a coding agent. Add a clean screen-recorded demo, an AI voiceover and music, then cut captions and vertical versions. Each repo below handles one part of that pipeline."
+  ask: "How do I make a product launch video?"
+  steps:
+    - name: Motion as code
+      repos:
+        - {repo: heygen-com/hyperframes, why: "Write HTML, render MP4, driven by Claude Code"}
+        - {repo: remotion-dev/remotion, why: "Make videos with React"}
+        - {repo: remotion-dev/skills, why: "Teaches your agent Remotion"}
+    - name: Promo recipes
+      repos:
+        - {repo: Vincentwei1021/video-shotcraft, why: "Editable cinematic promos from shot recipes"}
+        - {repo: feitangyuan/onetake, why: "One-take product launch animation with a coding agent"}
+        - {repo: alchaincyf/huashu-motion, why: "Cinematic promo with auto soundtrack"}
+    - name: Screen demos
+      repos:
+        - {repo: getopenscreen/openscreen, why: "Turns a screen recording into a polished demo"}
+        - {repo: obsproject/obs-studio, why: "Record the screen"}
+    - name: Voice and music
+      repos:
+        - {repo: fishaudio/fish-speech, why: "Natural open-source voiceover"}
+        - {repo: ACE-Music/ACE-Step-1.5, why: "Local AI music in under 4 GB of VRAM"}
+    - name: Finish
+      repos:
+        - {repo: kajisho5/ffmpeg-skill, why: "Cuts, captions, vertical crops and export from your agent"}
+        - {repo: m-bain/whisperX, why: "Word-level captions"}
+
+- slug: social-content
+  title: Run social content on autopilot
+  intro: Plan, make and post content across X, LinkedIn, Xiaohongshu, Douyin and more.
+  lede: "Find what's trending, turn one idea into posts, image cards and short videos, then schedule them across X, LinkedIn, Xiaohongshu, Douyin and more. These open-source agents and skills cover the whole loop, including a pass that strips AI-sounding copy and a way to find creators to work with."
+  ask: "How do I automate social media content?"
+  steps:
+    - name: Find topics
+      repos:
+        - {repo: sansan0/TrendRadar, why: "Monitors trends and RSS with AI briefs"}
+    - name: Write and design posts
+      repos:
+        - {repo: JimLiu/baoyu-skills, why: "Xiaohongshu image cards as agent skills"}
+        - {repo: threerocks/article2media, why: "Turns an article into image posts and talking-head shorts"}
+        - {repo: Xiangyu-CAS/xiaohongshu-ops-skill, why: "Agent-run Xiaohongshu ops for topics, teardown, writing, review"}
+        - {repo: petergyang/no-ai-slop, why: "Strips AI-slop patterns before you post"}
+    - name: Short video
+      repos:
+        - {repo: harry0703/MoneyPrinterTurbo, why: "Topic in, short video out"}
+        - {repo: Anil-matcha/AI-Youtube-Shorts-Generator, why: "Cuts long videos into Shorts"}
+    - name: Work with creators
+      repos:
+        - {repo: beizhangnina/creator-finder, why: "Finds creators worth pitching for a launch, scored and tiered"}
+    - name: Schedule and publish
+      repos:
+        - {repo: gitroomhq/postiz-app, why: "Schedule posts across platforms, with agent support"}
+        - {repo: dreammis/social-auto-upload, why: "Auto-upload to Douyin, Xiaohongshu, Channels and more"}
+
+- slug: coding-agent
+  title: Set up your coding agent
+  intro: The skills, memory and guardrails that make Claude Code or Codex ship code you can merge.
+  lede: "Claude Code and Codex ship better code with a working method, review gates, memory across sessions and a browser they can test in. These are the open-source skills and tools that add each of those, plus where to find more."
+  ask: "How should I set up Claude Code?"
+  steps:
+    - name: Working method
+      repos:
+        - {repo: obra/superpowers, why: "A skills framework and development method"}
+        - {repo: mattpocock/skills, why: "Makes the agent question requirements before coding"}
+        - {repo: multica-ai/andrej-karpathy-skills, why: "One CLAUDE.md that avoids common LLM coding traps"}
+        - {repo: Fission-AI/OpenSpec, why: "Spec-driven development"}
+    - name: Review and ship
+      repos:
+        - {repo: garrytan/gstack, why: "Code that is reviewable, tested and safe to merge"}
+        - {repo: addyosmani/agent-skills, why: "Production-grade engineering skills"}
+    - name: Memory and plans
+      repos:
+        - {repo: thedotmack/claude-mem, why: "Carries context across sessions"}
+        - {repo: OthmanAdi/planning-with-files, why: "Plans in markdown that survive /clear"}
+    - name: Let it test in a browser
+      repos:
+        - {repo: microsoft/playwright, why: "Browser testing and automation"}
+        - {repo: vercel-labs/agent-browser, why: "Browser control from the command line for agents"}
+    - name: Find more skills
+      repos:
+        - {repo: vercel-labs/skills, why: "Install and manage skills from the CLI"}
+        - {repo: hesreallyhim/awesome-claude-code, why: "Curated Claude Code skills, agents and hooks"}
+
+- slug: scrape-web
+  title: Scrape and monitor the web
+  intro: Pull pages, feeds and social posts into something your agent can use.
+  lede: "Pull pages, feeds and social posts into clean text your agent can use: scrape normal and bot-protected sites, read social platforms from one CLI, convert files to Markdown, and keep a daily watch on topics. All open source."
+  ask: "What should I use to scrape and monitor the web?"
+  steps:
+    - name: Scrape
+      repos:
+        - {repo: D4Vinci/Scrapling, why: "From one request to a full crawl"}
+        - {repo: jo-inc/camofox-browser, why: "Stealth browser for sites with bot protection"}
+        - {repo: cloudflare/kitesurf, why: "Lightweight agent browser on Cloudflare Workers"}
+    - name: Social platforms
+      repos:
+        - {repo: Panniantong/Agent-Reach, why: "One CLI to search and read many social platforms"}
+    - name: Turn it into text
+      repos:
+        - {repo: microsoft/markitdown, why: "Converts files and office docs to Markdown"}
+    - name: Monitor
+      repos:
+        - {repo: sansan0/TrendRadar, why: "Trend and RSS monitoring with AI briefs"}
+        - {repo: Thysrael/Horizon, why: "Daily news brief from many sources"}

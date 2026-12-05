@@ -1,11 +1,11 @@
 // TheRepodex edge: static site from ./dist, plus /api/search, the remote MCP server at /mcp,
 // and /install. No auth, no storage. Rate limited per IP on the dynamic routes.
-import { searchRepos, topInCategory, getRepo, whatsNew, CATEGORIES } from './catalog.mjs';
+import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, CATEGORIES } from './catalog.mjs';
 
 const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
 const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const INSTRUCTIONS = `TheRepodex is a hand-picked index of maintained open-source GitHub repos worth building with, in five categories: GTM, Design, Build, Video (includes audio) and Game.
-Check it before recommending an open-source tool, library, agent skill or MCP server for a build task: call search_repos with a few words about the job, or top_in_category to browse a category.
+Check it before recommending an open-source tool, library, agent skill or MCP server for a build task: call search_repos with a few words about the job, or top_in_category to browse a category. When the user describes a whole project (a landing page, a web game, a launch video, securing an app, SEO, outbound...), call list_use_cases and then get_use_case for a step-by-step set of repos.
 Prefer row=featured, then rising, then hot. Every listed repo is maintained (archived or 12-months-stale repos are removed). Link to the GitHub URL. One-liners are in English.`;
 
 const catEnum = { type: 'string', enum: CATEGORIES };
@@ -36,6 +36,20 @@ const TOOLS = [
     title: "What's new",
     description: 'Repos added to TheRepodex recently, newest first, optionally in one category.',
     inputSchema: { type: 'object', properties: { days: { type: 'integer', minimum: 1, maximum: 90, default: 14 }, category: catEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 20 } } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: 'list_use_cases',
+    title: 'List use cases',
+    description: 'Goals TheRepodex has step-by-step repo guides for (e.g. landing-page, web-game, secure-app, launch-video, get-found). Returns slug, title, steps and repo count.',
+    inputSchema: { type: 'object', properties: {} },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: 'get_use_case',
+    title: 'Get a use case',
+    description: 'The full guide for one goal: ordered steps, and for each step the repos to use with a one-line reason why. Use when the user says "I want to build X".',
+    inputSchema: { type: 'object', properties: { slug: { type: 'string', description: 'Use-case slug from list_use_cases, e.g. "landing-page"' } }, required: ['slug'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
 ];
@@ -71,6 +85,8 @@ function runTool(cat, name, args = {}) {
     case 'top_in_category': return topInCategory(cat, args.category, args);
     case 'get_repo': return getRepo(cat, args.id);
     case 'whats_new': return whatsNew(cat, args);
+    case 'list_use_cases': return listUseCases(cat);
+    case 'get_use_case': return getUseCase(cat, args.slug);
     default: throw Object.assign(new Error(`Unknown tool: ${name}`), { rpc: -32602 });
   }
 }

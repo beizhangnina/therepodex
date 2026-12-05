@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+{{HEAD}}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..640;1,9..144,380..640&family=Geist:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/assets/styles.css?v={{V}}" />
+</head>
+<body data-page="{{PAGE}}">
+  <header class="page">
+    <div class="topbar">
+      <a class="back" href="/" aria-label="TheRepodex home">
+        <span class="arrow" aria-hidden="true">←</span>
+        <span class="wordmark"><span class="the">The</span>Repodex</span>
+      </a>
+      <div class="topbar-tools">
+        <a class="agent-link" href="/use/">Use cases</a>
+        <a class="agent-link" href="/#agents">For agents</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/use/">Use cases</a><span aria-hidden="true">/</span><span class="num">{{POS}}</span></nav>
+    <header class="use-head">
+      <div class="use-copy">
+        <h1 class="use-title">{{TITLE}}</h1>
+        <div class="use-sum">
+        <p class="use-lede">{{LEDE}}</p>
+        <p class="use-meta"><span class="num">{{N_STEPS}}</span> steps · <span class="num">{{N_REPOS}}</span> open-source repos · updated {{UPDATED}}</p>
+        </div>
+      </div>
+      {{HERO}}
+    </header>
+
+    <section class="glance" aria-labelledby="h-glance">
+      <h2 id="h-glance" class="glance-title">At a glance</h2>
+      <ol class="glance-list">{{GLANCE}}</ol>
+    </section>
+
+    {{STEPS}}
+
+    <section class="use-agent" aria-labelledby="h-agent">
+      <h2 id="h-agent">Hand this page to your agent</h2>
+      <p>Connected to TheRepodex? Ask: <span class="num">“{{ASK}}”</span>. The agent calls <span class="num">get_use_case("{{SLUG}}")</span> and gets these steps and repos. Not connected yet? <a href="/#agents">One command sets it up</a>.</p>
+    </section>
+
+    <nav class="use-more" aria-labelledby="h-more">
+      <h2 id="h-more" class="glance-title">More use cases</h2>
+      <ul class="goal-list goal-list-compact">{{MORE}}</ul>
+    </nav>
+  </main>
+
+  <footer class="site-foot">
+    <div class="page">
+      <span>© 2026 TheRepodex</span>
+      <ul class="foot-links">
+        {{SOURCE_LINK}}        <li><a href="/repos.json"><span class="num">/repos.json</span></a></li>
+        <li><a href="/llms.txt"><span class="num">/llms.txt</span></a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

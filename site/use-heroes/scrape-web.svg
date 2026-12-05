@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Scrape and monitor the web</title>
+<desc id="d">Sketchbook ink drawing: a hand lifts a butterfly net out of a stream of floating web pages and feed icons; one page in the net is washed in rust, caught pages land as a neat stack of text sheets, and a small clock-face radar keeps watch.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="96" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+  <pattern id="mesh" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0V14M0 0H14" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <g id="pg" stroke="#17150F" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 0H56V68H0Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M0 12H56" stroke-width="1.4"/>
+    <path d="M8 24h36M8 34h40M8 44h28M8 54h36" stroke="#6B665B" stroke-width="1.2" fill="none"/>
+  </g>
+  <g id="feed" stroke="#17150F" stroke-linecap="round">
+    <path d="M0 0H40V40H0Z" fill="#F3F0E8" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="11" cy="30" r="3.5" fill="#17150F" stroke="none"/>
+    <path d="M9 19a12 12 0 0 1 12 12M9 9a22 22 0 0 1 22 22" fill="none" stroke-width="2.2"/>
+  </g>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- stream -->
+  <path d="M120 470C400 420 700 520 1000 476S1340 430 1480 466V600C1340 570 1100 620 900 600S400 560 120 590Z" fill="url(#hl)" stroke="none" opacity=".6"/>
+  <path d="M120 470C400 420 700 520 1000 476S1340 430 1480 466" stroke-width="2"/>
+  <path d="M120 590C400 560 700 620 900 600S1340 570 1480 600" stroke-width="2"/>
+  <g stroke="#3F3B33" stroke-width="1.4">
+    <path d="M200 520c20-6 40-6 60 0M560 540c20-6 40-6 60 0M940 560c20-6 40-6 60 0M1240 520c20-6 40-6 60 0M700 576c16-4 32-4 48 0M380 570c16-4 32-4 48 0"/>
+  </g>
+  <path d="M110 610c20-4 30 4 50 0M1460 620c20-4 30 4 40 0" stroke="#D8D2C4" stroke-width="1.4"/>
+
+  <!-- pages and feeds drifting in the stream -->
+  <use href="#pg" transform="translate(230 470) rotate(-10)"/>
+  <use href="#feed" transform="translate(340 510) rotate(8)"/>
+  <use href="#pg" transform="translate(470 500) rotate(6)"/>
+  <use href="#feed" transform="translate(600 480) rotate(-12)"/>
+  <use href="#pg" transform="translate(1000 500) rotate(-6)"/>
+  <use href="#feed" transform="translate(1110 520) rotate(10)"/>
+  <!-- small current marks -->
+  <path d="M300 560h28M560 590h28M1080 590h28" stroke="#3F3B33" stroke-width="1.3"/>
+
+  <!-- the net: pages inside first -->
+  <g transform="translate(760 300)">
+    <use href="#pg" transform="translate(-50 40) rotate(-14)"/>
+    <use href="#feed" transform="translate(18 70) rotate(10)"/>
+    <!-- highlighted page: rust focal point -->
+    <g transform="translate(-6 -6) rotate(8)">
+      <path d="M0 0H62V76H0Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".93"/>
+      <path d="M0 0H62V76H0Z" stroke-width="2.4"/>
+      <path d="M0 14H62" stroke="#F3F0E8" stroke-width="2"/>
+      <path d="M8 28h40M8 40h44M8 52h30M8 64h40" stroke="#F3F0E8" stroke-width="1.8"/>
+    </g>
+  </g>
+  <!-- net bag mesh -->
+  <path d="M676 330C676 400 700 470 770 480C850 488 880 410 900 322" fill="url(#mesh)" stroke-width="2"/>
+  <!-- hoop -->
+  <ellipse cx="788" cy="326" rx="114" ry="34" transform="rotate(-4 788 326)" stroke-width="3"/>
+  <!-- drips -->
+  <path d="M740 498v10M780 504v14M820 494v8" stroke="#3F3B33" stroke-width="1.8"/>
+  <path d="M700 498c-4 8 4 12 6 4" stroke="#3F3B33" stroke-width="1.4"/>
+
+  <!-- pole + hand -->
+  <path d="M900 318L1130 150" stroke-width="7"/>
+  <path d="M900 318L1130 150" stroke="#F3F0E8" stroke-width="3"/>
+  <!-- forearm entering from the top right -->
+  <path d="M1128 186C1180 120 1240 60 1292 0H1386C1310 84 1226 172 1156 236Z" fill="#F3F0E8" stroke="none"/>
+  <path d="M1156 236C1226 172 1310 84 1386 0H1350C1290 70 1220 150 1150 214Z" fill="url(#x)" stroke="none"/>
+  <path d="M1128 186C1180 120 1240 60 1292 0M1156 236C1226 172 1310 84 1386 0" stroke-width="2.1"/>
+  <path d="M1060 236C1040 210 1050 180 1078 168C1100 158 1124 168 1130 188C1142 186 1154 196 1150 210C1162 214 1166 230 1154 238C1158 250 1146 262 1132 258C1120 274 1090 274 1076 262Z" fill="#F3F0E8" stroke-width="2.1"/>
+  <path d="M1132 258C1146 262 1158 250 1154 238C1166 230 1162 214 1150 210L1110 250Z" fill="url(#x)" stroke="none"/>
+  <path d="M1108 196c10 4 18 6 26 2M1112 222c10 4 22 2 30-4M1106 246c8 4 16 4 22 0" stroke-width="1.5"/>
+
+  <!-- path from net to the stack -->
+  <path d="M900 260C1000 120 1220 120 1290 300" stroke="#6B665B" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <path d="M1276 290l14 14 6-20" stroke="#6B665B" stroke-width="1.6"/>
+
+  <!-- neat stack of text sheets -->
+  <g stroke-width="2">
+    <path d="M1236 424H1406V444H1236Z" fill="url(#x)"/>
+    <path d="M1232 410H1402V424H1232Z" fill="#F3F0E8"/>
+    <path d="M1238 396H1408V410H1238Z" fill="#F3F0E8"/>
+    <path d="M1230 382H1400V396H1230Z" fill="#F3F0E8"/>
+    <path d="M1236 318H1406V382H1236Z" fill="#F3F0E8"/>
+    <path d="M1252 334h100M1252 348h130M1252 362h80" stroke="#6B665B" stroke-width="1.5"/>
+    <path d="M1226 444H1416" stroke-width="2.2"/>
+  </g>
+
+  <!-- clock-face radar -->
+  <g stroke-width="2.2">
+    <circle cx="380" cy="210" r="76" fill="#F3F0E8"/>
+    <circle cx="380" cy="210" r="50" stroke="#D8D2C4" stroke-width="1.4"/>
+    <circle cx="380" cy="210" r="24" stroke="#D8D2C4" stroke-width="1.4"/>
+    <path d="M380 210L380 134A76 76 0 0 1 446 172Z" fill="url(#h)" stroke-width="1.6"/>
+    <path d="M380 140v10M450 210h-10M380 280v-10M310 210h10" stroke-width="2.2"/>
+    <path d="M380 210L380 160M380 210L414 226" stroke-width="2.6"/>
+    <circle cx="380" cy="210" r="4" fill="#17150F"/>
+    <circle cx="420" cy="168" r="4" fill="#17150F" stroke="none"/>
+    <circle cx="346" cy="244" r="3" fill="#3F3B33" stroke="none"/>
+    <path d="M380 122v-12M370 108h20" stroke-width="2.4"/>
+    <path d="M464 160c10 14 14 30 12 46M478 150c12 18 18 38 14 58" stroke="#3F3B33" stroke-width="1.4"/>
+  </g>
+</g>
+</svg>

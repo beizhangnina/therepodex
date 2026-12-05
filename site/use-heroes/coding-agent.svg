@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Set up your coding agent</title>
+<desc id="d">Sketchbook ink drawing: a workbench holding a terminal window whose cursor block is washed in rust, an open toolbox with a wrench, magnifier, memory notebook and review checklist, a plan document pinned to the wall and a small browser window showing a check mark.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="85" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-40%" y="-40%" width="180%" height="180%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- wall line + pegboard dots -->
+  <path d="M140 84H1460" stroke="#D8D2C4" stroke-width="1.3"/>
+  <g stroke="#D8D2C4" stroke-width="3">
+    <path d="M1260 120h1M1290 120h1M1320 120h1M1350 120h1M1380 120h1M1410 120h1M1260 150h1M1290 150h1M1320 150h1M1350 150h1M1380 150h1M1410 150h1M1260 180h1M1290 180h1M1320 180h1M1350 180h1M1380 180h1M1410 180h1"/>
+  </g>
+
+  <!-- pinned plan document -->
+  <g transform="translate(286 112) rotate(-3)">
+    <path d="M6 6H196V266H6Z" fill="url(#hl)" stroke="none"/>
+    <path d="M0 0H190V260H0Z" fill="#F3F0E8" stroke-width="2"/>
+    <circle cx="95" cy="8" r="7" fill="#3F3B33" stroke="none"/>
+    <path d="M24 40h110" stroke-width="5"/>
+    <g stroke-width="1.8">
+      <path d="M24 78h16v16H24zM24 118h16v16H24zM24 158h16v16H24zM24 198h16v16H24z"/>
+      <path d="M27 86l5 5 9-12M27 126l5 5 9-12"/>
+      <path d="M54 86h104M54 126h86M54 166h110M54 206h70" stroke="#6B665B" stroke-width="1.5"/>
+      <path d="M54 136h60M54 176h40" stroke="#D8D2C4" stroke-width="1.3"/>
+    </g>
+  </g>
+
+  <!-- workbench -->
+  <path d="M180 520H1440V552H180Z" fill="#F3F0E8" stroke-width="2.4"/>
+  <path d="M180 536H1440V552H180Z" fill="url(#h)" stroke="none"/>
+  <path d="M212 552V680M1408 552V680M240 552V672M1380 552V672" stroke-width="2.2"/>
+  <path d="M212 640H1408" stroke-width="1.8"/>
+  <path d="M212 640H1408V650H212Z" fill="url(#hl)" stroke="none"/>
+
+  <!-- terminal shadow + window -->
+  <path d="M544 186H1004V506H544Z" fill="url(#x)" stroke="none" opacity=".5"/>
+  <g transform="translate(520 164)">
+    <path d="M0 0H460V320H0Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M0 0H460V34H0Z" fill="url(#h)" stroke-width="2"/>
+    <circle cx="20" cy="17" r="6" fill="#F3F0E8"/><circle cx="40" cy="17" r="6" fill="#F3F0E8"/><circle cx="60" cy="17" r="6" fill="#F3F0E8"/>
+    <g stroke-width="2.4">
+      <path d="M24 62l12 10-12 10"/>
+      <path d="M48 72h150" stroke="#3F3B33"/>
+      <path d="M48 100h220M48 122h180M48 144h240" stroke="#6B665B" stroke-width="2"/>
+      <path d="M48 166l8 8 14-16" stroke="#3F3B33"/>
+      <path d="M80 168h120" stroke="#6B665B" stroke-width="2"/>
+      <path d="M24 204l12 10-12 10"/>
+      <path d="M48 214h96" stroke="#3F3B33"/>
+      <path d="M48 242h200M48 264h140" stroke="#6B665B" stroke-width="2"/>
+      <path d="M24 290l12 10-12 10" />
+    </g>
+    <!-- blinking cursor: the rust focal point -->
+    <path d="M52 286H72V312H52Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".95"/>
+    <path d="M52 286H72V312H52Z" stroke-width="2"/>
+    <path d="M82 290c6 4 8 8 8 12s-2 8-8 12" stroke="#3F3B33" stroke-width="1.4"/>
+  </g>
+  <!-- terminal stand -->
+  <path d="M730 484v20h40v-20M710 518h80" stroke-width="2.2"/>
+
+  <!-- toolbox -->
+  <g stroke-width="2.2">
+    <!-- tools sticking out (drawn first) -->
+    <!-- wrench -->
+    <path d="M1052 420L1066 296" stroke-width="10"/>
+    <path d="M1052 420L1066 296" stroke="#F3F0E8" stroke-width="5"/>
+    <path d="M1054 300c-16-6-22-24-14-38l14 10 10-6 2-18c16 4 24 22 16 38" fill="#F3F0E8"/>
+    <!-- magnifier -->
+    <path d="M1112 420L1126 340" stroke-width="6"/>
+    <circle cx="1132" cy="312" r="28" fill="#F3F0E8"/>
+    <path d="M1116 300c6-8 14-10 22-8" stroke="#6B665B" stroke-width="1.4"/>
+    <!-- memory notebook -->
+    <path d="M1168 420V316H1238V420Z" fill="#F3F0E8"/>
+    <path d="M1180 316V420" stroke-width="1.6"/>
+    <path d="M1162 330h12M1162 350h12M1162 370h12M1162 390h12" stroke-width="2"/>
+    <path d="M1192 336h34M1192 350h26" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M1170 316H1238V330H1170Z" fill="url(#hl)" stroke="none"/>
+    <!-- review checklist on clipboard -->
+    <path d="M1256 420V300H1330V420Z" fill="#F3F0E8"/>
+    <path d="M1278 294h30v14h-30z" fill="url(#x)" stroke-width="1.8"/>
+    <path d="M1268 324l5 5 9-11M1268 350l5 5 9-11M1268 378h10v10h-10z" stroke-width="1.6"/>
+    <path d="M1290 328h28M1290 354h22M1290 384h28" stroke="#6B665B" stroke-width="1.4"/>
+    <!-- box body -->
+    <path d="M1020 410H1350V520H1020Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M1020 410H1350V440H1020Z" fill="url(#x)" stroke-width="2"/>
+    <path d="M1020 410L1000 388H1330L1350 410" fill="#EAE5D9" stroke-width="2"/>
+    <path d="M1160 470h50v14h-50z" fill="url(#h)" stroke-width="1.8"/>
+    <path d="M1320 410V520H1350V410Z" fill="url(#h)" stroke="none"/>
+  </g>
+
+  <!-- small browser window with check -->
+  <g transform="translate(1250 140) rotate(3)">
+    <path d="M8 8H180V128H8Z" fill="url(#x)" stroke="none" opacity=".5"/>
+    <path d="M0 0H172V120H0Z" fill="#F3F0E8" stroke-width="2.2"/>
+    <path d="M0 22H172" stroke-width="1.8"/>
+    <circle cx="14" cy="11" r="4"/><circle cx="28" cy="11" r="4"/>
+    <circle cx="86" cy="70" r="32" stroke-width="2"/>
+    <path d="M70 70l12 12 22-26" stroke-width="4"/>
+  </g>
+  <!-- cable from terminal to the browser -->
+  <path d="M980 300C1060 290 1120 220 1250 210" stroke="#6B665B" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- mug, left on bench -->
+  <g stroke-width="2.2">
+    <path d="M360 440h60v76h-60z" fill="#F3F0E8"/>
+    <path d="M394 440h26v76h-26z" fill="url(#h)" stroke="none"/>
+    <path d="M420 456c22 0 22 40 0 40"/>
+    <path d="M378 424c-6-8 6-14 0-22M400 424c-6-8 6-14 0-22" stroke="#6B665B" stroke-width="1.4"/>
+  </g>
+</g>
+</svg>

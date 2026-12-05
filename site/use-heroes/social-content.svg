@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Run social content on autopilot</title>
+<desc id="d">Sketchbook ink drawing: a hand releases a rust post card mid-air toward an empty slot in a calendar grid already filling with post cards; phone frames with image cards and a short-video play symbol stand to the left and a small rising trend arrow to the right.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="74" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="8" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+  <!-- small post card that fits a calendar cell -->
+  <g id="post" stroke="#17150F" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 0H64V70H0Z" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M6 6H58V40H6Z" fill="url(#hl)" stroke-width="1.2"/>
+    <path d="M6 40L24 22L36 32L46 24L58 36" fill="none" stroke-width="1.2"/>
+    <path d="M8 50h40M8 60h28" stroke="#6B665B" stroke-width="1.2" fill="none"/>
+  </g>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M140 640H1460" stroke="#D8D2C4" stroke-width="1.5"/>
+
+  <!-- calendar shadow + body -->
+  <path d="M582 196H1202V636H582Z" fill="url(#x)" stroke="none" opacity=".5"/>
+  <path d="M560 176H1180V616H560Z" fill="#F3F0E8" stroke-width="2.4"/>
+  <path d="M560 176H1180V236H560Z" fill="url(#h)" stroke-width="2.2"/>
+  <!-- binder rings -->
+  <path d="M660 196v-36a12 12 0 0 1 24 0v36M1056 196v-36a12 12 0 0 1 24 0v36" stroke-width="2.4"/>
+  <circle cx="672" cy="206" r="6" fill="#F3F0E8" stroke-width="1.8"/><circle cx="1068" cy="206" r="6" fill="#F3F0E8" stroke-width="1.8"/>
+  <!-- grid 7 x 4 -->
+  <path d="M560 336H1180M560 430H1180M560 524H1180" stroke-width="1.6"/>
+  <path d="M648 236V616M737 236V616M825 236V616M914 236V616M1002 236V616M1091 236V616" stroke-width="1.6"/>
+  <path d="M568 250h20M657 250h20M745 250h20M834 250h20M922 250h20M1011 250h20M1099 250h20" stroke="#3F3B33" stroke-width="1.6"/>
+  <!-- posts already scheduled -->
+  <use href="#post" x="572" y="260"/>
+  <use href="#post" x="749" y="260"/>
+  <use href="#post" x="926" y="260"/>
+  <use href="#post" x="660" y="354"/>
+  <use href="#post" x="837" y="354"/>
+  <use href="#post" x="1103" y="354"/>
+  <use href="#post" x="572" y="448"/>
+  <use href="#post" x="749" y="448"/>
+  <use href="#post" x="1014" y="448"/>
+  <use href="#post" x="660" y="540"/>
+  <use href="#post" x="926" y="540"/>
+  <!-- empty target slot -->
+  <path d="M1012 348h70v74h-70z" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="5 6"/>
+
+  <!-- hand releasing from top right -->
+  <path d="M1400 0C1388 56 1360 92 1324 110C1302 120 1296 140 1310 148C1326 154 1342 142 1354 132L1346 172C1344 186 1360 188 1366 174L1376 140L1380 180C1382 194 1398 192 1398 178L1398 138L1410 168C1414 180 1430 176 1426 162L1414 118C1434 88 1462 46 1482 0Z" fill="#F3F0E8" stroke-width="2.1"/>
+  <path d="M1414 118C1434 88 1462 46 1482 0H1446C1440 50 1424 90 1404 116Z" fill="url(#x)" stroke="none"/>
+  <path d="M1356 128c6-4 12-4 18 0M1380 130c6-4 12-4 16 2" stroke-width="1.4"/>
+
+  <!-- arc of the drop -->
+  <path d="M1330 200C1250 220 1150 260 1094 330" stroke="#6B665B" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <path d="M1250 168c10 6 16 14 18 24M1272 160c12 8 18 18 20 30" stroke="#3F3B33" stroke-width="1.4"/>
+
+  <!-- the post card mid-air: rust focal point -->
+  <g transform="translate(1166 196) rotate(-14)">
+    <path d="M0 0H76V84H0Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".92"/>
+    <path d="M0 0H76V84H0Z" stroke-width="2.4"/>
+    <path d="M8 8H68V48H8Z" stroke="#F3F0E8" stroke-width="1.8"/>
+    <path d="M8 48L28 28L42 40L54 30L68 44" stroke="#F3F0E8" stroke-width="1.8"/>
+    <path d="M10 60h46M10 72h30" stroke="#F3F0E8" stroke-width="1.8"/>
+  </g>
+
+  <!-- phones, left -->
+  <g stroke-width="2.2">
+    <path d="M276 196h150a16 16 0 0 1 16 16v290a16 16 0 0 1-16 16h-150a16 16 0 0 1-16-16v-290a16 16 0 0 1 16-16z" fill="#F3F0E8"/>
+    <path d="M330 210h42" stroke-width="2"/>
+    <path d="M276 232H426V330H276Z" fill="url(#hl)" stroke-width="1.6"/>
+    <circle cx="390" cy="260" r="12" stroke-width="1.6"/>
+    <path d="M276 330L322 284L350 306L374 290L426 324" stroke-width="1.6"/>
+    <path d="M280 352h120M280 368h90" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M276 392H426V480H276Z" fill="url(#hl)" stroke-width="1.6"/>
+    <path d="M286 500h10M318 500h10M350 500h10" stroke-width="2.4"/>
+  </g>
+  <g stroke-width="2.2">
+    <path d="M436 266h130a16 16 0 0 1 16 16v290a16 16 0 0 1-16 16h-130a16 16 0 0 1-16-16v-290a16 16 0 0 1 16-16z" fill="#F3F0E8"/>
+    <path d="M420 282V572l8 14c-6-10-8-18-8-28z" fill="url(#x)" stroke="none"/>
+    <path d="M484 280h36" stroke-width="2"/>
+    <path d="M436 300H566V540H436Z" fill="url(#x)" stroke-width="1.6"/>
+    <circle cx="501" cy="420" r="30" fill="#F3F0E8" stroke-width="2.2"/>
+    <path d="M492 404v32l26-16z" fill="#17150F" stroke-width="1.6"/>
+    <path d="M446 528h110" stroke="#F3F0E8" stroke-width="3"/>
+    <path d="M446 528h46" stroke-width="3"/>
+  </g>
+
+  <!-- trend arrow, lower right -->
+  <g stroke-width="2.2">
+    <path d="M1236 600V450M1236 600H1430" stroke="#3F3B33" stroke-width="1.6"/>
+    <path d="M1246 580L1290 548L1320 566L1366 510L1410 476"/>
+    <path d="M1388 474l24 0 -2 24"/>
+    <path d="M1246 580L1290 548L1320 566L1366 510L1410 476V600H1246Z" fill="url(#hl)" stroke="none"/>
+  </g>
+</g>
+</svg>

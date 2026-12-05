@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Make a small web game</title>
+<desc id="d">Sketchbook ink drawing: a browser window shows a little pixel character in rust mid-jump between platforms; paper notes float from an idea lightbulb into the screen, a sprite-sheet strip is pinned beside it and arrow keys are sketched below.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+  <path id="note" d="M0 0H34V26L26 34H0ZM34 26H26V34" />
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- desk line -->
+  <path d="M120 610H1480" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M200 622H1400" stroke="#D8D2C4" stroke-width="1"/>
+
+  <!-- idea lightbulb -->
+  <g stroke-width="2">
+    <path d="M300 330C262 312 246 280 246 250C246 206 280 176 320 176C360 176 394 206 394 250C394 280 378 312 340 330V352H300Z" fill="#F3F0E8"/>
+    <path d="M320 178C360 178 392 208 392 250C392 280 376 310 340 330V352H322Z" fill="url(#h)" stroke="none"/>
+    <path d="M300 362h40M302 372h36M308 382h24" stroke-width="2"/>
+    <path d="M306 330c-4-30 0-60 14-74c14 14 18 44 14 74" stroke="#3F3B33" stroke-width="1.5"/>
+    <path d="M320 150v-20M268 166l-12-14M372 166l12-14M232 236h-18M408 236h18" stroke="#3F3B33" stroke-width="1.6"/>
+  </g>
+
+  <!-- notes flowing into the screen -->
+  <path d="M396 230C430 170 450 160 480 200" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="6 8"/>
+  <path d="M396 290C436 300 450 330 482 330" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="6 8"/>
+  <use href="#note" transform="translate(400 160) rotate(-14)" fill="#F3F0E8" stroke-width="1.6"/>
+  <use href="#note" transform="translate(420 300) rotate(10)" fill="#F3F0E8" stroke-width="1.6"/>
+  <use href="#note" transform="translate(360 400) rotate(-6)" fill="url(#hl)" stroke-width="1.6"/>
+  <path d="M407 170h18M407 178h12M427 312h18M427 320h12" stroke="#6B665B" stroke-width="1.2"/>
+
+  <!-- browser shadow -->
+  <path d="M488 128H1148V568H488Z" fill="url(#x)" stroke="none" opacity=".5"/>
+
+  <!-- game screen -->
+  <g transform="translate(470 110)">
+    <path d="M0 0H660V440H0Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M0 38H660" stroke-width="2"/>
+    <circle cx="22" cy="19" r="6"/><circle cx="42" cy="19" r="6"/><circle cx="62" cy="19" r="6"/>
+    <path d="M160 10H500V28H160Z" fill="#EAE5D9" stroke-width="1.4"/>
+    <!-- distant skyline -->
+    <path d="M14 220h40v-30h30v20h40v-50h34v40h50v-24h44v36h60v-44h40v30h56v-20h50v34h46v-26h60v40h40v-18h40" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M14 222H646V250H14Z" fill="url(#hl)" stroke="none"/>
+    <!-- cloud -->
+    <path d="M470 100c4-16 26-18 32-4c8-10 28-6 28 8c12 0 14 18 0 18h-60c-12 0-12-20 0-22z" stroke="#3F3B33" stroke-width="1.6"/>
+    <!-- ground blocks -->
+    <path d="M0 380H660V440H0Z" fill="url(#x)" stroke-width="2"/>
+    <path d="M0 380H660M40 380v60M100 380v60M160 380v60M220 380v60M280 380v60M340 380v60M400 380v60M460 380v60M520 380v60M580 380v60M640 380v60M0 410H660" stroke-width="1.4"/>
+    <!-- platforms -->
+    <path d="M70 300H220V326H70ZM300 250H430V276H300ZM500 196H630V222H500Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M70 314H220V326H70ZM300 264H430V276H300ZM500 210H630V222H500Z" fill="url(#h)" stroke="none"/>
+    <!-- coins -->
+    <circle cx="350" cy="214" r="9" stroke-width="1.8"/><circle cx="380" cy="214" r="9" stroke-width="1.8"/>
+    <circle cx="556" cy="160" r="9" stroke-width="1.8"/>
+    <path d="M350 208v12M380 208v12M556 154v12" stroke-width="1.2"/>
+    <!-- jump arc -->
+    <path d="M190 296C220 180 300 140 380 172" stroke="#3F3B33" stroke-width="1.5" stroke-dasharray="5 7"/>
+    <!-- pixel character mid-jump: the rust focal point -->
+    <g transform="translate(246 128)">
+      <path d="M8 0h24v8h8v16h-8v8h16v8h8v8h-8v-8h-8v16h8v16h-8v-8h-16v8h-8v-16h-8v-8h-8v-8h8v-8h8v-8h-8V0z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".92"/>
+      <path d="M8 0h24v8h8v16h-8v8h16v8h8v8h-8v-8h-8v16h8v16h-8v-8h-16v8h-8v-16h-8v-8h-8v-8h8v-8h8v-8h-8V0z" stroke-width="2.2"/>
+      <path d="M24 10h6v6h-6z" fill="#F3F0E8" stroke-width="1.2"/>
+      <path d="M-18 44h-14M-14 58h-20M-6 72h-14" stroke="#3F3B33" stroke-width="1.6"/>
+    </g>
+    <!-- enemy blob on ground -->
+    <path d="M560 380c0-22 40-22 40 0z" fill="url(#h)" stroke-width="1.8"/>
+  </g>
+
+  <!-- sprite sheet strip, pinned -->
+  <g transform="translate(1176 130) rotate(4)">
+    <path d="M0 0H232V64H0Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M58 0v64M116 0v64M174 0v64" stroke="#6B665B" stroke-width="1.2"/>
+    <g fill="url(#h)" stroke-width="1.4">
+      <path d="M20 14h16v12h-16zM22 26h12v14h-12zM22 40h4v12h-4zM30 40h4v12h-4z"/>
+      <path d="M78 14h16v12h-16zM80 26h12v14h-12zM76 40h6v10h-6zM90 40h6v12h-6z"/>
+      <path d="M136 10h16v12h-16zM138 22h12v14h-12zM132 36h8v8h-8zM148 36h8v8h-8z"/>
+      <path d="M194 14h16v12h-16zM196 26h12v14h-12zM192 40h8v10h-8zM204 40h4v12h-4z"/>
+    </g>
+    <circle cx="116" cy="-4" r="6" fill="#3F3B33" stroke="none"/>
+  </g>
+
+  <!-- arrow keys -->
+  <g stroke-width="2">
+    <path d="M1258 404h56v52h-56z" fill="#F3F0E8"/>
+    <path d="M1196 464h56v52h-56zM1258 464h56v52h-56zM1320 464h56v52h-56z" fill="#F3F0E8"/>
+    <path d="M1196 516h180v10h-180z" fill="url(#x)" stroke-width="1.6"/>
+    <path d="M1258 456h56v8h-56z" fill="url(#x)" stroke="none"/>
+    <path d="M1286 440v-22M1276 428l10-10 10 10" stroke-width="2.2"/>
+    <path d="M1236 490h-24M1222 480l-10 10 10 10" stroke-width="2.2"/>
+    <path d="M1286 478v22M1276 490l10 10 10-10" stroke-width="2.2"/>
+    <path d="M1336 490h24M1350 480l10 10-10 10" stroke-width="2.2"/>
+  </g>
+</g>
+</svg>

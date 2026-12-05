@@ -185,8 +185,6 @@ export async function build({ now = Date.now() } = {}) {
     potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' },
   };
   const HEAD_HOME = headTags({ title: HOME_META.title, desc: HOME_META.seo, path: '/', jsonld: homeLD });
-  const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink });
-  await writeFile(join(DIST, 'index.html'), index);
 
   const catTpl = await readFile(join(SRC, 'category.html'), 'utf8');
   for (const [i, c] of CATEGORIES.entries()) {
@@ -226,6 +224,71 @@ export async function build({ now = Date.now() } = {}) {
     await writeFile(join(DIST, catId(c), 'index.html'), html);
   }
 
+  // ---- use cases: /use/ and /use/<slug>/ (data/use-cases.yaml) ----
+  const byId = new Map(repos.map((x) => [x.r.id.toLowerCase(), x]));
+  const useCases = ((await readYAML(join(DATA, 'use-cases.yaml'), [])) || []).map((u) => {
+    const steps = (u.steps || []).map((s) => ({
+      name: s.name,
+      repos: (s.repos || []).map((e) => {
+        const x = byId.get(String(e.repo).toLowerCase());
+        if (!x) console.warn(`use case ${u.slug}: ${e.repo} is not in the catalog; skipped`);
+        return x ? { x, why: e.why } : null;
+      }).filter(Boolean),
+    })).filter((s) => s.repos.length);
+    return { ...u, steps, n: steps.reduce((a, s) => a + s.repos.length, 0) };
+  }).filter((u) => u.steps.length);
+  const usePath = (u) => `/use/${u.slug}/`;
+  const useUpdated = (u) => u.steps.flatMap((s) => s.repos.map(({ x }) => firstSeen[x.r.id])).filter(Boolean).sort().at(-1) || today;
+  const goalItem = (u, i, compact, thumb) => `<li><a class="goal${thumb ? ' goal-thumb' : ''}" href="${usePath(u)}">${thumb ? `<img class="goal-img" src="/use/${u.slug}/hero.svg?v=${V}" alt="" width="1600" height="720" loading="lazy" />` : ''}<span class="goal-no num">${pad(i + 1, 2)}</span>`
+    + `<span class="goal-text"><span class="goal-title">${escHTML(u.title)}</span>${compact ? '' : `<span class="goal-intro">${escHTML(u.intro)}</span>`}</span>`
+    + `<span class="goal-n"><span class="num">${u.n}</span> repos</span><span class="goal-go" aria-hidden="true">→</span></a></li>`;
+  const goalsHTML = useCases.map((u, i) => goalItem(u, i, false)).join('');
+  const useTpl = await readFile(join(SRC, 'use.html'), 'utf8');
+  for (const [i, u] of useCases.entries()) {
+    const path = usePath(u);
+    const hasHero = await readFile(join(SRC, 'use-heroes', `${u.slug}.svg`)).then(() => true, () => false);
+    if (hasHero) { await mkdir(join(DIST, 'use', u.slug), { recursive: true }); await cp(join(SRC, 'use-heroes', `${u.slug}.svg`), join(DIST, 'use', u.slug, 'hero.svg')); }
+    const ld = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'WebPage', name: u.title, url: SITE + path, description: u.intro, inLanguage: 'en', dateModified: useUpdated(u), isPartOf: { '@type': 'WebSite', url: `${SITE}/` },
+          mainEntity: { '@type': 'ItemList', numberOfItems: u.n, itemListElement: u.steps.flatMap((s) => s.repos).map(({ x, why }, k) => ({ '@type': 'ListItem', position: k + 1, name: x.r.full_name, url: x.r.html_url, description: why })) } },
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'TheRepodex', item: `${SITE}/` },
+          { '@type': 'ListItem', position: 2, name: 'Use cases', item: `${SITE}/use/` },
+          { '@type': 'ListItem', position: 3, name: u.title, item: SITE + path },
+        ] },
+      ],
+    };
+    const stepsHTML = u.steps.map((s, k) => `<section class="shelf use-step" aria-labelledby="h-step-${k + 1}">
+      <header class="shelf-head"><div class="shelf-title"><span class="shelf-no">Step ${pad(k + 1, 2)}</span><h2 id="h-step-${k + 1}">${escHTML(s.name)}</h2><p class="shelf-count">${s.repos.length} ${words(s.repos.length)}</p></div></header>
+      <ul class="grid use-grid">${s.repos.map(({ x, why }) => `<li class="use-item"><p class="use-why">${escHTML(why)}</p>${Card.card(toCard(x), {})}</li>`).join('')}</ul>
+    </section>`).join('\n    ');
+    const glance = u.steps.map((s, k) => `<li><span class="glance-no num">${pad(k + 1, 2)}</span><span class="glance-step">${escHTML(s.name)}</span><span class="glance-repos">${s.repos.map(({ x }) => `<a href="${x.r.html_url}" target="_blank" rel="noopener">${escHTML(x.r.name)}</a>`).join(', ')}</span></li>`).join('');
+    const others = useCases.map((o, j) => [o, j]).filter(([o]) => o !== u);
+    const html = fill(useTpl, {
+      V, PAGE: 'use', SOURCE_LINK: sourceLink, SLUG: u.slug,
+      HEAD: headTags({ title: `${u.title}: open-source repos, step by step | TheRepodex`.length <= 70 ? `${u.title}: open-source repos, step by step | TheRepodex` : `${u.title} | TheRepodex`, desc: `${u.intro} ${u.n} hand-picked open-source GitHub repos in ${u.steps.length} steps, with live stars.`.slice(0, 160), path, jsonld: ld }),
+      POS: `${pad(i + 1, 2)} / ${pad(useCases.length, 2)}`, TITLE: escHTML(u.title), LEDE: escHTML(u.lede || u.intro),
+      N_STEPS: String(u.steps.length), N_REPOS: String(u.n), UPDATED: longDate(useUpdated(u)),
+      HERO: hasHero ? `<figure class="use-hero"><img src="/use/${u.slug}/hero.svg?v=${V}" alt="${escHTML(u.hero_alt || u.title)}" width="1600" height="720" /></figure>` : '',
+      GLANCE: glance, STEPS: stepsHTML, ASK: escHTML(u.ask || `What should I use to ${u.title.charAt(0).toLowerCase()}${u.title.slice(1)}?`),
+      MORE: others.slice(0, 4).map(([o, j]) => goalItem(o, j, true)).join(''),
+    });
+    await mkdir(join(DIST, 'use', u.slug), { recursive: true });
+    await writeFile(join(DIST, 'use', u.slug, 'index.html'), html);
+  }
+  const useIndexLD = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Use cases | TheRepodex', url: `${SITE}/use/`, inLanguage: 'en',
+    mainEntity: { '@type': 'ItemList', numberOfItems: useCases.length, itemListElement: useCases.map((u, k) => ({ '@type': 'ListItem', position: k + 1, name: u.title, url: SITE + usePath(u) })) } };
+  await writeFile(join(DIST, 'use', 'index.html'), fill(await readFile(join(SRC, 'use-index.html'), 'utf8'), {
+    V, PAGE: 'use-index', SOURCE_LINK: sourceLink, N: String(useCases.length), GOALS: useCases.map((u, i) => goalItem(u, i, false, true)).join(''),
+    INTRO: 'Start from what you want to make. Each page walks through the job step by step, with the open-source repos worth using at each step and why.',
+    HEAD: headTags({ title: 'Use cases: open-source repos by goal | TheRepodex', desc: 'Start from a goal: landing pages, web games, security, branding, outbound, SEO and GEO, launch videos, social content, coding agents and scraping. Repos step by step.', path: '/use/', jsonld: useIndexLD }),
+  }));
+
+  const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink, GOALS: goalsHTML });
+  await writeFile(join(DIST, 'index.html'), index);
+
   // ---- privacy ----
   const privacy = fill(await readFile(join(SRC, 'privacy.html'), 'utf8'), {
     V, HEAD: headTags({ title: 'Privacy | TheRepodex', desc: 'What TheRepodex, its search API and its MCP server collect: no accounts, no cookies of our own, aggregate analytics and short-lived request logs.', path: '/privacy' }),
@@ -250,6 +313,10 @@ export async function build({ now = Date.now() } = {}) {
       created_at: r.created_at, pushed_at: r.pushed_at, archived: r.archived, topics: r.topics, homepage: r.homepage,
       row: r.row, added_at: firstSeen[r.id], source_post: r.source_post || null, description_github: r.description,
     })),
+    use_cases: useCases.map((u) => ({
+      slug: u.slug, title: u.title, intro: u.intro, url: SITE + usePath(u),
+      steps: u.steps.map((st) => ({ name: st.name, repos: st.repos.map(({ x, why }) => ({ id: x.r.full_name, why })) })),
+    })),
   };
   await writeFile(join(DIST, 'repos.json'), JSON.stringify(json) + '\n');
 
@@ -265,7 +332,8 @@ export async function build({ now = Date.now() } = {}) {
     `Human site: ${SITE}`,
     `Machine-readable catalog: ${SITE}/repos.json`,
     `Search API: ${SITE}/api/search?q=<words>&category=<GTM|Design|Build|Video|Game>`,
-    `Remote MCP server (streamable HTTP, no auth): ${SITE}/mcp (tools: search_repos, top_in_category, get_repo, whats_new)`,
+    `Remote MCP server (streamable HTTP, no auth): ${SITE}/mcp (tools: search_repos, top_in_category, get_repo, whats_new, list_use_cases, get_use_case)`,
+    `Use cases (repos step by step for a goal): ${SITE}/use/`,
     full ? `Short version (featured, rising and hot repos only): ${SITE}/llms.txt` : `Full catalog, every repo: ${SITE}/llms-full.txt`,
     `Updated: ${generatedAt}`,
     '',
@@ -277,7 +345,10 @@ export async function build({ now = Date.now() } = {}) {
     '- One-liners are in English; Chinese is in one_liner_zh in repos.json.',
     '',
   ];
-  const fullLines = [...header(true), '## Catalog',
+  const fullLines = [...header(true), '## Use cases',
+    ...useCases.flatMap((u) => [`### ${u.title} (${SITE}${usePath(u)})`, u.intro,
+      ...u.steps.flatMap((st, k) => [`${k + 1}. ${st.name}`, ...st.repos.map(({ x, why }) => `   - ${x.r.full_name} — ${why} ${x.r.html_url}`)]), '']),
+    '## Catalog',
     ...sorted.map(({ r, line, growth }) => `- [${r.category}] [${r.row}] ${r.full_name}${line ? ` — ${line}` : ''} (${fmt.format(r.stars)}★${growth !== null ? `, ${growth >= 0 ? '+' : ''}${growth} 30d` : ''}) ${r.html_url}`),
     ''];
   await writeFile(join(DIST, 'llms-full.txt'), fullLines.join('\n'));
@@ -290,6 +361,8 @@ export async function build({ now = Date.now() } = {}) {
       ...list.filter((x) => x.r.category === c)
         .map(({ r, line }) => `- ${r.full_name}${line ? ` — ${line}` : ''} (${k(r.stars)}★${r.row === 'featured' ? ', featured' : ''})`),
       '']),
+    '## Use cases', 'Start from a goal: each page lists the repos to use at each step, and why.', '',
+    ...useCases.map((u) => `- [${u.title}](${SITE}${usePath(u)}): ${u.intro}`), '',
     `Everything else (${repos.length} repos): ${SITE}/llms-full.txt`, ''].join('\n');
   const dropOrder = picks.filter((x) => x.r.row !== 'featured').sort((a, b) => a.r.stars - b.r.stars);
   let shortList = picks;
@@ -334,6 +407,8 @@ export async function build({ now = Date.now() } = {}) {
   const pages = [
     ['/', lastAdded(repos)],
     ...CATEGORIES.map((c) => [`/${catId(c)}/`, lastAdded(repos.filter((x) => x.r.category === c))]),
+    ['/use/', useCases.map(useUpdated).sort().at(-1) || today],
+    ...useCases.map((u) => [usePath(u), useUpdated(u)]),
     ['/privacy', PRIVACY_UPDATED],
   ];
   await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([u, d]) => `  <url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);

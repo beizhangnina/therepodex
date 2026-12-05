@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Design a logo and brand look</title>
+<desc id="d">Sketchbook ink drawing: an open sketchbook full of logo explorations, some crossed out, with the winning mark washed in rust and circled twice; colour swatch chips, a ruler, an open compass and an icon grid card lie around it.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="33" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="9" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="10" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- sketchbook shadow -->
+  <path d="M378 140H1258V624C1100 612 960 620 818 636C676 620 536 612 378 624Z" fill="url(#x)" stroke="none" opacity=".5"/>
+  <!-- sketchbook spread -->
+  <path d="M360 124C500 116 680 118 800 134V610C680 594 500 592 360 604Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M800 134C920 118 1100 116 1240 124V604C1100 592 920 594 800 610Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M800 134V610" stroke-width="2"/>
+  <path d="M780 140C790 300 790 460 784 606M820 140C810 300 810 460 816 606" stroke="#6B665B" stroke-width="1.2"/>
+  <path d="M764 142V604L800 610Z" fill="url(#hl)" stroke="none"/>
+  <!-- binding elastic -->
+  <path d="M1200 122V606" stroke="#3F3B33" stroke-width="4"/>
+
+  <!-- left page: explorations -->
+  <g stroke-width="2">
+    <!-- 1 circle + triangle -->
+    <circle cx="460" cy="230" r="44"/>
+    <path d="M460 196l30 52h-60z" fill="url(#h)"/>
+    <!-- 2 overlapping circles -->
+    <circle cx="590" cy="230" r="34"/><circle cx="626" cy="230" r="34"/>
+    <path d="M608 202c12 16 12 40 0 56c-12-16-12-40 0-56z" fill="url(#x)" stroke-width="1.4"/>
+    <!-- 3 split square, crossed out -->
+    <path d="M680 190h80v80h-80z"/>
+    <path d="M680 270l80-80" />
+    <path d="M680 190l80 80z" fill="url(#h)" stroke="none"/>
+    <path d="M668 182l104 100M772 182l-104 100" stroke="#3F3B33" stroke-width="1.6"/>
+    <!-- 4 monogram: interlocking strokes -->
+    <path d="M424 420V340l36 50 36-50v80" stroke-width="5"/>
+    <path d="M444 420h64" stroke-width="2"/>
+    <!-- 5 arch -->
+    <path d="M560 420v-40a48 48 0 0 1 96 0v40" stroke-width="4"/>
+    <path d="M586 420v-36a22 22 0 0 1 44 0v36" fill="url(#hl)" stroke-width="2"/>
+    <!-- 6 spiral, crossed out -->
+    <path d="M720 384c0-10 14-10 14 2c0 18-28 18-28-2c0-26 42-26 42 4c0 32-56 32-56-4" stroke-width="2"/>
+    <path d="M684 344l92 80" stroke="#3F3B33" stroke-width="1.6"/>
+    <!-- construction notes -->
+    <path d="M420 500h330M420 524h250M420 548h300" stroke="#D8D2C4" stroke-width="1.5"/>
+    <path d="M440 536l12-12 12 12" stroke="#6B665B" stroke-width="1.4"/>
+  </g>
+
+  <!-- right page: the winner -->
+  <path d="M1012 194v212M906 300h212" stroke="#D8D2C4" stroke-width="1.3" stroke-dasharray="4 6"/>
+  <circle cx="1012" cy="300" r="104" stroke="#D8D2C4" stroke-width="1.3" stroke-dasharray="4 6"/>
+  <!-- rust mark: circle with a quarter cut away + dot -->
+  <path d="M1012 300V214A86 86 0 1 0 1098 300Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".92"/>
+  <path d="M1012 300V214A86 86 0 1 0 1098 300Z" stroke-width="3"/>
+  <circle cx="1060" cy="252" r="18" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".92"/>
+  <circle cx="1060" cy="252" r="18" stroke-width="2.6"/>
+  <!-- circled twice -->
+  <path d="M1012 160C1100 156 1150 220 1150 300C1150 386 1090 440 1004 440C914 440 868 380 872 296C876 214 930 168 1030 166" stroke="#3F3B33" stroke-width="2"/>
+  <path d="M990 170C1090 150 1160 214 1158 298C1156 392 1086 446 1000 446C906 444 862 372 866 300" stroke="#3F3B33" stroke-width="1.4"/>
+  <!-- small sizes beneath -->
+  <g stroke-width="2">
+    <path d="M920 520v-24a24 24 0 1 0 24 24z" fill="url(#h)"/>
+    <path d="M1012 520v-16a16 16 0 1 0 16 16z" fill="url(#h)"/>
+    <path d="M1090 520v-10a10 10 0 1 0 10 10z" fill="url(#h)"/>
+  </g>
+  <path d="M884 562h260" stroke="#D8D2C4" stroke-width="1.5"/>
+
+  <!-- swatch fan, lower left -->
+  <g transform="translate(300 560)">
+    <g transform="rotate(-28)"><path d="M-20 -110H20V0H-20Z" fill="#EAE5D9" stroke-width="1.8"/></g>
+    <g transform="rotate(-14)"><path d="M-20 -110H20V0H-20Z" fill="#D8D2C4" stroke-width="1.8"/></g>
+    <g transform="rotate(0)"><path d="M-20 -110H20V0H-20Z" fill="#6B665B" stroke-width="1.8"/></g>
+    <g transform="rotate(14)"><path d="M-20 -110H20V0H-20Z" fill="#17150F" stroke-width="1.8"/></g>
+    <circle cx="0" cy="-12" r="5" fill="#F3F0E8" stroke-width="1.8"/>
+  </g>
+
+  <!-- compass, upper right -->
+  <g stroke-width="2.2">
+    <path d="M1330 104v-24" stroke-width="3"/>
+    <circle cx="1330" cy="116" r="12" fill="#F3F0E8"/>
+    <path d="M1324 126L1276 330M1336 126L1392 318"/>
+    <path d="M1318 150l-12 58h10l12-56z" fill="url(#x)" stroke-width="1.4"/>
+    <path d="M1342 150l14 56h-10l-12-54z" fill="url(#x)" stroke-width="1.4"/>
+    <path d="M1276 330l-4 14M1392 318l2 10" stroke-width="2.4"/>
+    <path d="M1300 238C1320 228 1344 228 1364 236" stroke="#3F3B33" stroke-width="1.4"/>
+    <path d="M1250 350c40 22 110 14 150-20" stroke="#6B665B" stroke-width="1.3" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- icon grid card -->
+  <g transform="translate(1268 392) rotate(4)">
+    <path d="M0 0H150V120H0Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M0 40H150M0 80H150M50 0V120M100 0V120" stroke="#D8D2C4" stroke-width="1.1"/>
+    <g stroke-width="2">
+      <circle cx="25" cy="20" r="10"/>
+      <path d="M63 30l12-20 12 20z"/>
+      <path d="M113 10h24v20h-24z"/>
+      <path d="M15 60h20M25 50v20"/>
+      <path d="M64 60c6-8 18-8 22 0c-4 8-16 8-22 0z"/>
+      <path d="M114 60l6 6 12-14"/>
+      <path d="M14 100h22M14 92h22M14 108h14"/>
+      <circle cx="75" cy="100" r="9" fill="url(#h)"/>
+      <path d="M116 90h20v20h-20z" fill="url(#h)"/>
+    </g>
+  </g>
+
+  <!-- ruler across the foreground -->
+  <g transform="translate(860 640) rotate(-6)">
+    <path d="M0 0H560V44H0Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M0 34H560V44H0Z" fill="url(#h)" stroke="none"/>
+    <path d="M20 0v16M40 0v8M60 0v8M80 0v8M100 0v16M120 0v8M140 0v8M160 0v8M180 0v8M200 0v16M220 0v8M240 0v8M260 0v8M280 0v8M300 0v16M320 0v8M340 0v8M360 0v8M380 0v8M400 0v16M420 0v8M440 0v8M460 0v8M480 0v8M500 0v16M520 0v8M540 0v8" stroke-width="1.3"/>
+  </g>
+
+  <!-- pencil resting on the page -->
+  <g transform="translate(560 640) rotate(-8)">
+    <path d="M0 0L24 -8V8Z" fill="#EAE5D9" stroke-width="1.6"/>
+    <path d="M0 0l7-2.5v5z" fill="#17150F"/>
+    <path d="M24 -8H230V8H24Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M24 -8H230V-2H24Z" fill="url(#h)" stroke="none"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Get found on Google and in AI answers</title>
+<desc id="d">Sketchbook ink drawing: a lighthouse on a hatched hill sends a ruled beam across a sea of tiny search-result cards and chat bubbles; the beam lands on one card, washed in rust.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="52" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+  <pattern id="beam" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
+    <line x1="0" y1="0" x2="12" y2="0" stroke="#6B665B" stroke-width=".8"/>
+  </pattern>
+  <!-- result card + chat bubble -->
+  <g id="card" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 0H84V50H0Z" fill="#F3F0E8"/>
+    <path d="M10 12h40" stroke-width="2.4"/>
+    <path d="M10 24h62M10 34h50" stroke="#6B665B" stroke-width="1.3"/>
+  </g>
+  <g id="bub" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 0H64C70 0 72 4 72 8V30C72 36 68 38 64 38H24L10 50V38H8C2 38 0 34 0 30V8C0 4 2 0 8 0Z" fill="#F3F0E8"/>
+    <path d="M14 14h42M14 24h28" stroke="#6B665B" stroke-width="1.3"/>
+  </g>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- birds -->
+  <path d="M520 150c8-8 14-8 18 0c4-8 10-8 18 0M600 190c6-6 10-6 13 0c3-6 8-6 13 0" stroke="#6B665B" stroke-width="1.5"/>
+
+  <!-- beam (drawn under the lighthouse) -->
+  <path d="M1222 152L540 452L730 520Z" fill="url(#beam)" stroke="none"/>
+  <path d="M1222 152L540 452M1226 160L730 520" stroke="#3F3B33" stroke-width="1.5"/>
+
+  <!-- hill -->
+  <path d="M1000 470C1060 420 1140 396 1240 394C1340 394 1420 420 1500 470" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M1250 396C1340 398 1420 424 1500 470H1250Z" fill="url(#x)" stroke="none"/>
+  <path d="M1040 452l6-10M1080 434l6-10M1440 444l6 10" stroke="#3F3B33" stroke-width="1.4"/>
+
+  <!-- lighthouse -->
+  <g stroke-width="2.2">
+    <path d="M1196 410L1210 190H1270L1284 410Z" fill="#F3F0E8"/>
+    <path d="M1240 190H1270L1284 410H1240Z" fill="url(#h)" stroke="none"/>
+    <path d="M1206 250h68M1202 310h76M1199 370h82" stroke-width="2"/>
+    <path d="M1205 250L1203 280H1277L1275 250Z" fill="url(#x)" stroke-width="1.6"/>
+    <path d="M1201 310L1200 340H1280L1279 310Z" fill="url(#x)" stroke-width="1.6"/>
+    <path d="M1226 410v-34a14 14 0 0 1 28 0v34" fill="#17150F"/>
+    <!-- gallery -->
+    <path d="M1196 190H1284" stroke-width="2.6"/>
+    <path d="M1200 190V176M1214 190V176M1266 190V176M1280 190V176M1198 176H1282" stroke-width="1.6"/>
+    <!-- lantern room -->
+    <path d="M1214 176V140H1266V176" fill="#F3F0E8"/>
+    <path d="M1232 140v36M1248 140v36" stroke-width="1.4"/>
+    <circle cx="1240" cy="158" r="7" fill="#17150F"/>
+    <path d="M1206 140L1240 108L1274 140Z" fill="url(#x)"/>
+    <path d="M1240 108v-14" />
+    <circle cx="1240" cy="92" r="3" fill="#17150F"/>
+  </g>
+
+  <!-- sea -->
+  <g stroke="#6B665B" stroke-width="1.5">
+    <path d="M150 470c30-8 60-8 90 0s60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0"/>
+    <path d="M120 560c30-8 60-8 90 0s60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0"/>
+    <path d="M160 650c30-8 60-8 90 0s60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0"/>
+  </g>
+  <path d="M1000 470C1120 482 1300 482 1500 470" stroke="#3F3B33" stroke-width="1.4"/>
+
+  <!-- floating results and answers -->
+  <use href="#card" transform="translate(260 440) rotate(-5)"/>
+  <use href="#bub" transform="translate(390 486) rotate(4)"/>
+  <use href="#card" transform="translate(300 560) rotate(3)"/>
+  <use href="#bub" transform="translate(860 430) rotate(-4)"/>
+  <use href="#card" transform="translate(960 500) rotate(6)"/>
+  <use href="#card" transform="translate(800 560) rotate(-3)"/>
+  <use href="#bub" transform="translate(1100 530) rotate(5)"/>
+  <use href="#card" transform="translate(1250 560) rotate(-6)"/>
+  <use href="#bub" transform="translate(470 600) rotate(-3)"/>
+  <use href="#card" transform="translate(1000 610) rotate(2)"/>
+  <use href="#bub" transform="translate(1340 500) rotate(-5)"/>
+  <use href="#card" transform="translate(620 620) rotate(5)"/>
+  <!-- little ripples under the floating pieces -->
+  <path d="M250 500h40M380 540h30M290 620h40M860 486h30M950 560h40M790 620h30M1090 590h40M1240 620h30M1330 556h40" stroke="#3F3B33" stroke-width="1.3"/>
+
+  <!-- the card in the beam: rust focal point -->
+  <g transform="translate(580 438) rotate(-4)">
+    <path d="M0 0H110V66H0Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".92"/>
+    <path d="M-2 -2H112V68H-2Z" stroke-width="2.6"/>
+    <path d="M12 16h54" stroke="#F3F0E8" stroke-width="3"/>
+    <path d="M12 32h82M12 46h62" stroke="#F3F0E8" stroke-width="1.8"/>
+    <path d="M42 84h40" stroke="#3F3B33" stroke-width="1.6"/>
+  </g>
+  <!-- small sparkle mark above the found card -->
+  <path d="M636 400v-18M627 391h18" stroke="#3F3B33" stroke-width="1.8"/>
+</g>
+</svg>

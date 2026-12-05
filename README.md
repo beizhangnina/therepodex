@@ -8,7 +8,7 @@ A hand-picked index of open-source GitHub repos worth building with, sorted into
 
 TheRepodex runs a public **remote MCP server** at `https://therepodex.com/mcp`. Transport: streamable HTTP. No API key, no account, free (120 requests per minute per IP).
 
-Tools (all read-only): `search_repos`, `top_in_category`, `get_repo`, `whats_new`. Categories: GTM, Design, Build, Video (includes audio), Game.
+Tools (all read-only): `search_repos`, `top_in_category`, `get_repo`, `whats_new`, `list_use_cases`, `get_use_case`. Categories: GTM, Design, Build, Video (includes audio), Game.
 
 **One-liner** (Claude Code + Codex: adds the MCP server, plus the skill for Claude Code and a short rule for Codex):
 
@@ -547,7 +547,7 @@ Log: `/tmp/therepodex-update.log`. Remove with `launchctl unload` on the same pa
 
 The Worker (`worker/`) adds, with no auth and a 120 requests/minute/IP limit:
 
-- `/mcp`: remote MCP server (streamable HTTP). Tools: `search_repos`, `top_in_category`, `get_repo`, `whats_new`.
+- `/mcp`: remote MCP server (streamable HTTP). Tools: `search_repos`, `top_in_category`, `get_repo`, `whats_new`, `list_use_cases`, `get_use_case`.
 - `/api/search?q=&category=&limit=`: the same search as JSON.
 - `/install`: `curl -fsSL https://therepodex.com/install | sh` adds the MCP server and skill to Claude Code, and the MCP server plus an `~/.codex/AGENTS.md` rule to Codex. `| sh -s -- --uninstall` removes them.
 - `/skill/SKILL.md`: the Repodex agent skill.

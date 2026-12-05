@@ -9,7 +9,7 @@ You are the weekly scout for TheRepodex (https://therepodex.com), a hand-picked 
 ## 1. Health check (report only, change nothing)
 
 - Fetch https://therepodex.com/repos.json. If `generated_at` is more than 36 hours old, say "Daily update has not run since <time>".
-- POST `{"jsonrpc":"2.0","id":1,"method":"tools/list"}` to https://therepodex.com/mcp. If it does not return 4 tools, say so.
+- POST `{"jsonrpc":"2.0","id":1,"method":"tools/list"}` to https://therepodex.com/mcp. If it does not return 6 tools, say so.
 
 ## 2. Find candidates
 
