@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.therepodex/therepodex",
+  "title": "TheRepodex",
+  "description": "Curated catalog of maintained GitHub repos for indie builders in GTM, Design, Build, Video and Game.",
+  "repository": {
+    "url": "https://github.com/beizhangnina/therepodex",
+    "source": "github"
+  },
+  "websiteUrl": "https://therepodex.com",
+  "version": "1.0.0",
+  "icons": [
+    { "src": "https://therepodex.com/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://therepodex.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://therepodex.com/icon-128.png", "mimeType": "image/png", "sizes": ["128x128"] },
+    { "src": "https://therepodex.com/icon-64.png", "mimeType": "image/png", "sizes": ["64x64"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://therepodex.com/mcp"
+    }
+  ]
+}

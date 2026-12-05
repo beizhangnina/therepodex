@@ -2,6 +2,7 @@
   "name": "therepodex",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "TheRepodex: a curated index of open-source repos worth building with.",
   "scripts": {
