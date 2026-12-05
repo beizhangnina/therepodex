@@ -94,3 +94,8 @@ test('vendor copies and false positives are excluded; /tree/ counts as the paren
 test('every record has a valid category', () => {
   for (const r of records) assert.ok(['GTM', 'Design', 'Build', 'Video', 'Game'].includes(r.category), r.id);
 });
+
+test('weekly candidates: only ticked lines enter the catalog', () => {
+  assert.ok(get('acme/ticked-video-tool'));
+  assert.equal(get('acme/unticked-tool'), undefined);
+});

@@ -478,9 +478,9 @@ Parser flag: `node scripts/parse-vault.mjs --no-newsletters` skips `01-Projects/
 
 Archived repos and repos with no commits in 12 months are dropped from the site automatically (unless listed in `never_retire`).
 
-### `data/candidates.yaml`
+### Weekly candidates
 
-Written later by the weekly scout (CPO / Grokbot); accepted candidates enter the vault, not this file, before they go live. The site build does not read it.
+A scheduled agent (prompt in [`docs/weekly-scout.md`](docs/weekly-scout.md)) writes proposals to the vault folder `01-Projects/Repo-Directory/Candidates/YYYY-Www.md` as `- [ ] https://github.com/owner/repo — note` lines. Only lines ticked `- [x]` by the curator enter the catalog, at the next daily update. `data/candidates.yaml` is the older hook and is not read.
 
 ### Daily update
 

@@ -5,7 +5,7 @@ import { join, relative } from 'node:path';
 import { isExcluded, mergeOccurrences, parseNote, CATEGORIES } from './lib/vault.mjs';
 import { loadOverrides, DATA } from './lib/io.mjs';
 
-const ROOTS = ['03-Knowledge', '01-Projects/Dormy/GTM'];
+const ROOTS = ['03-Knowledge', '01-Projects/Dormy/GTM', '01-Projects/Repo-Directory/Candidates'];
 
 async function walk(dir) {
   const out = [];

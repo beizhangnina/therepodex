@@ -70,8 +70,13 @@ export function isExcluded(rel, { includeNewsletters = true } = {}) {
   return false;
 }
 
+/** Weekly scout lists. Only ticked lines (`- [x]`) count; the rest are proposals waiting for review. */
+export const CANDIDATES_DIR = '01-Projects/Repo-Directory/Candidates/';
+const TICKED = /^\s*[-*+]\s+\[[xX]\]\s/;
+
 /** Raw category for a vault-relative path: one of CATEGORIES, 'Library', 'Inbox', or null. */
 export function rawCategory(rel) {
+  if (rel.startsWith(CANDIDATES_DIR)) return 'Build'; // placeholder; classify-categories.mjs decides by use
   if (rel.startsWith('03-Knowledge/GTM/')) return 'GTM';
   if (rel.startsWith('01-Projects/Dormy/GTM/')) return 'GTM';
   if (rel.startsWith('03-Knowledge/Design/')) return 'Design';
@@ -88,6 +93,7 @@ export function rawCategory(rel) {
 
 export function sourceRank(rel) {
   const base = rel.split('/').pop();
+  if (rel.startsWith(CANDIDATES_DIR)) return 2;
   if (rel.startsWith('03-Knowledge/_Inbox/')) return 0;
   if (rel.startsWith('03-Knowledge/Library/')) return 1;
   if (rel.startsWith('01-Projects/Dormy/GTM/Newsletters/')) return 1;
@@ -233,7 +239,8 @@ function libraryBlock(lines, i) {
  * { id, rel, rawCategory, rank, source_post, vault_one_liner, list_context, tags, pointer, explicit, sectionText }
  */
 export function parseNote(rel, text) {
-  const lines = text.split(/\r?\n/);
+  let lines = text.split(/\r?\n/);
+  if (rel.startsWith(CANDIDATES_DIR)) lines = lines.map((l) => (TICKED.test(l) ? l : ''));
   const isXNote = rel.split('/').pop().startsWith('X-');
   const notePost = isXNote ? noteLevelPost(lines) : null;
   const raw = rawCategory(rel);
