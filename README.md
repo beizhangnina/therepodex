@@ -25,29 +25,30 @@ This list is generated from the catalog every day. One-liners stay in the langua
 
 <!-- catalog:start -->
 
-388 repos, updated 2026-12-05. Browse and search at https://therepodex.com.
+389 repos, updated 2026-12-05. Browse and search at https://therepodex.com.
 
-[GTM](#gtm) (51) · [Design](#design) (103) · [Build](#build) (114) · [Video](#video) (88) · [Game](#game) (32)
+[GTM](#gtm) (52) · [Design](#design) (103) · [Build](#build) (114) · [Video](#video) (88) · [Game](#game) (32)
 
 ### GTM
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 用 Skill 做增长拆解、文案、SEO 和转化优化 | 64,405 |
-| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | Monitor trending topics and RSS feeds, with AI briefs pushed to your phone | 64,086 |
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Schedule and publish social media posts, with agent support | 43,083 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ·&nbsp;Featured | 用 Skill 做增长拆解、文案、SEO 和转化优化 | 64,421 |
+| [every-app/open-seo](https://github.com/every-app/open-seo) ·&nbsp;Featured | 自托管做关键词研究、排名跟踪和外链分析 | 29,672 |
+| [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) ·&nbsp;Featured | Audit a website for AI search visibility and SEO inside Claude Code | 12,129 |
+| [beizhangnina/creator-finder](https://github.com/beizhangnina/creator-finder) ·&nbsp;Featured | Find creators worth pitching for a launch, scored and tiered, with LinkedIn and X lookup | 0 |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | Monitor trending topics and RSS feeds, with AI briefs pushed to your phone | 64,091 |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Schedule and publish social media posts, with agent support | 43,088 |
 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automate making money online with scripted workflows | 32,665 |
-| [every-app/open-seo](https://github.com/every-app/open-seo) | 自托管做关键词研究、排名跟踪和外链分析 | 29,667 |
-| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | Use AI to produce content and turn it into income | 29,046 |
+| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | Use AI to produce content and turn it into income | 29,050 |
 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 做小红书图文卡片的一套 agent 技能 | 28,224 |
-| [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | 把视频自动上传到抖音、小红书、视频号等多个平台 | 17,256 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 把多个信息源汇成每日中英文新闻简报 | 15,680 |
+| [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | 把视频自动上传到抖音、小红书、视频号等多个平台 | 17,257 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 把多个信息源汇成每日中英文新闻简报 | 15,685 |
 | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Strip 20+ AI-slop patterns from any piece of writing | 14,017 |
-| [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | Audit a website for AI search visibility and SEO inside Claude Code | 12,129 |
 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Audit and manage paid ads across 12 platforms from Claude Code | 11,544 |
-| [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) | 自托管 GEO 研究，看 AI 怎么描述你的域名和竞品 | 10,529 |
-| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | 检测并改写中文文本里的 AI 腔，先出报告再改 | 9,616 |
-| [hieunc229/mailflare](https://github.com/hieunc229/mailflare) | Self-host an inbox for your custom domain, with Cloudflare, Resend or AWS SES | 8,698 |
+| [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) | 自托管 GEO 研究，看 AI 怎么描述你的域名和竞品 | 10,530 |
+| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | 检测并改写中文文本里的 AI 腔，先出报告再改 | 9,617 |
+| [hieunc229/mailflare](https://github.com/hieunc229/mailflare) | Self-host an inbox for your custom domain, with Cloudflare, Resend or AWS SES | 8,704 |
 | [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | Produce GEO content and publish it across multiple sites with AI quality checks | 4,257 |
 | [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | 描述产品，找到匹配的 B2B 客户并发邮件触达 | 3,946 |
 | [langchain-ai/social-media-agent](https://github.com/langchain-ai/social-media-agent) | 把链接变成 X 和 LinkedIn 草稿，审核后排期发布 | 3,078 |
@@ -64,7 +65,7 @@ This list is generated from the catalog every day. One-liners stay in the langua
 | [s87343472/backlink-pilot](https://github.com/s87343472/backlink-pilot) | 控速把产品提交到目录站和 awesome 列表，自动积累外链 | 451 |
 | [shawnpang/startup-founder-skills](https://github.com/shawnpang/startup-founder-skills) | Give your AI agent skills for fundraising, sales, hiring, legal and growth | 401 |
 | [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | 为各大自媒体平台挑选写文案、做封面、定时发帖的 skill | 365 |
-| [aronhy/marketing-skill-hub](https://github.com/aronhy/marketing-skill-hub) | 用 skill 做出海营销：投放、广告文案、开发信 | 281 |
+| [aronhy/marketing-skill-hub](https://github.com/aronhy/marketing-skill-hub) | 用 skill 做出海营销：投放、广告文案、开发信 | 282 |
 | [aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | Run SEO and GEO tasks with a set of Claude agent skills | 261 |
 | [WomenDefiningAI/claudecode-writer](https://github.com/WomenDefiningAI/claudecode-writer) | Turn an idea into research, a long-form article and platform-specific versions | 227 |
 | [Affitor/open-affiliate](https://github.com/Affitor/open-affiliate) | Look up affiliate programs in an open registry built for developers and AI agents | 135 |
@@ -73,8 +74,8 @@ This list is generated from the catalog every day. One-liners stay in the langua
 | [chuwu57/Chuwu-PR-OS](https://github.com/chuwu57/Chuwu-PR-OS) | 用 14 项公关与研究 Skill，基于真实材料做有证据的判断 | 98 |
 | [chainepic/gsc-bing-yandex-dashboard](https://github.com/chainepic/gsc-bing-yandex-dashboard) | 自建面板，集中查看 Google、Bing、Yandex 的站长数据 | 87 |
 | [YannisKiefer/grokbot-x](https://github.com/YannisKiefer/grokbot-x) | Run a Grok Bot growth agent on X that drafts posts for your approval | 86 |
-| [matteotitta/repo-structure-in-house](https://github.com/matteotitta/repo-structure-in-house) | Set up a folder layout so Claude Code reads your company context when writing | 74 |
 | [timscheuerai/linkedin-funnel](https://github.com/timscheuerai/linkedin-funnel) | Run LinkedIn content, engagement and DM conversion with Claude skills | 74 |
+| [matteotitta/repo-structure-in-house](https://github.com/matteotitta/repo-structure-in-house) | Set up a folder layout so Claude Code reads your company context when writing | 74 |
 | [real-simple-labs/ai-creative-strategist-blueprint-ii](https://github.com/real-simple-labs/ai-creative-strategist-blueprint-ii) | 查阅 AI 创意策略课程的转录、录像、幻灯片和资料 | 70 |
 | [BeatAPI/BeatGEO](https://github.com/BeatAPI/BeatGEO) | 监测品牌在 AI 回答里的提及，并查爬虫能否访问 | 63 |
 | [matteotitta/genesys-skills](https://github.com/matteotitta/genesys-skills) | Build marketing context and plan content with 24 Claude Code skills for B2B SaaS | 58 |
@@ -89,102 +90,102 @@ This list is generated from the catalog every day. One-liners stay in the langua
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 给 AI 加上设计知识，做出专业的多平台 UI/UX | 158,855 |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 用节点图界面在本地跑扩散模型，生成图片和视频 | 149,989 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 挑选品牌设计系统的 DESIGN.md，让编码 agent 生成风格一致的界面 | 133,698 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Give coding agents art direction and a browser check so pages look less generic | 125,682 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 给编码 agent 一套设计词汇，把控界面质感并查出 AI 味 | 122,150 |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 用 JavaScript 在网页里做 3D 场景 | 120,317 |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 在本地协作工作区里和 AI agent 一起做原型、网站、演示文稿和视频 | 111,084 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 用自然语言描述生成可交互的架构图 | 103,425 |
-| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Style interfaces quickly with utility classes in a CSS framework | 99,141 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 把长文和复杂流程变成好看的 HTML/SVG 图表 | 79,265 |
-| [juliangarnier/anime](https://github.com/juliangarnier/anime) | Animate DOM elements, SVG and CSS properties with a lightweight JavaScript engine | 75,510 |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 给 AI 写的界面去掉模板味，用于 Claude Code、Cursor、Codex 的设计 Skill | 66,968 |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 打磨界面的交互和动效细节，给设计师和工程师用 | 62,811 |
-| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 在 React 应用里嵌入无限画布 | 51,730 |
-| [chenglou/pretext](https://github.com/chenglou/pretext) | 快速、准确地测量和排版文字 | 51,132 |
-| [pixijs/pixijs](https://github.com/pixijs/pixijs) | 用 GPU 加速的 2D 渲染做网页动画和画面 | 49,029 |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 用任意大模型控制 Blender 3D | 37,289 |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | 给 React 和 JavaScript 网页添加动画 | 36,095 |
-| [meta/astryx](https://github.com/meta/astryx) | 用 CLI 和 MCP 让 agent 直接调用设计系统组件 | 34,952 |
-| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 用 React 组件写 three.js 3D 场景 | 34,147 |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Build web-based slide decks with a coding agent's frontend skills | 33,791 |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | Animate anything JavaScript can touch with a free, high-performance animation library | 31,824 |
-| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 把真实机器和复杂系统做成可交互的等轴测 SVG 插图 | 30,451 |
-| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 把品牌视觉风格写给 agent 看的格式 | 29,493 |
-| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 给项目配开源 SVG 图标，风格统一 | 26,288 |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | 把有 AI 味的界面改成像样的设计 | 26,263 |
-| [danielgatis/rembg](https://github.com/danielgatis/rembg) | 一行代码去掉图片背景 | 25,959 |
-| [magicuidesign/magicui](https://github.com/magicuidesign/magicui) | 复制粘贴动效组件，快速做出界面 | 23,968 |
-| [blender/blender](https://github.com/blender/blender) | Blender 官方镜像，开源 3D 创作套件 | 23,056 |
-| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 教 agent 写 GSAP 缓动和时间线 | 19,550 |
-| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | 给 Claude Code / Cursor 装上落地页设计 skill，从结构到文案 | 17,235 |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 用提示词直接让 agent 出 UI 页面 | 16,535 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ·&nbsp;Featured | 给 AI 加上设计知识，做出专业的多平台 UI/UX | 158,893 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ·&nbsp;Featured | Give coding agents art direction and a browser check so pages look less generic | 125,711 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) ·&nbsp;Featured | 给编码 agent 一套设计词汇，把控界面质感并查出 AI 味 | 122,179 |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 用节点图界面在本地跑扩散模型，生成图片和视频 | 150,004 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 挑选品牌设计系统的 DESIGN.md，让编码 agent 生成风格一致的界面 | 133,783 |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 用 JavaScript 在网页里做 3D 场景 | 120,324 |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 在本地协作工作区里和 AI agent 一起做原型、网站、演示文稿和视频 | 111,091 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 用自然语言描述生成可交互的架构图 | 103,437 |
+| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Style interfaces quickly with utility classes in a CSS framework | 99,142 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 把长文和复杂流程变成好看的 HTML/SVG 图表 | 79,304 |
+| [juliangarnier/anime](https://github.com/juliangarnier/anime) | Animate DOM elements, SVG and CSS properties with a lightweight JavaScript engine | 75,512 |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 给 AI 写的界面去掉模板味，用于 Claude Code、Cursor、Codex 的设计 Skill | 66,996 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 打磨界面的交互和动效细节，给设计师和工程师用 | 62,832 |
+| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 在 React 应用里嵌入无限画布 | 51,732 |
+| [chenglou/pretext](https://github.com/chenglou/pretext) | 快速、准确地测量和排版文字 | 51,131 |
+| [pixijs/pixijs](https://github.com/pixijs/pixijs) | 用 GPU 加速的 2D 渲染做网页动画和画面 | 49,030 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 用任意大模型控制 Blender 3D | 37,301 |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | 给 React 和 JavaScript 网页添加动画 | 36,097 |
+| [meta/astryx](https://github.com/meta/astryx) | 用 CLI 和 MCP 让 agent 直接调用设计系统组件 | 34,960 |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 用 React 组件写 three.js 3D 场景 | 34,155 |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Build web-based slide decks with a coding agent's frontend skills | 33,795 |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | Animate anything JavaScript can touch with a free, high-performance animation library | 31,834 |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 把真实机器和复杂系统做成可交互的等轴测 SVG 插图 | 30,462 |
+| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 把品牌视觉风格写给 agent 看的格式 | 29,502 |
+| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 给项目配开源 SVG 图标，风格统一 | 26,291 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | 把有 AI 味的界面改成像样的设计 | 26,279 |
+| [danielgatis/rembg](https://github.com/danielgatis/rembg) | 一行代码去掉图片背景 | 25,961 |
+| [magicuidesign/magicui](https://github.com/magicuidesign/magicui) | 复制粘贴动效组件，快速做出界面 | 23,971 |
+| [blender/blender](https://github.com/blender/blender) | Blender 官方镜像，开源 3D 创作套件 | 23,059 |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 教 agent 写 GSAP 缓动和时间线 | 19,555 |
+| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | 给 Claude Code / Cursor 装上落地页设计 skill，从结构到文案 | 17,243 |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 用提示词直接让 agent 出 UI 页面 | 16,564 |
 | [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 把 Figma 布局喂给 agent 做界面 | 16,384 |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 一组做网页设计、动效视频和图像生成的 Skill | 16,256 |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 一组做网页设计、动效视频和图像生成的 Skill | 16,259 |
 | [konvajs/konva](https://github.com/konvajs/konva) | 在 HTML5 Canvas 上做交互图形、拖拽、动画和导出 | 15,097 |
-| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | 把一张图片生成带完整光影材质的 3D 模型 | 13,432 |
+| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | 把一张图片生成带完整光影材质的 3D 模型 | 13,434 |
 | [openframeworks/openFrameworks](https://github.com/openframeworks/openFrameworks) | Build creative coding projects in C++ across platforms | 10,476 |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 给设计师和开发者的 AI 编码 agent 技能集 | 9,155 |
 | [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles) | 给网页加粒子、彩纸和火花等动效背景 | 9,149 |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | 给设计师和开发者的 AI 编码 agent 技能集 | 9,146 |
-| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Optimize, simplify and compress 3D meshes so they render faster | 9,082 |
+| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Optimize, simplify and compress 3D meshes so they render faster | 9,083 |
 | [jonobr1/two.js](https://github.com/jonobr1/two.js) | 在网页上用同一套 API 绘制二维图形 | 8,843 |
-| [yang0/handraw-style](https://github.com/yang0/handraw-style) | 按编号挑手绘风格，用双语提示词生成图 | 8,548 |
-| [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) | 为 React 项目快速装上 150+ 个动效组件 | 7,861 |
+| [yang0/handraw-style](https://github.com/yang0/handraw-style) | 按编号挑手绘风格，用双语提示词生成图 | 8,550 |
+| [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) | 为 React 项目快速装上 150+ 个动效组件 | 7,864 |
 | [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | 用自然语言在 IDE 里生成 UI 原型、组件与线框图 | 7,669 |
 | [MengTo/threeui](https://github.com/MengTo/threeui) | 浏览可在线交互的落地页 UI 组件目录 | 7,617 |
 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | 用节点式流程制作程序化材质，并直接在 3D 模型上绘制 | 6,385 |
 | [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) | 给落地页挑 shader 特效，附给 Claude/Codex 的取用 prompt | 6,131 |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 用 28 个 Blender skill 完成建模、UV、PBR、绑骨到导出 | 4,826 |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 用 28 个 Blender skill 完成建模、UV、PBR、绑骨到导出 | 4,838 |
 | [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | 打磨界面交互和细节，让 AI 做的网页用起来更顺手 | 4,464 |
-| [benjitaylor/skills](https://github.com/benjitaylor/skills) | 让 agent 做出更克制的假 UI 静帧、动效和 bento | 4,450 |
-| [plannotator/effective-html](https://github.com/plannotator/effective-html) | 生成可直接用的 HTML 线框图、交互原型和方案图 | 4,381 |
-| [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | 让 AI Agent 探索多个 UI 方向，并对照真实截图修改 | 4,276 |
-| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | 让 agent 按节奏、缓动和迪士尼原则做界面动效 | 4,142 |
+| [benjitaylor/skills](https://github.com/benjitaylor/skills) | 让 agent 做出更克制的假 UI 静帧、动效和 bento | 4,452 |
+| [plannotator/effective-html](https://github.com/plannotator/effective-html) | 生成可直接用的 HTML 线框图、交互原型和方案图 | 4,383 |
+| [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | 让 AI Agent 探索多个 UI 方向，并对照真实截图修改 | 4,279 |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | 让 agent 按节奏、缓动和迪士尼原则做界面动效 | 4,148 |
 | [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | 用 Claude Code 把文字生成 Obsidian 画布和图表 | 3,700 |
-| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | 在 GLSL、HLSL 等多种语言里复用 shader 函数库 | 3,556 |
-| [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | 逐帧拆解并复刻任意动画，再验证复刻效果一致 | 3,240 |
-| [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) | 给网页做跟着滚动和鼠标动的动画，用于 Claude Code 和 Codex | 3,211 |
-| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | 给 three.js 场景加辉光、景深等后期效果 | 3,024 |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | 在 GLSL、HLSL 等多种语言里复用 shader 函数库 | 3,557 |
+| [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | 逐帧拆解并复刻任意动画，再验证复刻效果一致 | 3,243 |
+| [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) | 给网页做跟着滚动和鼠标动的动画，用于 Claude Code 和 Codex | 3,213 |
+| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | 给 three.js 场景加辉光、景深等后期效果 | 3,025 |
 | [hydra-synth/hydra](https://github.com/hydra-synth/hydra) | Livecode networked visuals in the browser, reacting to the beat | 2,783 |
-| [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) | 查 168 种动效参考，每种带在线预览和 AI 提示词 | 2,772 |
-| [achimala/dream-loop](https://github.com/achimala/dream-loop) | Make 3D visuals for demos with Blender, image generation and a critic agent | 2,656 |
+| [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) | 查 168 种动效参考，每种带在线预览和 AI 提示词 | 2,774 |
+| [achimala/dream-loop](https://github.com/achimala/dream-loop) | Make 3D visuals for demos with Blender, image generation and a critic agent | 2,659 |
 | [nortikin/sverchok](https://github.com/nortikin/sverchok) | 在 Blender 里用节点做参数化 3D 建模 | 2,596 |
 | [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint) | 在 Blender 里管理 Eevee 和 Cycles 的纹理图层 | 2,358 |
-| [deeplethe/solid-glass](https://github.com/deeplethe/solid-glass) | 给 AI 应用搭质感拟物的界面设计系统 | 2,256 |
+| [deeplethe/solid-glass](https://github.com/deeplethe/solid-glass) | 给 AI 应用搭质感拟物的界面设计系统 | 2,257 |
 | [adobe/leonardo](https://github.com/adobe/leonardo) | 按目标对比度生成配色 | 2,211 |
-| [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory) | 按风格做表情包、光栅卡和动态海报的 Codex GIF Skill | 2,179 |
+| [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory) | 按风格做表情包、光栅卡和动态海报的 Codex GIF Skill | 2,180 |
 | [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) | Render three.js 场景的路径追踪画面，用于动效和视频制作 | 2,097 |
-| [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | 给 react-three-fiber 场景加真实物理 | 2,019 |
+| [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | 给 react-three-fiber 场景加真实物理 | 2,023 |
 | [franciscop/ola](https://github.com/franciscop/ola) | Animate number changes smoothly with an interpolation library | 1,955 |
 | [thorvg/thorvg](https://github.com/thorvg/thorvg) | 在应用里渲染 SVG 和 Lottie 矢量动画 | 1,952 |
-| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | 给 react-three-fiber 场景加辉光、景深等后期 | 1,901 |
-| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | 用 99 种风格把照片做成 GPT Image 封面 | 1,787 |
-| [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | 生成风格统一的动态图标，含可用于 React、Vue 的图标库 | 1,753 |
-| [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | 在 Blender 里生成 AI 图像、视频和 3D 材质 | 1,710 |
+| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | 给 react-three-fiber 场景加辉光、景深等后期 | 1,903 |
+| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | 用 99 种风格把照片做成 GPT Image 封面 | 1,788 |
+| [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | 生成风格统一的动态图标，含可用于 React、Vue 的图标库 | 1,754 |
+| [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | 在 Blender 里生成 AI 图像、视频和 3D 材质 | 1,709 |
 | [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) | 用 TypeScript 写网页动画和补间效果 | 1,669 |
-| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | 做会走会动、有反应的手绘墨线 SVG 动画角色和场景 | 1,533 |
-| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | 让普通界面控件点一下就出动漫风特效 | 1,465 |
-| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | Add particle effects and VFX to three.js scenes | 1,411 |
-| [LunarXuan/image-prompt-reverse](https://github.com/LunarXuan/image-prompt-reverse) | 把参考图反推成中英文生图提示词和负面词 | 1,303 |
+| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | 做会走会动、有反应的手绘墨线 SVG 动画角色和场景 | 1,534 |
+| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | 让普通界面控件点一下就出动漫风特效 | 1,466 |
+| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | Add particle effects and VFX to three.js scenes | 1,412 |
+| [LunarXuan/image-prompt-reverse](https://github.com/LunarXuan/image-prompt-reverse) | 把参考图反推成中英文生图提示词和负面词 | 1,310 |
 | [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) | Turn a single image into 3D Gaussians with an inference SDK and demo | 1,259 |
 | [alessandro-zomparelli/tissue](https://github.com/alessandro-zomparelli/tissue) | Blender 里的程序化建模插件 | 1,103 |
-| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 让 Agent 做出可旋转的 3D 原理图页面 | 863 |
+| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 让 Agent 做出可旋转的 3D 原理图页面 | 865 |
 | [polygonjs/polygonjs](https://github.com/polygonjs/polygonjs) | Build WebGL scenes in a node-based design tool | 833 |
 | [sleepy-zone/ai-ref-library-cn](https://github.com/sleepy-zone/ai-ref-library-cn) | 用中文检索 AI 作图参考素材：脸、姿势、服装 | 817 |
-| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | 让 Agent 用代码做 3D 场景和滚动动画网页 | 672 |
-| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 做滚动驱动的网页：滚动影片、视差分层、自绘路径 | 606 |
-| [elayadesign/redesign-skill](https://github.com/elayadesign/redesign-skill) | 升级已有网站的设计，诊断通用模板感并改掉 | 584 |
+| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | 让 Agent 用代码做 3D 场景和滚动动画网页 | 674 |
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 做滚动驱动的网页：滚动影片、视差分层、自绘路径 | 608 |
+| [elayadesign/redesign-skill](https://github.com/elayadesign/redesign-skill) | 升级已有网站的设计，诊断通用模板感并改掉 | 585 |
 | [imraywang/ray-sticker-shop](https://github.com/imraywang/ray-sticker-shop) | 把一张照片或角色图做成形象一致的动态表情包和微信投稿素材 | 547 |
 | [N8python/n8ao](https://github.com/N8python/n8ao) | Add SSAO ambient occlusion to 3D scenes with stable frames and artist controls | 529 |
 | [leomoon-studios/leomoon-lightstudio](https://github.com/leomoon-studios/leomoon-lightstudio) | 在 Blender 里搭灯光，给角色和场景打光 | 431 |
-| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | 把手绘草图或户型图变成 Blender 里的 3D 房子 | 398 |
+| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | 把手绘草图或户型图变成 Blender 里的 3D 房子 | 399 |
 | [sleepy-zone/char-db-cn](https://github.com/sleepy-zone/char-db-cn) | 用中文检索二次元角色的发型、服装与姿势并组装换装 | 386 |
 | [danielboxer/UVgami](https://github.com/danielboxer/UVgami) | 在 Blender 里自动展 UV | 304 |
 | [neonwatty/logo-designer-skill](https://github.com/neonwatty/logo-designer-skill) | Create and refine SVG logos through guided exploration and iteration with an agent | 219 |
 | [ektogamat/threejs-conference](https://github.com/ektogamat/threejs-conference) | 参考一个 WebGPU 赛博朋克雨巷 3D 网站的做法 | 198 |
-| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) | 在 Cursor 里做弹簧动效并检查动效效果 | 159 |
+| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) | 在 Cursor 里做弹簧动效并检查动效效果 | 160 |
 | [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | 让 Claude 通过 MCP 操作 Blender 建模、材质和渲染 | 151 |
 | [albertirgi/replica](https://github.com/albertirgi/replica) | Rebuild a UI from a site, screenshot or recording and score the clone | 144 |
 | [ProfRino/Blender-MCP-Assembly-Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) | 通过 MCP 在 Blender 里组装 3D 模型并检查比例和旋转 | 114 |
@@ -197,81 +198,81 @@ This list is generated from the catalog every day. One-liners stay in the langua
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [morluto/rea](https://github.com/morluto/rea) | 从应用行为到原生二进制，逆向分析任意软件 | 489,755 |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 跨平台运行的 AI Agent / 助手框架 | 395,660 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 开工前让 AI 逐条拷问需求的工程技能集 | 339,741 |
-| [obra/superpowers](https://github.com/obra/superpowers) | Give coding agents a skills framework and development methodology | 332,928 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Tune AI coding agents with skills, memory and security checks for Claude Code, Codex and Cursor | 316,685 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Run an open-source AI agent that grows with you over time | 268,403 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 用一份 CLAUDE.md 约束 Claude Code，避开 Karpathy 总结的 LLM 编码坑 | 238,598 |
-| [anthropics/skills](https://github.com/anthropics/skills) | Agent Skills 官方仓库，给 Claude 装现成技能 | 204,475 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Convert files and office documents to Markdown with Python | 199,832 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 在一个桌面应用里管理 Claude Code、Codex 等工具 | 159,220 |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Run an agentic coding assistant in your terminal for code tasks and git workflows | 158,148 |
-| [stablyai/orca](https://github.com/stablyai/orca) | Run a fleet of coding bots on your own Claude Code, Codex or Grok subscription | 156,862 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 让 Claude Code 写的代码可审查、可测试、可放心合并 | 142,538 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 搭建 AI agent：统一 LLM 接口、agent 循环、终端界面和编码 CLI | 125,650 |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Give AI coding agents a set of production-grade engineering skills | 122,710 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Capture agent 会话并压缩，在后续会话中注入相关上下文 | 121,779 |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 让 AI agent 用一个命令行搜索读取多个社交平台 | 117,246 |
-| [supabase/supabase](https://github.com/supabase/supabase) | Get a dedicated Postgres database for web, mobile and AI apps | 115,870 |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scrape the web, from a single request to a full crawl | 108,072 |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | Test and automate Chromium, Firefox and WebKit with one API | 101,818 |
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 把任意代码库变成可探索、可搜索、可提问的知识图谱 | 95,493 |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 让 AI 多 agent 审计代码漏洞，并逐条复核出报告 | 82,378 |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Find Claude skills to plug into a code review or other Claude workflow | 81,019 |
-| [usestrix/strix](https://github.com/usestrix/strix) | 用 AI 攻击运行中的应用，找出漏洞并附可复现的利用 | 79,156 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Drive AI coding assistants with spec-driven development | 76,440 |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Browse a curated list of Claude Code skills, agents, status lines and plugins | 59,399 |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 让 AI agent 通过命令行自动操作浏览器 | 55,554 |
-| [JustVugg/colibri](https://github.com/JustVugg/colibri) | Run frontier MoE models locally, splitting experts across GPU, RAM and NVMe | 54,776 |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 给编程 Agent 提供运行环境 | 54,269 |
-| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 按分类浏览 5,400 多个 OpenClaw 官方注册表里的技能 | 54,111 |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 自建 LLM 网关，统一多模型接口、路由和用量计费 | 53,025 |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Browse Anthropic-managed Claude Code plugins | 49,169 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 拆解现成网站、App 或小游戏，再由 AI 从零复刻并对比修改 | 48,762 |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | Self-host one chat platform for many AI models, with agents, MCP and artifacts | 47,850 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) ·&nbsp;Featured | 让 Claude Code 写的代码可审查、可测试、可放心合并 | 142,546 |
+| [supabase/supabase](https://github.com/supabase/supabase) ·&nbsp;Featured | Get a dedicated Postgres database for web, mobile and AI apps | 115,870 |
+| [usestrix/strix](https://github.com/usestrix/strix) ·&nbsp;Featured | 用 AI 攻击运行中的应用，找出漏洞并附可复现的利用 | 79,167 |
+| [morluto/rea](https://github.com/morluto/rea) | 从应用行为到原生二进制，逆向分析任意软件 | 489,835 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 跨平台运行的 AI Agent / 助手框架 | 395,662 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 开工前让 AI 逐条拷问需求的工程技能集 | 339,824 |
+| [obra/superpowers](https://github.com/obra/superpowers) | Give coding agents a skills framework and development methodology | 332,983 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Tune AI coding agents with skills, memory and security checks for Claude Code, Codex and Cursor | 316,725 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Run an open-source AI agent that grows with you over time | 268,415 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 用一份 CLAUDE.md 约束 Claude Code，避开 Karpathy 总结的 LLM 编码坑 | 238,617 |
+| [anthropics/skills](https://github.com/anthropics/skills) | Agent Skills 官方仓库，给 Claude 装现成技能 | 204,499 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Convert files and office documents to Markdown with Python | 199,838 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 在一个桌面应用里管理 Claude Code、Codex 等工具 | 159,238 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Run an agentic coding assistant in your terminal for code tasks and git workflows | 158,154 |
+| [stablyai/orca](https://github.com/stablyai/orca) | Run a fleet of coding bots on your own Claude Code, Codex or Grok subscription | 157,050 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 搭建 AI agent：统一 LLM 接口、agent 循环、终端界面和编码 CLI | 125,658 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Give AI coding agents a set of production-grade engineering skills | 122,732 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Capture agent 会话并压缩，在后续会话中注入相关上下文 | 121,791 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 让 AI agent 用一个命令行搜索读取多个社交平台 | 117,255 |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scrape the web, from a single request to a full crawl | 108,085 |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Test and automate Chromium, Firefox and WebKit with one API | 101,822 |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 把任意代码库变成可探索、可搜索、可提问的知识图谱 | 95,498 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 让 AI 多 agent 审计代码漏洞，并逐条复核出报告 | 82,396 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Find Claude skills to plug into a code review or other Claude workflow | 81,023 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Drive AI coding assistants with spec-driven development | 76,443 |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Browse a curated list of Claude Code skills, agents, status lines and plugins | 59,407 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 让 AI agent 通过命令行自动操作浏览器 | 55,568 |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | Run frontier MoE models locally, splitting experts across GPU, RAM and NVMe | 54,796 |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 给编程 Agent 提供运行环境 | 54,272 |
+| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 按分类浏览 5,400 多个 OpenClaw 官方注册表里的技能 | 54,114 |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 自建 LLM 网关，统一多模型接口、路由和用量计费 | 53,026 |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Browse Anthropic-managed Claude Code plugins | 49,175 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 拆解现成网站、App 或小游戏，再由 AI 从零复刻并对比修改 | 48,797 |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | Self-host one chat platform for many AI models, with agents, MCP and artifacts | 47,851 |
 | [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Learn Claude Code through visual examples and copy-paste templates | 47,824 |
-| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 一键生成多智能体互动课堂 | 45,766 |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 给 AI Agent 统一管理记忆、知识库和技能的上下文数据库 | 43,219 |
-| [vercel-labs/skills](https://github.com/vercel-labs/skills) | Install and manage agent skills from the command line with npx | 42,402 |
-| [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | Drop ready-made rules into Cursor to guide AI coding for your stack | 41,206 |
-| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 用 AI 编程 agent 一条命令克隆一个网站 | 40,635 |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 扫描容器、K8s、Terraform 里的漏洞依赖和高风险配置 | 40,033 |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 把技术书 PDF 转成可按需调用的 Agent Skill | 39,719 |
-| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Add plugins for knowledge work in Claude Cowork | 37,612 |
-| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 给 agent 装上 Vercel 官方的界面检查清单等技能 | 35,464 |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 给 agent 搭一个可持久使用的知识管理大脑 | 33,905 |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 扫描线上应用和服务器的已知漏洞 | 33,570 |
+| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 一键生成多智能体互动课堂 | 45,770 |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 给 AI Agent 统一管理记忆、知识库和技能的上下文数据库 | 43,220 |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | Install and manage agent skills from the command line with npx | 42,410 |
+| [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | Drop ready-made rules into Cursor to guide AI coding for your stack | 41,208 |
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 用 AI 编程 agent 一条命令克隆一个网站 | 40,642 |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 扫描容器、K8s、Terraform 里的漏洞依赖和高风险配置 | 40,035 |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 把技术书 PDF 转成可按需调用的 Agent Skill | 39,723 |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Add plugins for knowledge work in Claude Cowork | 37,615 |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 给 agent 装上 Vercel 官方的界面检查清单等技能 | 35,466 |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 给 agent 搭一个可持久使用的知识管理大脑 | 33,908 |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 扫描线上应用和服务器的已知漏洞 | 33,572 |
 | [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | Run a distributed SQL database built for high availability and easy scaling | 32,658 |
-| [Infisical/infisical](https://github.com/Infisical/infisical) | 管理 API key、密钥和证书的开源平台 | 31,467 |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 用聊天界面调度本地 Claude/Codex，并给机器人一个虚拟机 | 30,671 |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | 管理 API key、密钥和证书的开源平台 | 31,511 |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 用聊天界面调度本地 Claude/Codex，并给机器人一个虚拟机 | 30,692 |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | 查 git 历史里泄露的密钥，并验证哪些仍然有效 | 29,871 |
-| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | Clone any website and recreate it as a modern React app | 28,999 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 在安装前扫描 Agent 技能里的提示词注入和数据泄露 | 28,805 |
+| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | Clone any website and recreate it as a modern React app | 29,000 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 在安装前扫描 Agent 技能里的提示词注入和数据泄露 | 28,808 |
 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Keep AI coding agent plans in markdown files that survive /clear and crashes | 28,366 |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 让 Agent 通过无障碍树读取并操作桌面应用 | 28,118 |
-| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 从零上手 harness engineering，学 AI 编码 agent 的环境与验证 | 26,850 |
-| [semgrep/semgrep](https://github.com/semgrep/semgrep) | 在 PR 里用代码式规则标出不安全的代码模式 | 18,197 |
-| [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Sample code and notebooks for building generative AI apps with Gemini on Google Cloud | 18,034 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 让 Agent 通过无障碍树读取并操作桌面应用 | 28,126 |
+| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 从零上手 harness engineering，学 AI 编码 agent 的环境与验证 | 26,851 |
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | 在 PR 里用代码式规则标出不安全的代码模式 | 18,200 |
+| [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Sample code and notebooks for building generative AI apps with Gemini on Google Cloud | 18,035 |
 | [openai/codex-security](https://github.com/openai/codex-security) | 发现、验证并修复代码里的安全漏洞 | 14,575 |
 | [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | 搭建一只微型双足鸭子机器人 | 14,291 |
 | [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) | 让 AI agent 用隐身浏览器绕过 Cloudflare 和反爬检测 | 12,612 |
-| [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) | Run an open-source asynchronous coding agent on software engineering tasks | 11,281 |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | 开箱即用的开源 AI Agent，想到就能做到 | 10,995 |
-| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 用一个 token 调用 Seedance、Veo、Kling 等视频模型，按成片付费 | 10,338 |
-| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | 压缩上下文，让单个会话跑上数月、小窗口模型也够用 | 9,057 |
+| [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) | Run an open-source asynchronous coding agent on software engineering tasks | 11,282 |
+| [makecindy/cindy](https://github.com/makecindy/cindy) | 开箱即用的开源 AI Agent，想到就能做到 | 10,996 |
+| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 用一个 token 调用 Seedance、Veo、Kling 等视频模型，按成片付费 | 10,343 |
+| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | 压缩上下文，让单个会话跑上数月、小窗口模型也够用 | 9,058 |
 | [HKUDS/ClawWork](https://github.com/HKUDS/ClawWork) | Put OpenClaw to work as an AI coworker that completes paid tasks | 8,562 |
 | [ringhyacinth/Star-Office-UI](https://github.com/ringhyacinth/Star-Office-UI) | 把 OpenClaw 的工作状态变成像素办公室里的角色和日记 | 7,604 |
 | [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | 在每个 PR 合并前做 AI 安全审查 | 7,271 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 只把最慢的 5% 热点函数改写成 Rust，并验证行为一致 | 6,510 |
-| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 免代码、免服务器搭一个能边想边搜的聊天页 | 5,661 |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | 用越狱和提示词注入自动化攻击测试你的 LLM 应用 | 5,277 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 只把最慢的 5% 热点函数改写成 Rust，并验证行为一致 | 6,523 |
+| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 免代码、免服务器搭一个能边想边搜的聊天页 | 5,662 |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | 用越狱和提示词注入自动化攻击测试你的 LLM 应用 | 5,279 |
 | [VectifyAI/OpenKB](https://github.com/VectifyAI/OpenKB) | 把原始文档编译成结构化 wiki，不用向量库检索 | 5,051 |
-| [cocopon/tweakpane](https://github.com/cocopon/tweakpane) | 用紧凑的图形面板实时调参数、看数值变化 | 4,838 |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 检查 Agent 技能质量，对比装与不装的运行效果 | 4,811 |
+| [cocopon/tweakpane](https://github.com/cocopon/tweakpane) | 用紧凑的图形面板实时调参数、看数值变化 | 4,839 |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 检查 Agent 技能质量，对比装与不装的运行效果 | 4,812 |
 | [kunchenguid/lavish-axi](https://github.com/kunchenguid/lavish-axi) | 编辑和审阅 HTML 产物 | 4,715 |
-| [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | Review code for SOLID, security, performance and error-handling issues with a Claude skill | 4,006 |
+| [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | Review code for SOLID, security, performance and error-handling issues with a Claude skill | 4,007 |
 | [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) | 在 Cloudflare Workers 上跑 agent 用的轻量浏览器，免 Chromium | 2,773 |
 | [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) | Build, evaluate and govern reusable agent skills so they port across tools | 2,743 |
 | [openai/openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) | Start building an app on the Apps SDK from working examples | 2,409 |
@@ -316,78 +317,78 @@ This list is generated from the catalog every day. One-liners stay in the langua
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download audio and video from the command line, e.g. to pull B-roll | 212,963 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题或关键词，一键生成高清短视频 | 147,586 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地克隆音色、给视频配音、听写和做有声书 | 123,061 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Write HTML and render it to MP4 video, driven by Claude Code or Codex agents | 95,948 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 把 AI 编程助手变成视频制作系统 | 85,593 |
-| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 直播推流和屏幕录制的免费开源软件 | 80,521 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 用 React 以代码方式制作视频 | 77,688 |
-| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 转码、剪辑和处理音视频文件 | 68,907 |
-| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 无损剪切视频和音频，不重新编码 | 46,725 |
-| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 用 Python 代码制作数学动画 | 43,478 |
-| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 配音：把文字合成自然语音，开源 TTS | 34,019 |
-| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Clone a viral video with AI agents and ship 100 variants in one command | 32,420 |
-| [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 全自动生成 AI 短视频 | 30,713 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 用 CTranslate2 加速 Whisper，把语音转写成字幕文本 | 27,234 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | 语音转文字，带逐词时间戳和说话人区分 | 26,500 |
-| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Make editable cinematic product promo videos with shot recipes, beat sync and sound | 24,919 |
-| [jub0t/Concat](https://github.com/jub0t/Concat) | 本地优先的开源视频剪辑器，可替代剪映 | 24,697 |
-| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 做多语种语音生成，覆盖推理、训练和部署 | 24,637 |
-| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 用剧本、分镜和无限画布做 AI 短剧与漫剧 | 23,702 |
-| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 用代码写动画，把想法可视化 | 20,755 |
-| [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 让人像照片动起来，用于 AI 视频的人物动画 | 19,677 |
-| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | 用开源大规模视频生成模型做 AI 视频的画面生成 | 19,206 |
-| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 把参考视频变成可编辑的动态图形，并导出 MP4 发到各平台 | 18,779 |
-| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 浏览 Opus 5.5 做的动画视频案例和对应提示词 | 17,181 |
-| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 逆向爆款视频，判断是实拍、AI 生成还是代码做的 | 16,285 |
-| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 在本地生成 AI 配乐，不到 4GB 显存，支持 Mac | 15,501 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ·&nbsp;Featured | Write HTML and render it to MP4 video, driven by Claude Code or Codex agents | 95,979 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ·&nbsp;Featured | 用 React 以代码方式制作视频 | 77,705 |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) ·&nbsp;Featured | 配音：把文字合成自然语音，开源 TTS | 34,025 |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download audio and video from the command line, e.g. to pull B-roll | 212,982 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题或关键词，一键生成高清短视频 | 147,594 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地克隆音色、给视频配音、听写和做有声书 | 123,106 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 把 AI 编程助手变成视频制作系统 | 85,603 |
+| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 直播推流和屏幕录制的免费开源软件 | 80,523 |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 转码、剪辑和处理音视频文件 | 68,916 |
+| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 无损剪切视频和音频，不重新编码 | 46,726 |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 用 Python 代码制作数学动画 | 43,488 |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Clone a viral video with AI agents and ship 100 variants in one command | 32,429 |
+| [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 全自动生成 AI 短视频 | 30,716 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 用 CTranslate2 加速 Whisper，把语音转写成字幕文本 | 27,236 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | 语音转文字，带逐词时间戳和说话人区分 | 26,507 |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Make editable cinematic product promo videos with shot recipes, beat sync and sound | 24,938 |
+| [jub0t/Concat](https://github.com/jub0t/Concat) | 本地优先的开源视频剪辑器，可替代剪映 | 24,723 |
+| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 做多语种语音生成，覆盖推理、训练和部署 | 24,639 |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 用剧本、分镜和无限画布做 AI 短剧与漫剧 | 23,706 |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 用代码写动画，把想法可视化 | 20,758 |
+| [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 让人像照片动起来，用于 AI 视频的人物动画 | 19,678 |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | 用开源大规模视频生成模型做 AI 视频的画面生成 | 19,212 |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 把参考视频变成可编辑的动态图形，并导出 MP4 发到各平台 | 18,788 |
+| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 浏览 Opus 5.5 做的动画视频案例和对应提示词 | 17,184 |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 逆向爆款视频，判断是实拍、AI 生成还是代码做的 | 16,302 |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 在本地生成 AI 配乐，不到 4GB 显存，支持 Mac | 15,505 |
 | [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | 离线语音识别，可做字幕 | 15,310 |
-| [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | 把视频配音、翻译成 120 多种语言 | 14,724 |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 给编程 Agent 一个本地剪辑师，剪辑、字幕、转竖屏、导出 | 14,323 |
-| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Generate a video end to end with agents acting as screenwriter, director and producer | 13,111 |
-| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | 生成 AI 视频画面，AI 视频流程里的画面生成环节 | 11,601 |
-| [openfilm/openfilm](https://github.com/openfilm/openfilm) | 把每个镜头做成网页，让 AI 生成并拼成可剪辑的视频 | 10,340 |
-| [librosa/librosa](https://github.com/librosa/librosa) | Analyze audio and music in Python | 9,576 |
-| [storytold/effectcraft](https://github.com/storytold/effectcraft) | 用纯 Rust 做动态图形与视觉特效合成 | 9,549 |
-| [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) | 把录屏做成专业的产品演示视频 | 8,825 |
-| [remotion-dev/skills](https://github.com/remotion-dev/skills) | 给 Agent 配上 Remotion 视频制作技能 | 8,777 |
-| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | 让人物视频的口型实时对上配音 | 7,141 |
-| [Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | 把长视频剪成竖版 Shorts | 6,710 |
+| [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | 把视频配音、翻译成 120 多种语言 | 14,738 |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 给编程 Agent 一个本地剪辑师，剪辑、字幕、转竖屏、导出 | 14,348 |
+| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Generate a video end to end with agents acting as screenwriter, director and producer | 13,114 |
+| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | 生成 AI 视频画面，AI 视频流程里的画面生成环节 | 11,602 |
+| [openfilm/openfilm](https://github.com/openfilm/openfilm) | 把每个镜头做成网页，让 AI 生成并拼成可剪辑的视频 | 10,349 |
+| [librosa/librosa](https://github.com/librosa/librosa) | Analyze audio and music in Python | 9,584 |
+| [storytold/effectcraft](https://github.com/storytold/effectcraft) | 用纯 Rust 做动态图形与视觉特效合成 | 9,553 |
+| [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) | 把录屏做成专业的产品演示视频 | 8,828 |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | 给 Agent 配上 Remotion 视频制作技能 | 8,781 |
+| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | 让人物视频的口型实时对上配音 | 7,143 |
+| [Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | 把长视频剪成竖版 Shorts | 6,711 |
 | [modelscope/FunClip](https://github.com/modelscope/FunClip) | 本地转写视频、生成字幕，并用 LLM 辅助剪辑 | 6,671 |
 | [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | 按提示词和素材批量生成营销短视频的桌面工具 | 6,397 |
-| [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | Cut silent and dull stretches out of a video automatically | 6,297 |
-| [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | 用 three.js + Remotion 做动画故事短视频，省下 AI 视频生成费 | 6,236 |
-| [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | 用 Python 和 OpenCV 自动检测视频里的镜头切换点 | 5,753 |
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 让 AI 做视频、动效、3D 和游戏，用 React 和 TS 在本机 GPU 渲染 | 5,715 |
+| [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | Cut silent and dull stretches out of a video automatically | 6,301 |
+| [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | 用 three.js + Remotion 做动画故事短视频，省下 AI 视频生成费 | 6,246 |
+| [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | 用 Python 和 OpenCV 自动检测视频里的镜头切换点 | 5,755 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 让 AI 做视频、动效、3D 和游戏，用 React 和 TS 在本机 GPU 渲染 | 5,717 |
 | [tixl3d/tixl](https://github.com/tixl3d/tixl) | Create realtime motion graphics with an open source editor | 5,220 |
 | [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | 用 Python 生成并导出剪映草稿，搭建自动剪辑流水线 | 5,167 |
 | [ACE-Music/ACE-Step](https://github.com/ACE-Music/ACE-Step) | Generate music from a foundation model, the predecessor to ACE-Step 1.5 | 5,163 |
-| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 用编程 agent 做一镜到底的产品发布动画 | 4,838 |
-| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | 把普通视频在本地转成 3D 人形动画 | 4,691 |
-| [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Browse 15 motion design styles with their prompts and full source to copy | 4,517 |
-| [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Turn any topic into a narrated motion-graphics explainer video with subtitles | 3,885 |
-| [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | 带自动配乐的电影感产品宣传片 | 3,468 |
-| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Edit videos, reels and Shorts with Codex or Claude Code using transcript-driven cuts | 3,386 |
-| [jliljebl/flowblade](https://github.com/jliljebl/flowblade) | 在 Linux 上剪辑视频 | 3,114 |
+| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 用编程 agent 做一镜到底的产品发布动画 | 4,841 |
+| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | 把普通视频在本地转成 3D 人形动画 | 4,698 |
+| [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Browse 15 motion design styles with their prompts and full source to copy | 4,519 |
+| [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Turn any topic into a narrated motion-graphics explainer video with subtitles | 3,886 |
+| [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | 带自动配乐的电影感产品宣传片 | 3,469 |
+| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Edit videos, reels and Shorts with Codex or Claude Code using transcript-driven cuts | 3,387 |
+| [jliljebl/flowblade](https://github.com/jliljebl/flowblade) | 在 Linux 上剪辑视频 | 3,115 |
 | [academa-labs/manimgx](https://github.com/academa-labs/manimgx) | 用 GPU 渲染 Manim，快速做数学动画和 3D 视频 | 3,006 |
-| [D3voz/openjutsu](https://github.com/D3voz/openjutsu) | 本地给视频换人、换装、换背景 | 2,791 |
-| [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) | Build voiceover-synced explainer videos with motion recipes and camera moves in Remotion | 2,685 |
-| [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) | 按视频画面自动生成配套音效 | 2,364 |
-| [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 让 AI 做的动画动得像专业动效设计师做的 | 1,994 |
-| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 无需素材，用 11 个 skill 做 Reels 动画 | 1,989 |
+| [D3voz/openjutsu](https://github.com/D3voz/openjutsu) | 本地给视频换人、换装、换背景 | 2,793 |
+| [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) | Build voiceover-synced explainer videos with motion recipes and camera moves in Remotion | 2,686 |
+| [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) | 按视频画面自动生成配套音效 | 2,366 |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 无需素材，用 11 个 skill 做 Reels 动画 | 1,997 |
+| [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 让 AI 做的动画动得像专业动效设计师做的 | 1,995 |
 | [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead) | Drive real-time lip-sync on full-body 3D avatars in JavaScript | 1,731 |
-| [konlu/story-studio](https://github.com/konlu/story-studio) | 从选题到剪映草稿，一站式生成 AI 短视频 | 1,312 |
-| [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) | 用命令行编辑剪映和 CapCut 项目：字幕、变速、音量、长视频切短 | 1,295 |
-| [EatTheFuture/camera_shakify](https://github.com/EatTheFuture/camera_shakify) | 给 Blender 镜头加手持抖动效果 | 1,287 |
-| [zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) | 一句点子生成 AI 漫剧企划、剧本、分镜和视频提示词 | 1,105 |
+| [konlu/story-studio](https://github.com/konlu/story-studio) | 从选题到剪映草稿，一站式生成 AI 短视频 | 1,311 |
+| [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) | 用命令行编辑剪映和 CapCut 项目：字幕、变速、音量、长视频切短 | 1,297 |
+| [EatTheFuture/camera_shakify](https://github.com/EatTheFuture/camera_shakify) | 给 Blender 镜头加手持抖动效果 | 1,288 |
+| [zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) | 一句点子生成 AI 漫剧企划、剧本、分镜和视频提示词 | 1,106 |
 | [artellblender/springbones](https://github.com/artellblender/springbones) | 给 Blender 骨骼加弹簧般的弹动效果 | 835 |
-| [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | 一句话把主题、文档或网址做成带旁白字幕的讲解视频 | 779 |
+| [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | 一句话把主题、文档或网址做成带旁白字幕的讲解视频 | 781 |
 | [louisedesadeleer/clipify](https://github.com/louisedesadeleer/clipify) | Cut long videos into 9:16 social clips with face-tracking and burned-in captions | 716 |
 | [Signalsmith-Audio/signalsmith-stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) | Shift pitch and stretch time in audio from C++ | 610 |
 | [elemaudio/elementary](https://github.com/elemaudio/elementary) | 用 JavaScript 写数字音频信号处理 | 526 |
-| [blotato/contentskills](https://github.com/blotato/contentskills) | 用 AI Skill 做视频、剪辑、配特效，并发到社交平台 | 498 |
-| [geekjourneyx/hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) | 把文章、产品或网站做成中文动效宣传片 | 486 |
+| [blotato/contentskills](https://github.com/blotato/contentskills) | 用 AI Skill 做视频、剪辑、配特效，并发到社交平台 | 499 |
+| [geekjourneyx/hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) | 把文章、产品或网站做成中文动效宣传片 | 487 |
 | [sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | 用 three.js 写运镜参考片，给 Seedance 套用 137 套电影级机位 | 463 |
 | [tkarabela/pysubs2](https://github.com/tkarabela/pysubs2) | 用 Python 编辑和转换字幕文件 | 460 |
 | [NatronGitHub/openfx-misc](https://github.com/NatronGitHub/openfx-misc) | Add miscellaneous OpenFX effect plugins to compositing and video apps | 348 |
@@ -396,12 +397,12 @@ This list is generated from the catalog every day. One-liners stay in the langua
 | [wenshui330/jy-draftc](https://github.com/wenshui330/jy-draftc) | 批量处理剪映草稿：加解密、版本升降级、无头导出 | 202 |
 | [Arminando/ActionPoser](https://github.com/Arminando/ActionPoser) | 给 Blender 绑定里基于 Action 的姿势做简化设置 | 136 |
 | [givemotion/givemotion](https://github.com/givemotion/givemotion) | 给 agent 用的 HTML 转视频工作流，渲染 MP4 | 124 |
-| [zmskill/zmcutskill](https://github.com/zmskill/zmcutskill) | 丢产品和一首歌，自动出卡点商业宣传片 | 103 |
+| [zmskill/zmcutskill](https://github.com/zmskill/zmcutskill) | 丢产品和一首歌，自动出卡点商业宣传片 | 104 |
 | [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill) | 用 Python 在 Blender 里让多个 Agent 做出 3D 短片，无需手打关键帧 | 39 |
 | [dichenxiang/muse-video-prompt](https://github.com/dichenxiang/muse-video-prompt) | 给 AI 短剧设计镜头、动作衔接和视频提示词 | 37 |
 | [nigo-studio/ai-film-skills](https://github.com/nigo-studio/ai-film-skills) | 给 AI 动作短片统一角色形象，并写好视频提示词 | 32 |
 | [mysteropodes/nemo](https://github.com/mysteropodes/nemo) | Make motion design and frame-by-frame 2D animation in one open-source app | 28 |
-| [wquguru/cine-director](https://github.com/wquguru/cine-director) | 把视频 Agent 的创意流程固化成 Skill：参考图、表演、角色卡 | 21 |
+| [wquguru/cine-director](https://github.com/wquguru/cine-director) | 把视频 Agent 的创意流程固化成 Skill：参考图、表演、角色卡 | 22 |
 | [hechucaixuanzhi/character-anchor-skill](https://github.com/hechucaixuanzhi/character-anchor-skill) | 建人物素材库，让 AI 短剧里的角色保持一致 | 12 |
 | [Nagacash/character-continuity-skill](https://github.com/Nagacash/character-continuity-skill) | 检查 AI 短剧镜头间角色是否一致，找出穿帮并修正 | 7 |
 
@@ -409,37 +410,37 @@ This list is generated from the catalog every day. One-liners stay in the langua
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [godotengine/godot](https://github.com/godotengine/godot) | 开源 2D/3D 游戏引擎，场景和脚本是纯文本，方便 AI 读工程 | 121,498 |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Run game dev in Claude Code with 49 agents and 75 workflow skills | 42,071 |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) ·&nbsp;Featured | Run game dev in Claude Code with 49 agents and 75 workflow skills | 42,095 |
+| [htdt/godogen](https://github.com/htdt/godogen) ·&nbsp;Featured | 给 Claude Code、Codex 配游戏开发技能包，做游戏并截屏验收 | 7,525 |
+| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) ·&nbsp;Featured | 一句话描述想法，让 AI 做策划、素材和代码并发布成网页游戏 | 5,373 |
+| [godotengine/godot](https://github.com/godotengine/godot) | 开源 2D/3D 游戏引擎，场景和脚本是纯文本，方便 AI 读工程 | 121,505 |
 | [phaserjs/phaser](https://github.com/phaserjs/phaser) | 用 HTML5 做桌面和移动浏览器的 2D 游戏 | 40,958 |
-| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | 让 Claude 通过 MCP 操控 Unity 编辑器 | 16,435 |
-| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 让 AI 编程助手做游戏：覆盖 Godot 到 three.js 的技能集 | 13,380 |
-| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | 给游戏和 VR 加刚体物理与碰撞检测 | 12,742 |
-| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 用 244 种代码像素特效做游戏，附 Claude Code Skill | 11,234 |
-| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 让 Claude Code 给已有的 PC 游戏做模组 | 10,050 |
+| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | 让 Claude 通过 MCP 操控 Unity 编辑器 | 16,440 |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 让 AI 编程助手做游戏：覆盖 Godot 到 three.js 的技能集 | 13,392 |
+| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | 给游戏和 VR 加刚体物理与碰撞检测 | 12,743 |
+| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 用 244 种代码像素特效做游戏，附 Claude Code Skill | 11,256 |
+| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 让 Claude Code 给已有的 PC 游戏做模组 | 10,052 |
 | [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | 给游戏 NPC 生成寻路导航网格并做人群避让 | 8,417 |
-| [htdt/godogen](https://github.com/htdt/godogen) | 给 Claude Code、Codex 配游戏开发技能包，做游戏并截屏验收 | 7,523 |
 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把一张原画做成整套像素序列帧，导出 Godot、Aseprite、Tiled 等格式 | 6,376 |
-| [dimforge/rapier](https://github.com/dimforge/rapier) | Run 2D and 3D physics in Rust, with support for web, Godot and Bevy | 6,204 |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 用 94 个 Blender skill 走完从白模到引擎导出 | 5,954 |
+| [dimforge/rapier](https://github.com/dimforge/rapier) | Run 2D and 3D physics in Rust, with support for web, Godot and Bevy | 6,207 |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 用 94 个 Blender skill 走完从白模到引擎导出 | 5,961 |
 | [ConfettiFX/The-Forge](https://github.com/ConfettiFX/The-Forge) | 给自研游戏引擎搭跨平台图形底座，覆盖 PC、主机、移动端 | 5,876 |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 用本地编码 Agent 做游戏，并上架到微信、抖音、TikTok 等平台 | 5,522 |
-| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | 一句话描述想法，让 AI 做策划、素材和代码并发布成网页游戏 | 5,359 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 用本地编码 Agent 做游戏，并上架到微信、抖音、TikTok 等平台 | 5,554 |
 | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | 在 Godot 4 里雕刻和编辑大地形 | 5,027 |
-| [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) | 生成游戏精灵图和动画图集 | 4,476 |
+| [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) | 生成游戏精灵图和动画图集 | 4,477 |
 | [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) | 在 Godot 里做可挖可破坏的体素世界和洞穴 | 4,224 |
-| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Control the Godot editor from an AI client through an MCP server with 46 tools | 3,904 |
-| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | 网页 3D 游戏 Skill 包：玩法、画面、界面和自动试玩 | 3,410 |
+| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Control the Godot editor from an AI client through an MCP server with 46 tools | 3,906 |
+| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | 网页 3D 游戏 Skill 包：玩法、画面、界面和自动试玩 | 3,414 |
 | [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | 角色骨骼动画的加载、播放与混合 | 3,250 |
-| [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | 为游戏做爆炸、法术、战斗等粒子特效 | 2,348 |
-| [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | 让 Claude Code 通过 MCP 操控虚幻引擎 | 2,084 |
-| [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 浏览可在线玩的 Fable 5.2 游戏和网页作品 | 1,938 |
+| [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | 为游戏做爆炸、法术、战斗等粒子特效 | 2,350 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | 让 Claude Code 通过 MCP 操控虚幻引擎 | 2,086 |
+| [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | 浏览可在线玩的 Fable 5.2 游戏和网页作品 | 1,941 |
 | [RSamaium/RPG-JS](https://github.com/RSamaium/RPG-JS) | 用 TypeScript 在浏览器里搭建 RPG 或 MMORPG 游戏 | 1,724 |
 | [Auburn/FastNoise2](https://github.com/Auburn/FastNoise2) | 用节点图和 SIMD 生成程序化噪声 | 1,646 |
-| [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 一句话起 2D/3D 小游戏，并导出网页或微信小游戏 | 1,132 |
+| [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 一句话起 2D/3D 小游戏，并导出网页或微信小游戏 | 1,134 |
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS) | 在 JS/TS 项目里运行 DragonBones 2D 骨骼动画 | 866 |
 | [DarklightGames/io_scene_psk_psa](https://github.com/DarklightGames/io_scene_psk_psa) | 在 Blender 里导入导出虚幻的 PSK、PSA 文件 | 654 |
-| [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d) | 从提示词或参考图本地生成带 PBR 贴图的游戏 3D 资产 | 395 |
+| [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d) | 从提示词或参考图本地生成带 PBR 贴图的游戏 3D 资产 | 396 |
 | [wquguru/fable52-fps-repro](https://github.com/wquguru/fable52-fps-repro) | 复现一句话生成 3D FPS 游戏，含提示词与费用数据 | 131 |
 
 <!-- catalog:end -->

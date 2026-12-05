@@ -337,8 +337,13 @@ export function mergeOccurrences(all, overrides = {}, { keepContext = false } = 
     Object.entries(overrides.category_overrides || {}).map(([k, v]) => [k.toLowerCase(), v]),
   );
 
+  // Repos added by hand in overrides.yaml (`add`), e.g. your own repos that no vault note links.
+  const added = Object.entries(overrides.add || {}).map(([id, cat]) => ({
+    id, explicit: true, rawCategory: cat, pointer: CATEGORIES.includes(cat) ? cat : null, rank: 3,
+    rel: 'overrides.yaml', tags: [], sectionText: '', context: '',
+  }));
   const groups = new Map();
-  for (const o of all) {
+  for (const o of [...all, ...added]) {
     let id = o.id;
     if (aliases[id.toLowerCase()]) id = aliases[id.toLowerCase()];
     const key = id.toLowerCase();

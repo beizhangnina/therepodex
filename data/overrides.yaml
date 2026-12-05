@@ -5,15 +5,20 @@
 featured_owners: []
 
 # Hand-picked Featured repos per category, as "owner/repo", in display order.
-featured:
-  GTM: []
-  Design: []
-  Build: []
-  Video: []
-  Game: []
+featured:   # Bei, 2026-12-05
+  GTM: [beizhangnina/creator-finder, coreyhaines31/marketingskills, every-app/open-seo, zubair-trabzada/geo-seo-claude]
+  Design: [pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill]
+  Build: [supabase/supabase, usestrix/strix, garrytan/gstack]
+  Video: [remotion-dev/remotion, heygen-com/hyperframes, fishaudio/fish-speech]
+  Game: [Donchitos/Claude-Code-Game-Studios, WhiteTowerAI/ohmygame, htdt/godogen]
+
+# Repos to list that no vault note links ("owner/repo": Category), e.g. your own.
+add:
+  beizhangnina/creator-finder: GTM
 
 # Your own one-liner for a repo. Wins over the vault text and the generated one.
-one_liners: {}
+one_liners:
+  beizhangnina/creator-finder: Find creators worth pitching for a launch, scored and tiered, with LinkedIn and X lookup
 
 # Force a repo into a category ("owner/repo": Category).
 category_overrides: {}
