@@ -1,6 +1,6 @@
 # Shared setup for the radar-side jobs (review, health check, playbook snapshots). Source it.
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
-export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 if [ -z "${BEIBRAIN_VAULT:-}" ] && [ -f .env ]; then set -a; . ./.env; set +a; fi
 : "${BEIBRAIN_VAULT:?set BEIBRAIN_VAULT in .env}"
 CAND="$BEIBRAIN_VAULT/01-Projects/Repodex/Candidates"

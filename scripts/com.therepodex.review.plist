@@ -7,7 +7,7 @@
   <array>
     <string>/bin/bash</string>
     <string>-lc</string>
-    <string>cd "$HOME/Documents/AI_Dev/repodex-main" &amp;&amp; git pull -q --ff-only origin main; scripts/review-candidates.sh; scripts/snapshot-playbooks.sh post; scripts/health-check.sh</string>
+    <string>cd "$HOME/.local/share/therepodex/repo" &amp;&amp; git pull -q --ff-only origin main; scripts/review-candidates.sh; scripts/snapshot-playbooks.sh post; scripts/health-check.sh</string>
   </array>
   <!-- Mon/Wed/Fri 10:00, an hour after the radar (09:00 PT, see Candidates/RADAR-SPEC.md): review new candidate lines, log playbook changes, health check. Local time; the Mac runs on Pacific. -->
   <key>StartCalendarInterval</key>

@@ -624,19 +624,19 @@ A scheduled agent (public version of its rules in [`docs/weekly-scout.md`](docs/
 | `com.therepodex.playbook-snapshot` | Mon/Wed/Fri 08:45 | `snapshot-playbooks.sh pre` (local git history of the curator's private playbook notes) |
 | `com.therepodex.review` | Mon/Wed/Fri 10:00 | `review-candidates.sh`, `snapshot-playbooks.sh post`, `health-check.sh` |
 
-The jobs run from a dedicated clone, `~/Documents/AI_Dev/repodex-main`, kept on `main` (each job starts with `git pull --ff-only`), so a feature branch or uncommitted work in your everyday checkout is never built, committed or deployed. One-time setup, then install or reload:
+The jobs run from a dedicated clone, `~/.local/share/therepodex/repo` (outside `~/Documents`, see below), kept on `main` (each job starts with `git pull --ff-only`), so a feature branch or uncommitted work in your everyday checkout is never built, committed or deployed. One-time setup, then install or reload:
 
 ```bash
-git clone https://github.com/beizhangnina/therepodex.git ~/Documents/AI_Dev/repodex-main
-cp .env ~/Documents/AI_Dev/repodex-main/ && (cd ~/Documents/AI_Dev/repodex-main && npm ci)
+git clone https://github.com/beizhangnina/therepodex.git ~/.local/share/therepodex/repo
+cp .env ~/.local/share/therepodex/repo/ && (cd ~/.local/share/therepodex/repo && npm ci)
 for j in update review playbook-snapshot; do
-  cp ~/Documents/AI_Dev/repodex-main/scripts/com.therepodex.$j.plist ~/Library/LaunchAgents/
+  cp ~/.local/share/therepodex/repo/scripts/com.therepodex.$j.plist ~/Library/LaunchAgents/
   launchctl bootout gui/$(id -u)/com.therepodex.$j 2>/dev/null
   launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.therepodex.$j.plist
 done
 ```
 
-The jobs run `/bin/bash` on files under `~/Documents`, which macOS blocks for background jobs ("Operation not permitted") until `/bin/bash` has Full Disk Access (System Settings → Privacy & Security → Full Disk Access). Logs: `/tmp/therepodex-*.log`.
+The jobs read the vault under `~/Documents`, which macOS blocks for background jobs ("Operation not permitted") until `/bin/bash` has Full Disk Access (System Settings → Privacy & Security → Full Disk Access). Keep the clone itself outside `~/Documents`: when the script files live there, `node` started from them is still refused even with that access. Logs: `/tmp/therepodex-*.log`.
 
 ### Agent access
 

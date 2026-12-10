@@ -5,7 +5,7 @@
 # Reads BEIBRAIN_VAULT (required) and GITHUB_TOKEN (optional: falls back to `gh auth token`). Never writes .env.
 set -uo pipefail
 cd "$(dirname "$0")/.."
-export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 [ -f .env ] && set -a && . ./.env && set +a
 PUSH=0; [ "${1:-}" = "--push" ] && PUSH=1
 # --push commits and deploys this checkout, so it must be main with no uncommitted changes to tracked

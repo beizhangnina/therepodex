@@ -7,7 +7,7 @@
   <array>
     <string>/bin/bash</string>
     <string>-lc</string>
-    <string>cd "$HOME/Documents/AI_Dev/repodex-main" &amp;&amp; git pull -q --ff-only origin main; scripts/snapshot-playbooks.sh pre</string>
+    <string>cd "$HOME/.local/share/therepodex/repo" &amp;&amp; git pull -q --ff-only origin main; scripts/snapshot-playbooks.sh pre</string>
   </array>
   <!-- Mon/Wed/Fri 08:45, before the radar may edit the Live Playbooks. Local time; the Mac runs on Pacific. -->
   <key>StartCalendarInterval</key>

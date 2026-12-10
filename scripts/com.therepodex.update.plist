@@ -7,7 +7,7 @@
   <array>
     <string>/bin/bash</string>
     <string>-lc</string>
-    <string>cd "$HOME/Documents/AI_Dev/repodex-main" &amp;&amp; git pull -q --ff-only origin main; scripts/update.sh --push; scripts/health-check.sh</string>
+    <string>cd "$HOME/.local/share/therepodex/repo" &amp;&amp; git pull -q --ff-only origin main; scripts/update.sh --push; scripts/health-check.sh</string>
   </array>
   <!-- Daily 07:30: rebuild + deploy, then alert if the live site is stale or /mcp is down. Local time; the Mac runs on Pacific. -->
   <key>StartCalendarInterval</key>
