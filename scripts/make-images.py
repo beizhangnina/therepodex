@@ -2,11 +2,12 @@
 """Render TheRepodex favicon, app icons and the Open Graph share image into site/.
 
 One-off asset generator (outputs are committed; the daily build only copies them).
-Needs Pillow + fontTools and three OFL font files in FONT_DIR:
-  Fraunces.ttf, Fraunces-Italic.ttf (google/fonts ofl/fraunces variable fonts), JetBrainsMono.ttf
-plus Geist (any Geist-Regular.ttf / Geist-Medium.ttf on the system, default ~/Library/Fonts).
+Needs Pillow + fontTools and OFL variable fonts from google/fonts in FONT_DIR:
+  Fraunces.ttf (the icon "R", kept as approved), SourceSerif4.ttf (OG image, matches the site's
+  display face), JetBrainsMono.ttf; plus Geist-Regular.ttf / Geist-Medium.ttf (default ~/Library/Fonts).
 
-  python3 scripts/make-images.py /path/to/font-dir
+  python3 scripts/make-images.py /path/to/font-dir        # icons + OG image
+  python3 scripts/make-images.py /path/to/font-dir og     # OG image only (no Fraunces needed)
 """
 import io
 import os
@@ -37,8 +38,10 @@ def instance(name, **axes):
     return buf.getvalue()
 
 
-ROMAN = instance("Fraunces.ttf", opsz=144, wght=560, SOFT=0, WONK=0)
-ITALIC = instance("Fraunces-Italic.ttf", opsz=144, wght=380, SOFT=0, WONK=0)
+OG_ONLY = len(sys.argv) > 2 and sys.argv[2] == "og"
+ROMAN = None if OG_ONLY else instance("Fraunces.ttf", opsz=144, wght=560, SOFT=0, WONK=0)  # icon mark only
+SERIF = instance("SourceSerif4.ttf", opsz=60, wght=560)       # site display face (--f-display)
+SERIF_CAT = instance("SourceSerif4.ttf", opsz=60, wght=520)   # category names, as .cat-name
 MONO = instance("JetBrainsMono.ttf", wght=500)
 
 
@@ -98,13 +101,11 @@ def og():
     W, H, M = 1200, 630, 80
     img = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(img)
-    # wordmark: italic "The" + roman "Repodex", as on the site
-    the, rep = pil(ITALIC, 132), pil(ROMAN, 132)
+    # wordmark: upright "TheRepodex", as on the site
+    wm = pil(SERIF, 132)
     y = 150
-    d.text((M, y), "The", font=the, fill=INK, anchor="ls")
-    x = M + d.textlength("The", font=the) + 3
-    d.text((x, y), "Repodex", font=rep, fill=INK, anchor="ls")
-    x += d.textlength("Repodex", font=rep) + 10
+    d.text((M, y), "TheRepodex", font=wm, fill=INK, anchor="ls")
+    x = M + d.textlength("TheRepodex", font=wm) + 10
     d.ellipse((x, y - 22, x + 22, y), fill=ACCENT)
     # tagline
     tag = geist("Regular", 40)
@@ -112,7 +113,7 @@ def og():
     d.text((M, 284), "for builders and their agents.", font=tag, fill=INK2)
     # category row, in the site's numbered tab style
     d.line((M, 400, W - M, 400), fill=RULE, width=2)
-    mono, name = pil(MONO, 20), pil(ROMAN, 46)
+    mono, name = pil(MONO, 20), pil(SERIF_CAT, 46)
     colw = (W - 2 * M) / len(CATS)
     for i, c in enumerate(CATS):
         cx = M + i * colw
@@ -135,6 +136,9 @@ def save(img, rel, **kw):
 
 
 if __name__ == "__main__":
+    if OG_ONLY:
+        save(og(), "og/default.png", optimize=True)
+        sys.exit(0)
     big = mark_png(1024)
     for s in (64, 128, 400, 512):
         save(big.resize((s, s), Image.LANCZOS), f"icon-{s}.png", optimize=True)
