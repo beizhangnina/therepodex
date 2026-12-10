@@ -243,6 +243,7 @@ mengto/skills: Add agent skills for design and building with Codex, Claude and C
 mengto/sublevel-studio: Build a single-file Three.js studio site with an interactive Kyoto-style lobby
 mengto/threeui: Browse a catalog of live interactive UI components with full source
 mengto/towers: Animate a Japanese, Chinese or Thai tower building itself in one HTML file
+mergisi/awesome-grokbot: Copy-paste Grok Bot personas and team templates, such as Social Queue and Viral Tweet Scout
 met4citizen/talkinghead: Drive real-time lip-sync on full-body 3D avatars in JavaScript
 meta/astryx: Build interfaces with a customizable design system that agents can use via CLI and MCP
 microsoft/markitdown: Convert files and office documents to Markdown with Python
