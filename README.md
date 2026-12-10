@@ -606,22 +606,37 @@ Parser flag: `node scripts/parse-vault.mjs --no-newsletters` skips `01-Projects/
 
 Archived repos and repos with no commits in 12 months are dropped from the site automatically (unless listed in `never_retire`).
 
-### Weekly candidates
+### Candidates (radar, Mon/Wed/Fri)
 
-A scheduled agent (prompt in [`docs/weekly-scout.md`](docs/weekly-scout.md)) writes proposals to the vault folder `01-Projects/Repo-Directory/Candidates/YYYY-Www.md` as `- [ ] https://github.com/owner/repo — note` lines. Only lines ticked `- [x]` by the curator enter the catalog, at the next daily update. `data/candidates.yaml` is the older hook and is not read.
+A scheduled agent (public version of its rules in [`docs/weekly-scout.md`](docs/weekly-scout.md)) scouts Mon/Wed/Fri around 09:00 PT and appends proposals to the vault file `01-Projects/Repodex/Candidates/YYYY-Www.md` as `- [ ] https://github.com/owner/repo — note` lines. At 10:00 PT `scripts/review-candidates.sh` has the local Claude Code CLI check only the lines it has not reviewed yet and logs new/kept/dropped counts. Only lines ticked `- [x]` by the curator enter the catalog, at the next daily update. `data/candidates.yaml` is the older hook and is not read.
 
 ### Daily update
 
-`scripts/update.sh` runs every step above, then the tests; with `--push` it also deploys with wrangler and commits (and pushes when a remote exists). It writes `data/last-run.json`. `npm run update` runs it without deploying.
+`scripts/update.sh` runs every step above, then the tests; with `--push` it also deploys with wrangler and commits (and pushes when a remote exists). `--push` refuses to run unless the checkout is on `main` with no uncommitted tracked changes. It writes `data/last-run.json`. `npm run update` runs it without deploying.
 
-Install the 07:30 daily job (Mac on Pacific time):
+`scripts/health-check.sh` alerts (macOS notification + a line in the vault's `Candidates/radar-log.md`) when `repos.json` is more than 36 hours old or `/mcp` does not list its tools.
+
+### Scheduled jobs (Mac, Pacific time)
+
+| Job | When | Runs |
+|---|---|---|
+| `com.therepodex.update` | daily 07:30 | `update.sh --push`, then `health-check.sh` |
+| `com.therepodex.playbook-snapshot` | Mon/Wed/Fri 08:45 | `snapshot-playbooks.sh pre` (local git history of the curator's private playbook notes) |
+| `com.therepodex.review` | Mon/Wed/Fri 10:00 | `review-candidates.sh`, `snapshot-playbooks.sh post`, `health-check.sh` |
+
+The jobs run from a dedicated clone, `~/Documents/AI_Dev/repodex-main`, kept on `main` (each job starts with `git pull --ff-only`), so a feature branch or uncommitted work in your everyday checkout is never built, committed or deployed. One-time setup, then install or reload:
 
 ```bash
-cp scripts/com.therepodex.update.plist ~/Library/LaunchAgents/
-launchctl load ~/Library/LaunchAgents/com.therepodex.update.plist
+git clone https://github.com/beizhangnina/therepodex.git ~/Documents/AI_Dev/repodex-main
+cp .env ~/Documents/AI_Dev/repodex-main/ && (cd ~/Documents/AI_Dev/repodex-main && npm ci)
+for j in update review playbook-snapshot; do
+  cp ~/Documents/AI_Dev/repodex-main/scripts/com.therepodex.$j.plist ~/Library/LaunchAgents/
+  launchctl bootout gui/$(id -u)/com.therepodex.$j 2>/dev/null
+  launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.therepodex.$j.plist
+done
 ```
 
-Log: `/tmp/therepodex-update.log`. Remove with `launchctl unload` on the same path.
+The jobs run `/bin/bash` on files under `~/Documents`, which macOS blocks for background jobs ("Operation not permitted") until `/bin/bash` has Full Disk Access (System Settings → Privacy & Security → Full Disk Access). Logs: `/tmp/therepodex-*.log`.
 
 ### Agent access
 

@@ -71,7 +71,7 @@ export function isExcluded(rel, { includeNewsletters = true } = {}) {
 }
 
 /** Weekly scout lists. Only ticked lines (`- [x]`) count; the rest are proposals waiting for review. */
-export const CANDIDATES_DIR = '01-Projects/Repo-Directory/Candidates/';
+export const CANDIDATES_DIR = '01-Projects/Repodex/Candidates/';
 const TICKED = /^\s*[-*+]\s+\[[xX]\]\s/;
 
 /** Raw category for a vault-relative path: one of CATEGORIES, 'Library', 'Inbox', or null. */

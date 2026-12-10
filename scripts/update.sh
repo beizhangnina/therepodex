@@ -8,6 +8,16 @@ cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 [ -f .env ] && set -a && . ./.env && set +a
 PUSH=0; [ "${1:-}" = "--push" ] && PUSH=1
+# --push commits and deploys this checkout, so it must be main with no uncommitted tracked changes;
+# otherwise someone's work-in-progress (or another branch) would be shipped. Refuse and say so.
+if [ $PUSH = 1 ]; then
+  BR=$(git symbolic-ref --short -q HEAD || echo detached)
+  if [ "$BR" != main ] || [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+    MSG="Daily update skipped: checkout is on '$BR'$( [ -n "$(git status --porcelain --untracked-files=no)" ] && echo ' with uncommitted changes')"
+    osascript -e "display notification \"$MSG\" with title \"TheRepodex\"" >/dev/null 2>&1 || true
+    printf '[%s] %s\n' "$(date '+%H:%M:%S')" "$MSG"; exit 1
+  fi
+fi
 TODAY=$(TZ=America/Los_Angeles date +%F)
 log() { printf '[%s] %s\n' "$(date '+%H:%M:%S')" "$*"; }
 fail() {

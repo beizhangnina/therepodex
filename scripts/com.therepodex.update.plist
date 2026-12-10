@@ -7,9 +7,9 @@
   <array>
     <string>/bin/bash</string>
     <string>-lc</string>
-    <string>cd "$HOME/Documents/AI_Dev/repodex" &amp;&amp; scripts/update.sh --push</string>
+    <string>cd "$HOME/Documents/AI_Dev/repodex-main" &amp;&amp; git pull -q --ff-only origin main; scripts/update.sh --push; scripts/health-check.sh</string>
   </array>
-  <!-- 07:30 local time. The Mac runs on Pacific time; launchd has no per-job timezone. -->
+  <!-- Daily 07:30: rebuild + deploy, then alert if the live site is stale or /mcp is down. Local time; the Mac runs on Pacific. -->
   <key>StartCalendarInterval</key>
   <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
   <key>StandardOutPath</key><string>/tmp/therepodex-update.log</string>

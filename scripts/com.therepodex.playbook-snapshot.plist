@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.therepodex.playbook-snapshot</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>-lc</string>
+    <string>cd "$HOME/Documents/AI_Dev/repodex-main" &amp;&amp; git pull -q --ff-only origin main; scripts/snapshot-playbooks.sh pre</string>
+  </array>
+  <!-- Mon/Wed/Fri 08:45, before the radar may edit the Live Playbooks. Local time; the Mac runs on Pacific. -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+    <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+    <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>45</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/tmp/therepodex-playbook-snapshot.log</string>
+  <key>StandardErrorPath</key><string>/tmp/therepodex-playbook-snapshot.log</string>
+</dict>
+</plist>
