@@ -8,12 +8,21 @@ function canonCategory(c) {
   if (!hit) throw new Error(`Unknown category "${c}". Use one of: ${CATEGORIES.join(', ')}`);
   return hit;
 }
+export const TYPES = ['repo', 'skill', 'guide'];
+/** Optional entry type filter; a missing type on an entry means repo. */
+function canonType(t) {
+  if (t === undefined || t === null || t === '' || String(t).toLowerCase() === 'all') return undefined;
+  const hit = TYPES.find((x) => x === String(t).trim().toLowerCase());
+  if (!hit) throw new Error(`Unknown type "${t}". Use one of: ${TYPES.join(', ')}`);
+  return hit;
+}
+const typeOf = (r) => r.type || 'repo';
 const clampLimit = (n, d = 10) => Math.min(Math.max(Number.isInteger(n) ? n : Number(n) || d, 1), 50);
 
 /** The shape agents get back: small, link-first. */
 export function brief(r) {
   return {
-    id: r.id, url: r.url, category: r.category, row: r.row, one_liner: r.one_liner,
+    id: r.id, url: r.url, category: r.category, type: typeOf(r), row: r.row, one_liner: r.one_liner,
     stars: r.stars, star_delta_30d: r.star_delta_30d, language: r.language,
   };
 }
@@ -47,24 +56,24 @@ function score(r, terms) {
   return total + Math.log10((r.stars || 0) + 10) + (r.row === 'featured' ? 2 : 0);
 }
 
-export function searchRepos(catalog, query, { category, limit } = {}) {
-  const cat = canonCategory(category);
+export function searchRepos(catalog, query, { category, type, limit } = {}) {
+  const cat = canonCategory(category), ty = canonType(type);
   const terms = tokens(query);
   if (!terms.length) throw new Error('query is empty');
   const hits = catalog.repos
-    .filter((r) => !cat || r.category === cat)
+    .filter((r) => (!cat || r.category === cat) && (!ty || typeOf(r) === ty))
     .map((r) => ({ r, s: score(r, terms) }))
     .filter((x) => x.s !== 0)
     .sort((a, b) => b.s - a.s);
   const full = hits.filter((x) => x.s > 0);
   if (full.length >= Math.min(clampLimit(limit), 3)) hits.splice(full.length);
-  return { query, category: cat || null, total: hits.length, results: hits.slice(0, clampLimit(limit)).map((x) => brief(x.r)), catalog_updated: catalog.generated_at };
+  return { query, category: cat || null, ...(ty ? { type: ty } : {}), total: hits.length, results: hits.slice(0, clampLimit(limit)).map((x) => brief(x.r)), catalog_updated: catalog.generated_at };
 }
 
-export function topInCategory(catalog, category, { sort = 'featured', limit } = {}) {
-  const cat = canonCategory(category);
+export function topInCategory(catalog, category, { sort = 'featured', type, limit } = {}) {
+  const cat = canonCategory(category), ty = canonType(type);
   if (!cat) throw new Error('category is required');
-  const list = catalog.repos.filter((r) => r.category === cat);
+  const list = catalog.repos.filter((r) => r.category === cat && (!ty || typeOf(r) === ty));
   const growth = (r) => (r.star_delta_30d ?? -Infinity);
   const sorters = {
     featured: (a, b) => ROW_RANK[a.row] - ROW_RANK[b.row] || b.stars - a.stars,
@@ -72,7 +81,7 @@ export function topInCategory(catalog, category, { sort = 'featured', limit } = 
     rising: (a, b) => (ROW_RANK[a.row] === 1 ? 0 : 1) - (ROW_RANK[b.row] === 1 ? 0 : 1) || growth(b) - growth(a) || b.stars - a.stars,
   };
   if (!sorters[sort]) throw new Error('sort must be featured, hot or rising');
-  return { category: cat, sort, total: list.length, results: list.sort(sorters[sort]).slice(0, clampLimit(limit)).map(brief), catalog_updated: catalog.generated_at };
+  return { category: cat, sort, ...(ty ? { type: ty } : {}), total: list.length, results: list.sort(sorters[sort]).slice(0, clampLimit(limit)).map(brief), catalog_updated: catalog.generated_at };
 }
 
 export function getRepo(catalog, id) {
@@ -83,14 +92,14 @@ export function getRepo(catalog, id) {
   return { found: true, repo: r };
 }
 
-export function whatsNew(catalog, { days = 14, category, limit } = {}) {
-  const cat = canonCategory(category);
+export function whatsNew(catalog, { days = 14, category, type, limit } = {}) {
+  const cat = canonCategory(category), ty = canonType(type);
   const d = Math.min(Math.max(Number(days) || 14, 1), 90);
   const since = Date.now() - d * 86400000;
   const list = catalog.repos
-    .filter((r) => (!cat || r.category === cat) && r.added_at && Date.parse(r.added_at) >= since)
+    .filter((r) => (!cat || r.category === cat) && (!ty || typeOf(r) === ty) && r.added_at && Date.parse(r.added_at) >= since)
     .sort((a, b) => Date.parse(b.added_at) - Date.parse(a.added_at) || b.stars - a.stars);
-  return { days: d, category: cat || null, total: list.length, results: list.slice(0, clampLimit(limit, 20)).map((r) => ({ ...brief(r), added_at: r.added_at })), catalog_updated: catalog.generated_at };
+  return { days: d, category: cat || null, ...(ty ? { type: ty } : {}), total: list.length, results: list.slice(0, clampLimit(limit, 20)).map((r) => ({ ...brief(r), added_at: r.added_at })), catalog_updated: catalog.generated_at };
 }
 
 export function listUseCases(catalog) {

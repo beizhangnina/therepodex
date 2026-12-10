@@ -71,3 +71,25 @@ test('build: retired repos are nowhere; repos.json has the required fields; page
   assert.equal(await readFile(join(ROOT, 'dist/ed2596b420ed43e29d8cb0e25ff0c138.txt'), 'utf8'), 'ed2596b420ed43e29d8cb0e25ff0c138');
   assert.equal(await readFile(join(ROOT, 'dist/robots.txt'), 'utf8'), 'User-agent: *\nAllow: /\n\nSitemap: https://therepodex.com/sitemap.xml\n');
 });
+
+test('v2 build: repos.json keeps every v1 field, adds type; category pages have big cards, no Featured shelf', async () => {
+  const json = JSON.parse(await readFile(join(ROOT, 'dist/repos.json'), 'utf8'));
+  assert.equal(json.version, 2);
+  for (const k of ['version', 'generated_at', 'site', 'categories', 'counts', 'repos', 'playbooks', 'use_cases']) assert.ok(k in json, k);
+  const v1 = ['id', 'name', 'owner', 'url', 'category', 'catalog_no', 'tags', 'one_liner', 'one_liner_en', 'one_liner_zh', 'one_liner_source', 'stars', 'star_delta_30d', 'forks', 'language', 'license', 'created_at', 'pushed_at', 'archived', 'topics', 'homepage', 'row', 'added_at', 'source_post', 'description_github'];
+  for (const r of json.repos) {
+    for (const k of v1) assert.ok(k in r, `${r.id} ${k}`);
+    assert.ok(['repo', 'skill', 'guide'].includes(r.type), r.id);
+    assert.ok(r.short_name, r.id);
+  }
+  assert.equal(Object.values(json.counts_by_type).reduce((a, b) => a + b, 0), json.repos.length);
+  assert.ok(json.repos.some((r) => r.row === 'featured')); // the data keeps featured; only the UI drops the shelf
+  for (const slug of ['gtm', 'design', 'build', 'video', 'game']) {
+    const html = await readFile(join(ROOT, `dist/${slug}/index.html`), 'utf8');
+    assert.doesNotMatch(html, /shelf-featured|>Featured</, slug);
+    assert.doesNotMatch(html, /od-truncate|od-clamp/, slug);
+    assert.match(html, /class="card card-big"/, slug);
+    for (const m of html.matchAll(/<use href="#(i-[a-z0-9-]+)"/g)) assert.ok(html.includes(`<symbol id="${m[1]}"`), `${slug} ${m[1]}`);
+  }
+});
+

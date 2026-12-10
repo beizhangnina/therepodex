@@ -10,6 +10,7 @@ import { ROOT, DATA, readJSON, writeJSON, readYAML, loadOverrides } from './lib/
 import { CATEGORIES } from './lib/vault.mjs';
 import { frontMatter, render as renderMD, githubRepos, sourceLinks } from './lib/markdown.mjs';
 import { checkRedaction } from './check-redaction.mjs';
+import { compactDiagram, spriteSvg } from './lib/cover.mjs';
 
 const SITE = 'https://therepodex.com';
 const SRC = join(ROOT, 'site');
@@ -117,6 +118,10 @@ export async function build({ now = Date.now() } = {}) {
   const overrides = await loadOverrides();
   const generated = (await readYAML(join(DATA, 'one_liners.generated.yaml'), {})) || {};
   const zhArchive = (await readYAML(join(DATA, 'one_liners_zh.yaml'), {})) || {};
+  // v2 card fields: hand-written (index-extras.yaml) > generated (covers.generated.yaml) > defaults.
+  const lowerKeys = (o) => Object.fromEntries(Object.entries(o || {}).map(([k, v]) => [k.toLowerCase(), v]));
+  const extras = lowerKeys(await readYAML(join(DATA, 'index-extras.yaml'), {}));
+  const covers = lowerKeys(await readYAML(join(DATA, 'covers.generated.yaml'), {}));
   const live = all.filter((r) => r.row !== 'retired' && Number.isInteger(r.stars));
   const codes = assignCodes(live, (await readJSON(join(DATA, 'catalog-numbers.json'), {})) || {});
   await writeJSON(join(DATA, 'catalog-numbers.json'), Object.fromEntries(Object.entries(codes).sort()));
@@ -132,7 +137,12 @@ export async function build({ now = Date.now() } = {}) {
     const zh = oneLinerZh(r, overrides, zhArchive);
     const age = r.created_at ? Math.max((now - Date.parse(r.created_at)) / DAY, 30) : 3650;
     const growth = Number.isInteger(r.star_delta_30d) ? r.star_delta_30d : null;
-    return { r, line, src, zh, en: line && !hasCJK(line) ? line : null, code: codes[r.id], growth, trend: growth ?? Math.round((r.stars / age) * 30) };
+    const ex = extras[r.id.toLowerCase()] || {}, gen = covers[r.id.toLowerCase()] || {};
+    const short = String(ex.short_name || gen.short_name || r.name).trim();
+    const tagline = ex.tagline || null;
+    const diagram = ex.diagram || gen.diagram || null;
+    return { r, line, src, zh, en: line && !hasCJK(line) ? line : null, code: codes[r.id], growth, trend: growth ?? Math.round((r.stars / age) * 30),
+      type: 'repo', short, tagline, diagram, dg: compactDiagram(diagram, r.category, short) };
   });
 
   // ---- browser data (compact) ----
@@ -140,10 +150,10 @@ export async function build({ now = Date.now() } = {}) {
   const client = {
     hasGrowth,
     categories: CATEGORIES.map((c) => ({ id: catId(c), name: c, ...(CAT_META[c].sub ? { sub: CAT_META[c].sub } : {}) })),
-    repos: repos.map(({ r, line, code, growth, trend }) => ({
+    repos: repos.map(({ r, line, tagline, code, growth, trend, short, dg, type }) => ({
       cat: catId(r.category), owner: r.owner, name: r.name, stars: r.stars, growth, trend, code,
-      ...(r.language ? { lang: r.language } : {}), ...(line ? { note: line } : {}),
-      ...(r.row === 'featured' ? { picked: true } : {}), row: r.row,
+      ...(r.language ? { lang: r.language } : {}), ...((tagline || line) ? { note: tagline || line } : {}),
+      ...(short !== r.name ? { short } : {}), dg, ...(type !== 'repo' ? { type } : {}), row: r.row,
       ...(r.tags?.length ? { tags: r.tags.filter((t) => !t.startsWith('also:')) } : {}),
     })),
     fieldNames: [],
@@ -171,7 +181,18 @@ export async function build({ now = Date.now() } = {}) {
   const longDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
   const Card = await loadCard();
-  const toCard = (x) => ({ cat: catId(x.r.category), owner: x.r.owner, name: x.r.name, stars: x.r.stars, growth: x.growth, lang: x.r.language, note: x.line, picked: x.r.row === 'featured', code: x.code });
+  const toCard = (x) => ({ cat: catId(x.r.category), owner: x.r.owner, name: x.r.name, stars: x.r.stars, growth: x.growth, lang: x.r.language, note: x.line, code: x.code });
+  const toBig = (x) => ({ ...toCard(x), note: x.tagline || x.line, short: x.short, dg: x.dg, type: x.type });
+  // One hidden sprite per page with every icon a cover can use (search results cross categories).
+  const SPRITE = spriteSvg(repos.flatMap((x) => x.dg.n.map((n) => n[1])));
+  const typeWord = { repo: ['Repo', 'Repos'], skill: ['Skill', 'Skills'], guide: ['Guide', 'Guides'] };
+  // Type filter: only when a category holds more than one type (repos only today, so it stays hidden).
+  const typeFilter = (list) => {
+    const types = ['repo', 'skill', 'guide'].filter((t) => list.some((x) => x.type === t));
+    if (types.length < 2) return '';
+    return `<div class="ctl"><span class="ctl-label" id="lbl-type">Show</span><div class="seg type-seg" role="group" aria-labelledby="lbl-type"><button type="button" data-type="all" aria-pressed="true">All</button>${types.map((t) => `<button type="button" data-type="${t}" aria-pressed="false">${typeWord[t][0]}</button>`).join('')}</div></div>`;
+  };
+  const catSwitch = (cur) => CATEGORIES.map((c) => `<li><a href="/${catId(c)}/"${c === cur ? ' aria-current="page"' : ''}>${c}<span class="num">${repos.filter((x) => x.r.category === c).length}</span></a></li>`).join('');
 
   const tabs = CATEGORIES.map((c, i) => {
     const n = repos.filter((x) => x.r.category === c).length;
@@ -191,7 +212,6 @@ export async function build({ now = Date.now() } = {}) {
   const catTpl = await readFile(join(SRC, 'category.html'), 'utf8');
   for (const [i, c] of CATEGORIES.entries()) {
     const inCat = repos.filter((x) => x.r.category === c);
-    const featured = inCat.filter((x) => x.r.row === 'featured').sort((a, b) => a.r.featured_rank - b.r.featured_rank);
     const hot = inCat.slice().sort((a, b) => b.r.stars - a.r.stars || a.r.name.localeCompare(b.r.name));
     const m = CAT_META[c], path = `/${catId(c)}/`;
     const catLD = {
@@ -202,7 +222,7 @@ export async function build({ now = Date.now() } = {}) {
           dateModified: lastAdded(inCat), isPartOf: { '@type': 'WebSite', url: `${SITE}/` },
           mainEntity: {
             '@type': 'ItemList', numberOfItems: inCat.length,
-            itemListElement: [...featured, ...hot.filter((x) => x.r.row !== 'featured')].slice(0, 25)
+            itemListElement: hot.slice(0, 25)
               .map((x, k) => ({ '@type': 'ListItem', position: k + 1, name: x.r.full_name, url: x.r.html_url, ...(x.en ? { description: x.en } : {}) })),
           },
         },
@@ -217,9 +237,8 @@ export async function build({ now = Date.now() } = {}) {
       V, HEAD: headTags({ title: m.title, desc: m.seo, path, jsonld: catLD }), INTRO: escHTML(intro), CAT: c, SLUG: catId(c), DESC: escHTML(CAT_META[c].desc), POS: `${pad(i + 1, 2)} / ${pad(CATEGORIES.length, 2)}`,
       SUB: CAT_META[c].sub ? `<p class="cat-sub-lg" id="cat-sub">${CAT_META[c].sub}</p>` : '',
       N: String(inCat.length), REPOS_WORD: words(inCat.length),
-      FEAT_HIDDEN: featured.length ? '' : ' hidden', ALL_NO: featured.length ? '02' : '01',
-      FEATURED: featured.map((x) => Card.card(toCard(x), { variant: 'featured' })).join(''),
-      ALL: hot.map((x) => Card.card(toCard(x), { variant: 'dense' })).join(''),
+      SPRITE, TYPE_FILTER: typeFilter(inCat), CAT_SWITCH: catSwitch(c),
+      ALL: hot.map((x) => Card.card(toBig(x), { variant: 'big', catName: c })).join(''),
       SOURCE_LINK: sourceLink,
     });
     await mkdir(join(DIST, catId(c)), { recursive: true });
@@ -369,7 +388,7 @@ export async function build({ now = Date.now() } = {}) {
     }));
   }
 
-  const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink, GOALS: goalsHTML });
+  const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink, GOALS: goalsHTML, SPRITE });
   await writeFile(join(DIST, 'index.html'), index);
 
   // ---- privacy ----
@@ -386,15 +405,19 @@ export async function build({ now = Date.now() } = {}) {
     || order[a.r.row] - order[b.r.row] || b.r.stars - a.r.stars);
   const counts = Object.fromEntries(CATEGORIES.map((c) => [c, repos.filter((x) => x.r.category === c).length]));
   const json = {
-    version: 1, generated_at: generatedAt, site: SITE, categories: CATEGORIES,
+    version: 2, generated_at: generatedAt, site: SITE, categories: CATEGORIES,
     counts: { ...counts, total: repos.length },
-    repos: sorted.map(({ r, line, src, zh, en, code }) => ({
+    counts_by_type: { repo: repos.filter((x) => x.type === 'repo').length, skill: repos.filter((x) => x.type === 'skill').length, guide: repos.filter((x) => x.type === 'guide').length },
+    repos: sorted.map(({ r, line, src, zh, en, code, type, short, tagline, diagram }) => ({
       id: r.full_name, name: r.name, owner: r.owner, url: r.html_url, category: r.category, catalog_no: code,
       tags: (r.tags || []).filter((t) => !t.startsWith('also:')),
       one_liner: line, one_liner_en: en, one_liner_zh: zh, one_liner_source: src,
       stars: r.stars, star_delta_30d: r.star_delta_30d ?? null, forks: r.forks, language: r.language, license: r.license,
       created_at: r.created_at, pushed_at: r.pushed_at, archived: r.archived, topics: r.topics, homepage: r.homepage,
       row: r.row, added_at: firstSeen[r.id], source_post: r.source_post || null, description_github: r.description,
+      // v2 (optional for readers; a missing type means repo)
+      type, short_name: short, tagline: tagline || en || line, author: r.owner, source_url: r.source_post || null,
+      metric: { label: 'stars', value: r.stars }, diagram: diagram && compactDiagram(diagram, r.category, short).l !== 'single' ? diagram : null,
     })),
     playbooks: playbooks.map(({ path, order, ...p }) => p),
     use_cases: useCases.map((u) => ({
@@ -427,6 +450,7 @@ export async function build({ now = Date.now() } = {}) {
     '- When recommending a starting point in a category, prefer row=featured, then row=rising, then row=hot.',
     '- Every listed repo is maintained: archived repos and repos with no commits in 12 months are removed.',
     '- Categories: GTM, Design, Build, Video (includes audio), Game.',
+    '- Each entry has a type: repo, skill or guide (missing = repo).',
     '- One-liners are in English; Chinese is in one_liner_zh in repos.json.',
     '',
   ];
