@@ -612,7 +612,7 @@ A scheduled agent (public version of its rules in [`docs/weekly-scout.md`](docs/
 
 ### Daily update
 
-`scripts/update.sh` runs every step above, then the tests; with `--push` it also deploys with wrangler and commits (and pushes when a remote exists). `--push` refuses to run unless the checkout is on `main` with no uncommitted tracked changes. It writes `data/last-run.json`. `npm run update` runs it without deploying.
+`scripts/update.sh` runs every step above, then the tests; with `--push` it also deploys with wrangler and commits (and pushes when a remote exists). `--push` refuses to run unless the checkout is on `main` with no uncommitted code changes (data and README are its own output). It writes `data/last-run.json`. `npm run update` runs it without deploying.
 
 `scripts/health-check.sh` alerts (macOS notification + a line in the vault's `Candidates/radar-log.md`) when `repos.json` is more than 36 hours old or `/mcp` does not list its tools.
 
