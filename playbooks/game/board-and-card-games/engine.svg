@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" role="img" aria-labelledby="t d">
+<title id="t">Pick an engine by where people will play</title>
+<desc id="d">Decision diagram: where will people play? In a browser from a shared link: three.js, the default, for a 3D board, dice and AI rivals, $0. On paper around a table: HTML cards and a printable PDF, $0 plus paper. Steam, phone stores or online play: Unity or Godot with an engine MCP, free tiers. An existing Roblox audience: Roblox, revenue share.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111.0 256H311.0A65.0 65.0 0 0 1 311.0 386H111.0A65.0 65.0 0 0 1 111.0 256Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105.0 250H305.0A65.0 65.0 0 0 1 305.0 380H105.0A65.0 65.0 0 0 1 105.0 250Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M372 315C430 315 420 95 470 95" stroke="#17150F" stroke-width="2.2"/><path d="M472.0 103.0L486 95L472.0 87.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 40H850V150H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 95H912" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 103.0L926 95L912.0 87.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 46H1336V156H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 40H1330V150H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 40H1330V52H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M372 315C430 315 420 245 470 245" stroke="#17150F" stroke-width="2.2"/><path d="M472.0 253.0L486 245L472.0 237.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 190H850V300H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 245H912" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 253.0L926 245L912.0 237.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 196H1336V306H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 190H1330V300H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 315C430 315 420 395 470 395" stroke="#17150F" stroke-width="2.2"/><path d="M472.0 403.0L486 395L472.0 387.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 340H850V450H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 395H912" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 403.0L926 395L912.0 387.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 346H1336V456H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 340H1330V450H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 315C430 315 420 545 470 545" stroke="#17150F" stroke-width="2.2"/><path d="M472.0 553.0L486 545L472.0 537.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 490H850V600H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 545H912" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 553.0L926 545L912.0 537.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 496H1336V606H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 490H1330V600H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="205.0" y="306.2" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Where will</text>
+<text x="205.0" y="346.2" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">people play?</text>
+<text x="670.0" y="88.5" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">In a browser,</text>
+<text x="670.0" y="122.30000000000001" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">from a shared link</text>
+<text x="1130.0" y="89.8" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">three.js</text>
+<text x="1130.0" y="124.60000000000001" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">3D board, dice, AI rivals</text>
+<text x="1360" y="105" text-anchor="start" font-size="26" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670.0" y="238.5" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">On paper,</text>
+<text x="670.0" y="272.3" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">around a table</text>
+<text x="1130.0" y="239.8" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">HTML cards + PDF</text>
+<text x="1130.0" y="274.6" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">card designer, 9 per page</text>
+<text x="1360" y="255" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0 + paper</text>
+<text x="670.0" y="388.5" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Steam, phone stores</text>
+<text x="670.0" y="422.3" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">or online play</text>
+<text x="1130.0" y="389.79999999999995" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Unity or Godot</text>
+<text x="1130.0" y="424.59999999999997" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">plus an engine MCP</text>
+<text x="1360" y="405" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">free tiers</text>
+<text x="670.0" y="538.5" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">An audience you</text>
+<text x="670.0" y="572.3" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">already have on Roblox</text>
+<text x="1130.0" y="555.4" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Roblox</text>
+<text x="1360" y="555" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">revenue share</text>
+<text x="1145" y="632" text-anchor="middle" font-size="10" font-weight="400" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"></text>
+</svg>

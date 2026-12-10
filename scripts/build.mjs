@@ -2,12 +2,14 @@
 // Build the static site into dist/: landing, five category pages, privacy, repos.json, llms.txt (+ llms-full.txt),
 // sitemap, robots, favicon/OG images and SEO head tags.
 // Retired repos are left out everywhere. Never reads the vault; only data/*.
-import { mkdir, readFile, writeFile, cp, rm } from 'node:fs/promises';
+import { mkdir, readFile, readdir, writeFile, cp, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
 import { ROOT, DATA, readJSON, writeJSON, readYAML, loadOverrides } from './lib/io.mjs';
 import { CATEGORIES } from './lib/vault.mjs';
+import { frontMatter, render as renderMD, githubRepos, sourceLinks } from './lib/markdown.mjs';
+import { checkRedaction } from './check-redaction.mjs';
 
 const SITE = 'https://therepodex.com';
 const SRC = join(ROOT, 'site');
@@ -160,7 +162,7 @@ export async function build({ now = Date.now() } = {}) {
   await writeFile(join(DIST, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY); // IndexNow key file: exactly the key
   await cp(join(SRC, 'skill/SKILL.md'), join(ROOT, 'plugin/skills/repodex/SKILL.md')); // plugin ships the same skill
   await writeFile(join(DIST, 'assets/data.js'), dataJS);
-  const V = createHash('sha256').update(dataJS + (await readFile(join(SRC, 'assets/app.js'))) + (await readFile(join(SRC, 'assets/styles.css'))) + (await readFile(join(SRC, 'assets/card.js')))).digest('hex').slice(0, 10);
+  const V = createHash('sha256').update(dataJS + (await readFile(join(SRC, 'assets/app.js'))) + (await readFile(join(SRC, 'assets/styles.css'))) + (await readFile(join(SRC, 'assets/playbook.css'))) + (await readFile(join(SRC, 'assets/card.js')))).digest('hex').slice(0, 10);
   const sourceLink = '<li><a href="https://github.com/beizhangnina/therepodex">Source on GitHub</a></li>\n';
   const fill = (tpl, map) => tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in map ? map[k] : `{{${k}}}`));
   const words = (n) => (n === 1 ? 'repo' : 'repos');
@@ -286,6 +288,68 @@ export async function build({ now = Date.now() } = {}) {
     HEAD: headTags({ title: 'Use cases: open-source repos by goal | TheRepodex', desc: 'Start from a goal: landing pages, web games, security, branding, outbound, SEO and GEO, launch videos, social content, coding agents and scraping. Repos step by step.', path: '/use/', jsonld: useIndexLD }),
   }));
 
+  // ---- playbooks: /playbooks/<category>/<slug>/ from playbooks/<category>/<slug>.md ----
+  // Public, redacted playbooks. The same .md file is served raw for agents (and later the MCP).
+  // The redaction gate runs first: any private path, name, account or untranslated text stops the build.
+  const PB = join(ROOT, 'playbooks');
+  const pbFiles = [];
+  for (const c of await readdir(PB, { withFileTypes: true }).catch(() => [])) {
+    if (!c.isDirectory()) continue;
+    for (const f of await readdir(join(PB, c.name))) if (f.endsWith('.md')) pbFiles.push(join(PB, c.name, f));
+  }
+  if (pbFiles.length) await checkRedaction([PB]);
+  // Same web fonts as the use-case pages, so a font change there carries over.
+  const FONT_RE = /  <link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com[^\n]*\n/;
+  const pbTpl = (await readFile(join(SRC, 'playbook.html'), 'utf8')).replace(FONT_RE, useTpl.match(FONT_RE)?.[0] || '');
+  const playbooks = [];
+  for (const file of pbFiles) {
+    const src = await readFile(file, 'utf8');
+    const { meta, body } = frontMatter(src);
+    const cat = CATEGORIES.find((c) => catId(c) === meta.category);
+    if (!cat || !meta.slug || !meta.title) throw new Error(`playbook ${file}: needs slug, title and a category of ${CATEGORIES.map(catId).join('/')}`);
+    const path = `/playbooks/${meta.category}/${meta.slug}/`, mdPath = `/playbooks/${meta.category}/${meta.slug}.md`;
+    const updated = meta.updated instanceof Date ? meta.updated.toISOString().slice(0, 10) : String(meta.updated || today);
+    const { html: bodyHTML, toc } = renderMD(body);
+    const cited = githubRepos(body), sources = sourceLinks(body);
+    const inCatalog = cited.map((id) => byId.get(id.toLowerCase())).filter(Boolean);
+    const notInCatalog = cited.filter((id) => !byId.has(id.toLowerCase()));
+    const ld = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'TechArticle', headline: meta.title, description: meta.summary, url: SITE + path, inLanguage: 'en',
+          ...(meta.hero ? { image: SITE + path + meta.hero } : {}), dateModified: updated, version: String(meta.version || '1.0'), articleSection: `${cat} playbook`,
+          isPartOf: { '@type': 'WebSite', url: `${SITE}/` }, publisher: { '@type': 'Organization', name: 'TheRepodex', url: `${SITE}/` },
+          encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: SITE + mdPath },
+          mentions: cited.map((id) => ({ '@type': 'SoftwareSourceCode', name: id, codeRepository: `https://github.com/${id}` })),
+          citation: sources },
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'TheRepodex', item: `${SITE}/` },
+          { '@type': 'ListItem', position: 2, name: cat, item: `${SITE}/${catId(cat)}/` },
+          { '@type': 'ListItem', position: 3, name: meta.title, item: SITE + path },
+        ] },
+      ],
+    };
+    const title = `${meta.title} | TheRepodex`;
+    const html = fill(pbTpl, {
+      V, PAGE: 'playbook', SOURCE_LINK: sourceLink, CAT_SLUG: catId(cat), CAT_NAME: escHTML(cat),
+      HEAD: headTags({ title: title.length <= 70 ? title : `${meta.title.slice(0, 55)} | TheRepodex`, desc: String(meta.summary || '').slice(0, 160), path, jsonld: ld,
+        extra: `\n  <link rel="alternate" type="text/markdown" href="${mdPath}" title="Markdown" />` }),
+      HERO: meta.hero ? `<figure class="use-hero"><img src="${path}${meta.hero}?v=${V}" alt="${escHTML(meta.hero_alt || meta.title)}" width="1600" height="720" /></figure>` : '',
+      TITLE: escHTML(meta.title), SUMMARY: escHTML(meta.summary || ''), UPDATED: longDate(updated),
+      N_REPOS: String(cited.length), N_SOURCES: String(sources.length), MD_PATH: mdPath,
+      TOC: toc.map((t) => `<li><a href="#${t.id}">${escHTML(t.text.replace(/\*\*/g, ''))}</a></li>`).join(''),
+      BODY: bodyHTML.replace(/(<img src="\/playbooks\/[^"?]+)"/g, `$1?v=${V}"`), // cache-bust figures like other assets
+      REPO_CARDS: inCatalog.map((x) => `<li class="use-item">${Card.card(toCard(x), {})}</li>`).join(''),
+      REPO_MORE: notInCatalog.length ? `<p class="pb-more">Also cited: ${notInCatalog.map((id) => `<a href="https://github.com/${id}" target="_blank" rel="noopener">${escHTML(id)}</a>`).join(', ')}.</p>` : '',
+    });
+    await mkdir(join(DIST, 'playbooks', meta.category, meta.slug), { recursive: true });
+    await writeFile(join(DIST, 'playbooks', meta.category, meta.slug, 'index.html'), html);
+    await writeFile(join(DIST, 'playbooks', meta.category, `${meta.slug}.md`), src);
+    // Images live next to the .md in a folder named after the slug and are served at the page path.
+    await cp(join(PB, meta.category, meta.slug), join(DIST, 'playbooks', meta.category, meta.slug), { recursive: true }).catch(() => {});
+    playbooks.push({ path, updated });
+  }
+
   const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink, GOALS: goalsHTML });
   await writeFile(join(DIST, 'index.html'), index);
 
@@ -398,6 +462,7 @@ export async function build({ now = Date.now() } = {}) {
     `/${INDEXNOW_KEY}.txt`, '  Content-Type: text/plain; charset=utf-8',
     '/.well-known/mcp-registry-auth', '  Content-Type: text/plain; charset=utf-8',
     '/skill/*', '  Content-Type: text/markdown; charset=utf-8', '  Access-Control-Allow-Origin: *',
+    '/playbooks/*.md', '  Content-Type: text/markdown; charset=utf-8', '  Access-Control-Allow-Origin: *',
     '/install.txt', '  Content-Type: text/plain; charset=utf-8',
     '/assets/*', '  Cache-Control: public, max-age=31536000, immutable',
     '/og/*', '  Cache-Control: public, max-age=86400',
@@ -409,6 +474,7 @@ export async function build({ now = Date.now() } = {}) {
     ...CATEGORIES.map((c) => [`/${catId(c)}/`, lastAdded(repos.filter((x) => x.r.category === c))]),
     ['/use/', useCases.map(useUpdated).sort().at(-1) || today],
     ...useCases.map((u) => [usePath(u), useUpdated(u)]),
+    ...playbooks.map((p) => [p.path, p.updated]),
     ['/privacy', PRIVACY_UPDATED],
   ];
   await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([u, d]) => `  <url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);

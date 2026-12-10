@@ -11,6 +11,7 @@
     "oneliners": "node scripts/generate-oneliners.mjs",
     "rows": "node scripts/assign-rows.mjs",
     "build": "node scripts/build.mjs",
+    "check:redaction": "node scripts/check-redaction.mjs",
     "update": "bash scripts/update.sh",
     "test": "node --test test/*.test.mjs"
   },

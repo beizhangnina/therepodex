@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+{{HEAD}}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..640;1,9..144,380..640&family=Geist:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/assets/styles.css?v={{V}}" />
+  <link rel="stylesheet" href="/assets/playbook.css?v={{V}}" />
+</head>
+<body data-page="{{PAGE}}">
+  <header class="page">
+    <div class="topbar">
+      <a class="back" href="/" aria-label="TheRepodex home">
+        <span class="arrow" aria-hidden="true">←</span>
+        <span class="wordmark"><span class="the">The</span>Repodex</span>
+      </a>
+      <div class="topbar-tools">
+        <a class="agent-link" href="/use/">Use cases</a>
+        <a class="agent-link" href="/#agents">For agents</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="crumbs" aria-label="Breadcrumb"><span>Playbooks</span><span aria-hidden="true">/</span><a href="/{{CAT_SLUG}}/">{{CAT_NAME}}</a></nav>
+    <header class="use-head">
+      <div class="use-copy">
+        <h1 class="use-title">{{TITLE}}</h1>
+        <div class="use-sum">
+        <p class="use-lede">{{SUMMARY}}</p>
+        <p class="use-meta">{{CAT_NAME}} playbook · <span class="num">{{N_REPOS}}</span> open-source repos · <span class="num">{{N_SOURCES}}</span> sources · updated {{UPDATED}}</p>
+        </div>
+      </div>
+      {{HERO}}
+    </header>
+
+    <div class="pb-layout">
+      <nav class="pb-toc" aria-labelledby="h-toc">
+        <h2 id="h-toc" class="glance-title">On this page</h2>
+        <ol>{{TOC}}</ol>
+      </nav>
+      <article class="prose">
+{{BODY}}
+      </article>
+    </div>
+
+    <section class="shelf use-step" aria-labelledby="h-repos">
+      <header class="shelf-head"><div class="shelf-title"><span class="shelf-no">Repos</span><h2 id="h-repos">Open-source repos in this playbook</h2><p class="shelf-count">{{N_REPOS}} repos</p></div></header>
+      <ul class="grid use-grid">{{REPO_CARDS}}</ul>
+      {{REPO_MORE}}
+    </section>
+
+    <section class="use-agent" aria-labelledby="h-agent">
+      <h2 id="h-agent">Hand this playbook to your agent</h2>
+      <p>The whole playbook is plain Markdown at <a class="num" href="{{MD_PATH}}">{{MD_PATH}}</a>. Paste that link into Claude Code or Codex and ask it to follow the steps. For the repos alone, <a href="/#agents">connect TheRepodex</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="page">
+      <span>© 2026 TheRepodex</span>
+      <ul class="foot-links">
+        {{SOURCE_LINK}}        <li><a href="/repos.json"><span class="num">/repos.json</span></a></li>
+        <li><a href="/llms.txt"><span class="num">/llms.txt</span></a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
