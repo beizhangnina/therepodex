@@ -331,7 +331,7 @@ export async function build({ now = Date.now() } = {}) {
     };
     const title = `${meta.title} | TheRepodex`;
     const html = fill(pbTpl, {
-      V, PAGE: 'playbook', SOURCE_LINK: sourceLink, CAT_SLUG: catId(cat), CAT_NAME: escHTML(cat),
+      V, PAGE: 'playbook', SOURCE_LINK: sourceLink, CAT_SLUG: catId(cat), CAT_NAME: escHTML(cat), SLUG: escHTML(meta.slug),
       HEAD: headTags({ title: title.length <= 70 ? title : `${meta.title.slice(0, 55)} | TheRepodex`, desc: String(meta.summary || '').slice(0, 160), path, jsonld: ld,
         extra: `\n  <link rel="alternate" type="text/markdown" href="${mdPath}" title="Markdown" />` }),
       HERO: meta.hero ? `<figure class="use-hero"><img src="${path}${meta.hero}?v=${V}" alt="${escHTML(meta.hero_alt || meta.title)}" width="1600" height="720" /></figure>` : '',
@@ -347,7 +347,26 @@ export async function build({ now = Date.now() } = {}) {
     await writeFile(join(DIST, 'playbooks', meta.category, `${meta.slug}.md`), src);
     // Images live next to the .md in a folder named after the slug and are served at the page path.
     await cp(join(PB, meta.category, meta.slug), join(DIST, 'playbooks', meta.category, meta.slug), { recursive: true }).catch(() => {});
-    playbooks.push({ path, updated });
+    playbooks.push({ slug: meta.slug, category: cat, title: meta.title, summary: meta.summary || '', version: typeof meta.version === 'number' ? meta.version.toFixed(1) : String(meta.version || '1.0'), updated,
+      order: Number(meta.order) || 99, url: SITE + path, md_url: SITE + mdPath, path, repos: cited, sources: sources.length });
+  }
+  const dupe = playbooks.map((p) => p.slug).find((x, i, a) => a.indexOf(x) !== i);
+  if (dupe) throw new Error(`playbook slug "${dupe}" is used twice; get_playbook needs unique slugs`);
+  playbooks.sort((a, b) => CATEGORIES.indexOf(a.category) - CATEGORIES.indexOf(b.category) || a.order - b.order || a.title.localeCompare(b.title));
+  // /playbooks/: every public playbook, grouped by category.
+  if (playbooks.length) {
+    const pbItem = (p, i) => `<li><a class="goal" href="${p.path}"><span class="goal-no num">${pad(i + 1, 2)}</span>`
+      + `<span class="goal-text"><span class="goal-title">${escHTML(p.title)}</span><span class="goal-intro">${escHTML(p.summary)}</span></span>`
+      + `<span class="goal-n"><span class="num">${p.repos.length}</span> repos</span><span class="goal-go" aria-hidden="true">→</span></a></li>`;
+    const groups = CATEGORIES.map((c) => [c, playbooks.filter((p) => p.category === c)]).filter(([, l]) => l.length);
+    const pbIndexLD = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Playbooks | TheRepodex', url: `${SITE}/playbooks/`, inLanguage: 'en',
+      mainEntity: { '@type': 'ItemList', numberOfItems: playbooks.length, itemListElement: playbooks.map((p, k) => ({ '@type': 'ListItem', position: k + 1, name: p.title, url: p.url })) } };
+    await writeFile(join(DIST, 'playbooks', 'index.html'), fill((await readFile(join(SRC, 'playbooks-index.html'), 'utf8')).replace(FONT_RE, useTpl.match(FONT_RE)?.[0] || ''), {
+      V, PAGE: 'use-index', SOURCE_LINK: sourceLink, N: playbooks.length === 1 ? '1 playbook' : `${playbooks.length} playbooks`,
+      INTRO: 'Step-by-step methods for shipping with coding agents: what to decide first, the brief to hand your agent, the phases and their checks, and the open-source repos for each step. Agents can read every playbook as Markdown or through the MCP server.',
+      GROUPS: groups.map(([c, l]) => `<section class="pb-group" aria-labelledby="h-${catId(c)}"><h2 id="h-${catId(c)}" class="glance-title">${escHTML(c)}</h2><ul class="goal-list">${l.map(pbItem).join('')}</ul></section>`).join('\n    '),
+      HEAD: headTags({ title: 'Playbooks: build with coding agents, step by step | TheRepodex', desc: 'Step-by-step playbooks for building games, designs, videos, products and launches with coding agents, with the open-source repos for each step.', path: '/playbooks/', jsonld: pbIndexLD }),
+    }));
   }
 
   const index = fill(await readFile(join(SRC, 'index.html'), 'utf8'), { V, HEAD: HEAD_HOME, CAT_TABS: tabs, SOURCE_LINK: sourceLink, GOALS: goalsHTML });
@@ -377,6 +396,7 @@ export async function build({ now = Date.now() } = {}) {
       created_at: r.created_at, pushed_at: r.pushed_at, archived: r.archived, topics: r.topics, homepage: r.homepage,
       row: r.row, added_at: firstSeen[r.id], source_post: r.source_post || null, description_github: r.description,
     })),
+    playbooks: playbooks.map(({ path, order, ...p }) => p),
     use_cases: useCases.map((u) => ({
       slug: u.slug, title: u.title, intro: u.intro, url: SITE + usePath(u),
       steps: u.steps.map((st) => ({ name: st.name, repos: st.repos.map(({ x, why }) => ({ id: x.r.full_name, why })) })),
@@ -396,7 +416,8 @@ export async function build({ now = Date.now() } = {}) {
     `Human site: ${SITE}`,
     `Machine-readable catalog: ${SITE}/repos.json`,
     `Search API: ${SITE}/api/search?q=<words>&category=<GTM|Design|Build|Video|Game>`,
-    `Remote MCP server (streamable HTTP, no auth): ${SITE}/mcp (tools: search_repos, top_in_category, get_repo, whats_new, list_use_cases, get_use_case)`,
+    `Remote MCP server (streamable HTTP, no auth): ${SITE}/mcp (tools: search_repos, top_in_category, get_repo, whats_new, list_use_cases, get_use_case, list_playbooks, get_playbook)`,
+    ...(playbooks.length ? [`Playbooks (step-by-step methods, each also as Markdown): ${SITE}/playbooks/`] : []),
     `Use cases (repos step by step for a goal): ${SITE}/use/`,
     full ? `Short version (featured, rising and hot repos only): ${SITE}/llms.txt` : `Full catalog, every repo: ${SITE}/llms-full.txt`,
     `Updated: ${generatedAt}`,
@@ -409,7 +430,9 @@ export async function build({ now = Date.now() } = {}) {
     '- One-liners are in English; Chinese is in one_liner_zh in repos.json.',
     '',
   ];
-  const fullLines = [...header(true), '## Use cases',
+  const pbLines = playbooks.length ? ['## Playbooks', 'Step-by-step methods for building with coding agents. Each has a Markdown version (md) that agents can follow; the MCP tool get_playbook returns the same text.', '',
+    ...playbooks.map((p) => `- [${p.category}] [${p.title}](${p.url}) (md: ${p.md_url}): ${p.summary}`), ''] : [];
+  const fullLines = [...header(true), ...pbLines, '## Use cases',
     ...useCases.flatMap((u) => [`### ${u.title} (${SITE}${usePath(u)})`, u.intro,
       ...u.steps.flatMap((st, k) => [`${k + 1}. ${st.name}`, ...st.repos.map(({ x, why }) => `   - ${x.r.full_name} — ${why} ${x.r.html_url}`)]), '']),
     '## Catalog',
@@ -425,6 +448,7 @@ export async function build({ now = Date.now() } = {}) {
       ...list.filter((x) => x.r.category === c)
         .map(({ r, line }) => `- ${r.full_name}${line ? ` — ${line}` : ''} (${k(r.stars)}★${r.row === 'featured' ? ', featured' : ''})`),
       '']),
+    ...pbLines,
     '## Use cases', 'Start from a goal: each page lists the repos to use at each step, and why.', '',
     ...useCases.map((u) => `- [${u.title}](${SITE}${usePath(u)}): ${u.intro}`), '',
     `Everything else (${repos.length} repos): ${SITE}/llms-full.txt`, ''].join('\n');
@@ -474,6 +498,7 @@ export async function build({ now = Date.now() } = {}) {
     ...CATEGORIES.map((c) => [`/${catId(c)}/`, lastAdded(repos.filter((x) => x.r.category === c))]),
     ['/use/', useCases.map(useUpdated).sort().at(-1) || today],
     ...useCases.map((u) => [usePath(u), useUpdated(u)]),
+    ...(playbooks.length ? [['/playbooks/', playbooks.map((p) => p.updated).sort().at(-1)]] : []),
     ...playbooks.map((p) => [p.path, p.updated]),
     ['/privacy', PRIVACY_UPDATED],
   ];

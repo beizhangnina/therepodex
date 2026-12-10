@@ -110,3 +110,19 @@ export function getUseCase(catalog, slug) {
     catalog_updated: catalog.generated_at,
   };
 }
+
+// ---- playbooks: metadata lives in repos.json; the full text is the public .md file ----
+export function listPlaybooks(catalog, category) {
+  const cat = canonCategory(category);
+  const list = (catalog.playbooks || []).filter((p) => !cat || p.category === cat);
+  return { category: cat || null, total: list.length, results: list.map(({ slug, category, title, summary, version, updated, url, md_url, repos }) => ({ slug, category, title, summary, version, updated, url, md_url, repos: repos.length })), catalog_updated: catalog.generated_at };
+}
+
+/** Find one playbook by slug (or its URL). Returns the metadata; the caller fetches md_url for the text. */
+export function findPlaybook(catalog, slug) {
+  const key = String(slug || '').trim().toLowerCase().replace(/\.md$/, '').replace(/\/+$/, '').split('/').pop();
+  const list = catalog.playbooks || [];
+  const p = list.find((x) => x.slug === key);
+  if (!p) return { found: false, slug: key, note: list.length ? `No such playbook. Available: ${list.map((x) => x.slug).join(', ')}` : 'No public playbooks yet.' };
+  return { found: true, playbook: p };
+}

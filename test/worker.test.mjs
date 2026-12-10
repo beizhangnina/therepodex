@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase } from '../worker/catalog.mjs';
+import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, listPlaybooks, findPlaybook } from '../worker/catalog.mjs';
 
 const day = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
 const cat = {
@@ -11,6 +11,7 @@ const cat = {
     { id: 'c/pick', name: 'pick', owner: 'c', url: 'u', category: 'Video', row: 'featured', one_liner: 'Hand-picked editor', stars: 10, star_delta_30d: null, added_at: day(3) },
     { id: 'd/seo', name: 'seo', owner: 'd', url: 'u', category: 'GTM', row: 'rising', one_liner: 'SEO audit', stars: 500, star_delta_30d: 300, added_at: day(2) },
   ],
+  playbooks: [{ slug: 'board-and-card-games', category: 'Game', title: 'Board games', summary: 's', version: '1.0', updated: '2026-12-09', url: 'https://therepodex.com/playbooks/game/board-and-card-games/', md_url: 'https://therepodex.com/playbooks/game/board-and-card-games.md', repos: ['a/b', 'c/d'] }],
   use_cases: [{ slug: 'promo', title: 'Make a promo', intro: 'i', url: 'https://therepodex.com/use/promo/',
     steps: [{ name: 'Edit', repos: [{ id: 'b/big-editor', why: 'cuts' }, { id: 'gone/repo', why: 'x' }, { id: 'c/pick', why: 'picks' }] }] }],
 };
@@ -44,4 +45,13 @@ test('use cases: list, get by slug or URL, unknown repos skipped with the right 
   assert.equal(u.found, true);
   assert.deepEqual(u.steps[0].repos.map((r) => [r.id, r.why]), [['b/big-editor', 'cuts'], ['c/pick', 'picks']]);
   assert.equal(getUseCase(cat, 'nope').found, false);
+});
+
+test('playbooks: list by category, find by slug or URL', () => {
+  assert.equal(listPlaybooks(cat).total, 1);
+  assert.equal(listPlaybooks(cat, 'game').results[0].repos, 2);
+  assert.equal(listPlaybooks(cat, 'Video').total, 0);
+  assert.equal(findPlaybook(cat, 'board-and-card-games').playbook.category, 'Game');
+  assert.equal(findPlaybook(cat, 'https://therepodex.com/playbooks/game/board-and-card-games.md').found, true);
+  assert.match(findPlaybook(cat, 'nope').note, /board-and-card-games/);
 });

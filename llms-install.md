@@ -5,7 +5,7 @@ TheRepodex is a **remote** MCP server. There is nothing to download, build or ru
 - URL: `https://therepodex.com/mcp`
 - Transport: streamable HTTP (JSON responses; no session required)
 - Auth: none
-- Tools (read-only): `search_repos`, `top_in_category`, `get_repo`, `whats_new`
+- Tools (read-only): `search_repos`, `top_in_category`, `get_repo`, `whats_new`, `list_use_cases`, `get_use_case`, `list_playbooks`, `get_playbook`
 
 ## Steps
 

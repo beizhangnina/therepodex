@@ -13,7 +13,8 @@
     "build": "node scripts/build.mjs",
     "check:redaction": "node scripts/check-redaction.mjs",
     "update": "bash scripts/update.sh",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "playbooks:drift": "node scripts/playbook-drift.mjs"
   },
   "dependencies": {
     "js-yaml": "^4.1.0"

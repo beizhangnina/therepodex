@@ -18,6 +18,7 @@
         <span class="wordmark"><span class="the">The</span>Repodex</span>
       </a>
       <div class="topbar-tools">
+        <a class="agent-link" href="/playbooks/">Playbooks</a>
         <a class="agent-link" href="/use/">Use cases</a>
         <a class="agent-link" href="/#agents">For agents</a>
       </div>
@@ -25,7 +26,7 @@
   </header>
 
   <main class="page">
-    <nav class="crumbs" aria-label="Breadcrumb"><span>Playbooks</span><span aria-hidden="true">/</span><a href="/{{CAT_SLUG}}/">{{CAT_NAME}}</a></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/playbooks/">Playbooks</a><span aria-hidden="true">/</span><a href="/{{CAT_SLUG}}/">{{CAT_NAME}}</a></nav>
     <header class="use-head">
       <div class="use-copy">
         <h1 class="use-title">{{TITLE}}</h1>
@@ -55,7 +56,7 @@
 
     <section class="use-agent" aria-labelledby="h-agent">
       <h2 id="h-agent">Hand this playbook to your agent</h2>
-      <p>The whole playbook is plain Markdown at <a class="num" href="{{MD_PATH}}">{{MD_PATH}}</a>. Paste that link into Claude Code or Codex and ask it to follow the steps. For the repos alone, <a href="/#agents">connect TheRepodex</a>.</p>
+      <p>The whole playbook is plain Markdown at <a class="num" href="{{MD_PATH}}">{{MD_PATH}}</a>. Paste that link into Claude Code or Codex and ask it to follow the steps. Connected to TheRepodex? Your agent can call <span class="num">get_playbook("{{SLUG}}")</span>. Not connected yet? <a href="/#agents">One command sets it up</a>.</p>
     </section>
   </main>
 

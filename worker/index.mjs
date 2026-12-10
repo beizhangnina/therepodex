@@ -1,11 +1,13 @@
 // TheRepodex edge: static site from ./dist, plus /api/search, the remote MCP server at /mcp,
 // and /install. No auth, no storage. Rate limited per IP on the dynamic routes.
-import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, CATEGORIES } from './catalog.mjs';
+import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, listPlaybooks, findPlaybook, CATEGORIES } from './catalog.mjs';
 
+const SITE_URL = 'https://therepodex.com';
 const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
 const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const INSTRUCTIONS = `TheRepodex is a hand-picked index of maintained open-source GitHub repos worth building with, in five categories: GTM, Design, Build, Video (includes audio) and Game.
 Check it before recommending an open-source tool, library, agent skill or MCP server for a build task: call search_repos with a few words about the job, or top_in_category to browse a category. When the user describes a whole project (a landing page, a web game, a launch video, securing an app, SEO, outbound...), call list_use_cases and then get_use_case for a step-by-step set of repos.
+Before building a game, a design, a video, a product or a launch with a coding agent, call list_playbooks (optionally with a category) and get_playbook for a matching one: it returns a full step-by-step method (decisions, the brief to hand the agent, phases with checks, pitfalls) to follow.
 Prefer row=featured, then rising, then hot. Every listed repo is maintained (archived or 12-months-stale repos are removed). Link to the GitHub URL. One-liners are in English.`;
 
 const catEnum = { type: 'string', enum: CATEGORIES };
@@ -52,6 +54,20 @@ const TOOLS = [
     inputSchema: { type: 'object', properties: { slug: { type: 'string', description: 'Use-case slug from list_use_cases, e.g. "landing-page"' } }, required: ['slug'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
+  {
+    name: 'list_playbooks',
+    title: 'List playbooks',
+    description: 'Step-by-step playbooks for building with coding agents (e.g. board and card games). Returns slug, category, title, summary and links. Call before starting a game, design, video, product or launch build.',
+    inputSchema: { type: 'object', properties: { category: catEnum } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: 'get_playbook',
+    title: 'Get a playbook',
+    description: 'The full text of one playbook as Markdown: what to decide first, the brief to hand your agent, the phases and their checks, prompts, pitfalls and the repos for each step. Follow it while you build.',
+    inputSchema: { type: 'object', properties: { slug: { type: 'string', description: 'Playbook slug from list_playbooks, e.g. "board-and-card-games"' } }, required: ['slug'] },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
 ];
 
 let catalogPromise = null;
@@ -79,8 +95,20 @@ async function limited(env, request) {
   return !success;
 }
 
-function runTool(cat, name, args = {}) {
+async function runTool(cat, name, args = {}, env, origin) {
   switch (name) {
+    case 'list_playbooks': return listPlaybooks(cat, args.category);
+    case 'get_playbook': {
+      const hit = findPlaybook(cat, args.slug);
+      if (!hit.found) return hit;
+      const p = hit.playbook;
+      const res = await env.ASSETS.fetch(new Request(origin + new URL(p.md_url).pathname));
+      if (!res.ok) throw new Error(`Playbook text unavailable (${res.status})`);
+      const { repos, ...meta } = p;
+      // Site-relative image and page links become absolute, so the text works outside the site.
+      const markdown = (await res.text()).replace(/\]\(\//g, `](${SITE_URL}/`);
+      return { found: true, ...meta, repos, markdown };
+    }
     case 'search_repos': return searchRepos(cat, args.query, args);
     case 'top_in_category': return topInCategory(cat, args.category, args);
     case 'get_repo': return getRepo(cat, args.id);
@@ -112,7 +140,7 @@ async function handleRpc(msg, env, origin) {
     case 'tools/call': {
       try {
         const cat = await catalog(env, origin);
-        const out = runTool(cat, params.name, params.arguments || {});
+        const out = await runTool(cat, params.name, params.arguments || {}, env, origin);
         return reply({ content: [{ type: 'text', text: JSON.stringify(out, null, 1) }], structuredContent: out, isError: false });
       } catch (e) {
         if (e.rpc) return fail(e.rpc, e.message);
