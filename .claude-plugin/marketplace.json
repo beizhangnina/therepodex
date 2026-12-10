@@ -6,7 +6,7 @@
     {
       "name": "repodex",
       "source": "./plugin",
-      "description": "Check TheRepodex before recommending open-source tools: a skill plus the Repodex MCP server (search_repos, top_in_category, get_repo, whats_new).",
+      "description": "Check TheRepodex before recommending open-source tools: a skill plus the Repodex MCP server (repo search, use cases, and playbooks to follow before a build).",
       "homepage": "https://therepodex.com",
       "category": "productivity"
     }

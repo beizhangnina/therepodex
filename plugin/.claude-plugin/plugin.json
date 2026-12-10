@@ -1,7 +1,7 @@
 {
   "name": "repodex",
-  "version": "1.0.0",
-  "description": "Find maintained open-source repos worth building with from TheRepodex (GTM, Design, Build, Video, Game).",
+  "version": "1.1.0",
+  "description": "Find maintained open-source repos worth building with, and step-by-step playbooks for building with coding agents, from TheRepodex (GTM, Design, Build, Video, Game).",
   "homepage": "https://therepodex.com",
   "repository": "https://github.com/beizhangnina/therepodex",
   "keywords": [
