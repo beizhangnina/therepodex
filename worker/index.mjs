@@ -1,6 +1,6 @@
 // TheRepodex edge: static site from ./dist, plus /api/search, the remote MCP server at /mcp,
 // and /install. No auth, no storage. Rate limited per IP on the dynamic routes.
-import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, listPlaybooks, findPlaybook, CATEGORIES } from './catalog.mjs';
+import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, listPlaybooks, findPlaybook, CATEGORIES, TYPES } from './catalog.mjs';
 
 const SITE_URL = 'https://therepodex.com';
 const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
@@ -11,19 +11,20 @@ Before building a game, a design, a video, a product or a launch with a coding a
 Prefer row=featured, then rising, then hot. Every listed repo is maintained (archived or 12-months-stale repos are removed). Link to the GitHub URL. One-liners are in English.`;
 
 const catEnum = { type: 'string', enum: CATEGORIES };
+const typeEnum = { type: 'string', enum: TYPES, description: 'Optional: repo, skill or guide. Leave out for all types.' };
 const TOOLS = [
   {
     name: 'search_repos',
     title: 'Search repos',
     description: 'Search TheRepodex for open-source repos by what you want to do, a name, owner, language or tag. Returns the best matches with stars, 30-day growth and a one-line note.',
-    inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'A few words, e.g. "subtitles whisper" or "seo audit"' }, category: catEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } }, required: ['query'] },
+    inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'A few words, e.g. "subtitles whisper" or "seo audit"' }, category: catEnum, type: typeEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } }, required: ['query'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
     name: 'top_in_category',
     title: 'Top repos in a category',
     description: 'List the top repos in one category. sort=featured (hand-picked first), hot (most stars) or rising (fastest-growing).',
-    inputSchema: { type: 'object', properties: { category: catEnum, sort: { type: 'string', enum: ['featured', 'hot', 'rising'], default: 'featured' }, limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } }, required: ['category'] },
+    inputSchema: { type: 'object', properties: { category: catEnum, type: typeEnum, sort: { type: 'string', enum: ['featured', 'hot', 'rising'], default: 'featured' }, limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } }, required: ['category'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
@@ -37,7 +38,7 @@ const TOOLS = [
     name: 'whats_new',
     title: "What's new",
     description: 'Repos added to TheRepodex recently, newest first, optionally in one category.',
-    inputSchema: { type: 'object', properties: { days: { type: 'integer', minimum: 1, maximum: 90, default: 14 }, category: catEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 20 } } },
+    inputSchema: { type: 'object', properties: { days: { type: 'integer', minimum: 1, maximum: 90, default: 14 }, category: catEnum, type: typeEnum, limit: { type: 'integer', minimum: 1, maximum: 50, default: 20 } } },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
@@ -182,7 +183,8 @@ async function apiSearch(request, env, origin) {
   const category = u.searchParams.get('category') || undefined;
   const limit = Number(u.searchParams.get('limit')) || 20;
   try {
-    const out = q ? searchRepos(cat, q, { category, limit }) : topInCategory(cat, category || 'Build', { sort: u.searchParams.get('sort') || 'featured', limit });
+    const type = u.searchParams.get('type') || undefined;
+    const out = q ? searchRepos(cat, q, { category, type, limit }) : topInCategory(cat, category || 'Build', { sort: u.searchParams.get('sort') || 'featured', type, limit });
     return json(out, 200, { 'Cache-Control': 'public, max-age=300' });
   } catch (e) {
     return json({ error: e.message }, 400);

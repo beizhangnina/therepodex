@@ -17,7 +17,8 @@
     "playbooks:drift": "node scripts/playbook-drift.mjs"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.1.0",
+    "lucide-static": "^1.89.0"
   },
   "devDependencies": {
     "wrangler": "^4.171.0"

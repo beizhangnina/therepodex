@@ -1,0 +1,336 @@
+# Hand-written v2 card fields (short_name, tagline, diagram). Never overwritten by scripts.
+# Precedence: this file > data/covers.generated.yaml > defaults. Bei approved these 25 on 2026-12-10.
+# diagram.layout: io | pipeline | stack | hub; core = index of the node that is the entry itself; icon = a Lucide icon name.
+coreyhaines31/marketingskills:
+  short_name: marketingskills
+  tagline: 'Marketing skills for your coding agent: CRO, copy, SEO'
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: CRO + copy
+        icon: pen-line
+      - label: SEO + growth
+        icon: trending-up
+sansan0/TrendRadar:
+  short_name: TrendRadar
+  tagline: Watch trends and feeds, get AI briefs on your phone
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Feeds + RSS
+        icon: rss
+      - label: AI filter
+        icon: filter
+      - label: Phone alert
+        icon: smartphone
+gitroomhq/postiz-app:
+  short_name: Postiz
+  tagline: Schedule and publish social posts, with an agent
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Post draft
+        icon: file-text
+      - label: Postiz
+        icon: calendar-clock
+      - label: Social feeds
+        icon: share-2
+FujiwaraChoki/MoneyPrinterV2:
+  short_name: MoneyPrinterV2
+  tagline: Scripted workflows that automate earning online
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: MoneyPrinter
+        icon: banknote
+      - label: Shorts
+        icon: clapperboard
+      - label: X bot
+        icon: message-circle
+      - label: Affiliate
+        icon: link
+every-app/open-seo:
+  short_name: open-seo
+  tagline: Self-hosted alternative to Semrush and Ahrefs
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: open-seo
+        icon: search
+      - label: Keywords
+        icon: key-round
+      - label: Ranks
+        icon: chart-line
+      - label: Site audit
+        icon: list-checks
+nextlevelbuilder/ui-ux-pro-max-skill:
+  short_name: UI UX Pro Max
+  tagline: Design knowledge your agent uses to build UI
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: UI request
+        icon: message-square
+      - label: Pro Max skill
+        icon: sparkles
+      - label: Polished UI
+        icon: layout-template
+Comfy-Org/ComfyUI:
+  short_name: ComfyUI
+  tagline: Run image and video models locally as a node graph
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Model
+        icon: cpu
+      - label: Node graph
+        icon: workflow
+      - label: Image / video
+        icon: image
+VoltAgent/awesome-design-md:
+  short_name: awesome-design-md
+  tagline: Brand DESIGN.md files your agent can match
+  diagram:
+    layout: io
+    core: 0
+    nodes:
+      - label: Brand spec
+        icon: file-text
+      - label: Your agent
+        icon: bot
+      - label: Matching UI
+        icon: layout-dashboard
+excalidraw/excalidraw:
+  short_name: Excalidraw
+  tagline: Hand-drawn style whiteboard for quick diagrams
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Idea
+        icon: lightbulb
+      - label: Excalidraw
+        icon: pen-tool
+      - label: Sketch
+        icon: shapes
+Leonxlnx/taste-skill:
+  short_name: taste-skill
+  tagline: Art direction and a browser check for agent-built pages
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: Art direction
+        icon: palette
+      - label: Build page
+        icon: code
+      - label: Browser check
+        icon: monitor-check
+morluto/rea:
+  short_name: rea
+  tagline: Reverse engineer software, down to native binaries
+  diagram:
+    layout: pipeline
+    core: 2
+    nodes:
+      - label: App behavior
+        icon: app-window
+      - label: Source logic
+        icon: code
+      - label: Native binary
+        icon: binary
+openclaw/openclaw:
+  short_name: OpenClaw
+  tagline: An AI agent that gets things done on any OS
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your request
+        icon: message-square
+      - label: OpenClaw
+        icon: bot
+      - label: Task done
+        icon: circle-check
+mattpocock/skills:
+  short_name: Matt Pocock skills
+  tagline: A working engineer's agent skills, starting with grill-me
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: Grill me
+        icon: message-circle-question
+      - label: Plan
+        icon: list-todo
+      - label: Build
+        icon: hammer
+obra/superpowers:
+  short_name: Superpowers
+  tagline: A skills framework and dev method for coding agents
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Brainstorm
+        icon: brain
+      - label: Plan + TDD
+        icon: list-checks
+      - label: Review
+        icon: search-check
+affaan-m/ECC:
+  short_name: ECC
+  tagline: Skills, memory and security checks for coding agents
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Claude · Codex
+        icon: bot
+      - label: Skills + memory
+        icon: brain
+      - label: Security
+        icon: shield-check
+yt-dlp/yt-dlp:
+  short_name: yt-dlp
+  tagline: Download video and audio from the command line
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Video URL
+        icon: link
+      - label: yt-dlp
+        icon: terminal
+      - label: Local file
+        icon: download
+harry0703/MoneyPrinterTurbo:
+  short_name: MoneyPrinterTurbo
+  tagline: A topic in, an HD short video out
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Topic
+        icon: lightbulb
+      - label: Script + voice
+        icon: mic
+      - label: Short video
+        icon: clapperboard
+debpalash/VoiceStudio:
+  short_name: VoiceStudio
+  tagline: Local voice cloning, dubbing and audiobooks
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: VoiceStudio
+        icon: audio-lines
+      - label: Clone voice
+        icon: mic
+      - label: Dub video
+        icon: clapperboard
+      - label: Audiobook
+        icon: book-open
+heygen-com/hyperframes:
+  short_name: HyperFrames
+  tagline: Your agent writes HTML, it renders to MP4
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Agent
+        icon: bot
+      - label: HTML
+        icon: code-xml
+      - label: MP4
+        icon: film
+OpenMontageInc/OpenMontage:
+  short_name: OpenMontage
+  tagline: A video production studio for your coding agent
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: 12 pipelines
+        icon: workflow
+      - label: 100+ tools
+        icon: wrench
+godotengine/godot:
+  short_name: Godot
+  tagline: Open-source 2D and 3D engine with text-based scenes
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Scenes + code
+        icon: file-code
+      - label: Godot
+        icon: gamepad-2
+      - label: 2D / 3D game
+        icon: box
+Donchitos/Claude-Code-Game-Studios:
+  short_name: Game Studios
+  tagline: A full game studio of agents inside Claude Code
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Claude Code
+        icon: terminal
+      - label: 49 agents
+        icon: users
+      - label: 75 skills
+        icon: sparkles
+phaserjs/phaser:
+  short_name: Phaser
+  tagline: 2D HTML5 games for desktop and mobile browsers
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: JavaScript
+        icon: file-code
+      - label: Phaser
+        icon: joystick
+      - label: Browser game
+        icon: globe
+bobeff/open-source-games:
+  short_name: open-source-games
+  tagline: Classic open-source games to study, by genre
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Game list
+        icon: library
+      - label: By genre
+        icon: tags
+      - label: Source
+        icon: code
+      - label: Architecture
+        icon: network
+CoplayDev/unity-mcp:
+  short_name: Unity MCP
+  tagline: Let your AI assistant drive the Unity Editor
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: AI assistant
+        icon: bot
+      - label: Unity MCP
+        icon: plug
+      - label: Unity Editor
+        icon: box

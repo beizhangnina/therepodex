@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="/assets/styles.css?v={{V}}" />
 </head>
 <body data-page="category" data-cat="{{SLUG}}">
+  {{SPRITE}}
   <header class="page">
     <div class="topbar">
       <a class="back" href="/" aria-label="Back to all categories">
@@ -30,6 +31,7 @@
           <span class="track" aria-hidden="true"></span>
           <span>Search all categories</span>
         </button>
+        <a class="agent-link" href="/" aria-current="page">Index</a>
         <a class="agent-link" href="/playbooks/">Playbooks</a>
         <a class="agent-link" href="/use/">Use cases</a>
         <a class="agent-link" href="/#agents">For agents</a>
@@ -49,26 +51,26 @@
     </div>
 
     <div id="browse">
-      <section class="shelf" id="shelf-featured" aria-labelledby="h-featured"{{FEAT_HIDDEN}}>
-        <header class="shelf-head">
-          <div class="shelf-title"><span class="shelf-no">01</span><h2 id="h-featured">Featured</h2><p class="shelf-desc">Hand-picked.</p></div>
-        </header>
-        <div class="grid grid-featured">{{FEATURED}}</div>
-      </section>
-
-      <section class="shelf" id="shelf-all" aria-labelledby="h-all">
-        <header class="shelf-head">
-          <div class="shelf-title"><span class="shelf-no">{{ALL_NO}}</span><h2 id="h-all">Every repo</h2><p class="shelf-count">{{N}} {{REPOS_WORD}}</p></div>
-          <div class="sort">
-            <div class="seg" role="group" aria-label="Sort repos">
+      <div class="filters">
+        <nav class="filter-row filter-cats rail-x" aria-label="Categories"><ul class="cat-switch">{{CAT_SWITCH}}</ul></nav>
+        <div class="filter-row filter-ctrls rail-x">
+          {{TYPE_FILTER}}
+          <div class="ctl sort">
+            <span class="ctl-label" id="lbl-sort">Sort</span>
+            <div class="seg" role="group" aria-labelledby="lbl-sort">
               <button type="button" data-sort="hot" aria-pressed="true">Hot</button>
               <button type="button" data-sort="rising" aria-pressed="false">Rising</button>
               <button type="button" data-sort="name" aria-pressed="false">Name</button>
             </div>
-            <p class="sort-note" aria-live="polite">Most total stars first.</p>
           </div>
+        </div>
+      </div>
+
+      <section class="shelf shelf-v2" id="shelf-all" aria-labelledby="h-all">
+        <header class="shelf-head">
+          <div class="shelf-title"><span class="shelf-no">01</span><h2 id="h-all">Every repo</h2><p class="shelf-count" aria-live="polite"><span class="n-count">{{N}} {{REPOS_WORD}}</span> · <span class="sort-note">Most total stars first.</span></p></div>
         </header>
-        <div class="grid grid-dense">{{ALL}}</div>
+        <div class="grid grid-big">{{ALL}}</div>
       </section>
     </div>
 

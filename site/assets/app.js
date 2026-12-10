@@ -27,7 +27,7 @@
   function matches(r, q) {
     return q.toLowerCase().split(/\s+/).filter(Boolean).every(function (t) { return r.hay.indexOf(t) !== -1; });
   }
-  function searchCard(r) { return C.card(r, { catName: CAT[r.cat].name }); }
+  function searchCard(r) { return C.card(r, { variant: "big", catName: CAT[r.cat].name }); }
 
   /* ---------- analytics events (GA4; no PII) ---------- */
   function track(name, params) {
@@ -95,7 +95,7 @@
       return head + '<div class="empty"><p>Nothing here matches “' + esc(q) + "”. Try a shorter word, an owner name, or a language.</p>" +
         '<div class="actions">' + emptyActions + "</div></div>";
     }
-    return head + '<div class="grid">' + list.slice(0, 120).map(searchCard).join("") + "</div>";
+    return head + '<div class="grid grid-big">' + list.slice(0, 120).map(searchCard).join("") + "</div>";
   }
 
   /* ---------- copy + toast ---------- */
@@ -178,7 +178,7 @@
   function initCategory() {
     var p = new URLSearchParams(location.search);
     var cat = CAT[document.body.dataset.cat];
-    var state = { q: "", all: false, sort: SORTS[p.get("sort")] ? p.get("sort") : "hot" };
+    var state = { q: "", all: false, sort: SORTS[p.get("sort")] ? p.get("sort") : "hot", type: p.get("type") || "all" };
     var inCat = D.repos.filter(function (r) { return r.cat === cat.id; });
 
     var input = document.getElementById("q");
@@ -186,14 +186,21 @@
     var browse = document.getElementById("browse");
     var results = document.getElementById("results");
     var allShelf = document.getElementById("shelf-all");
-    var sortGroup = allShelf.querySelector(".seg");
+    var sortGroup = document.querySelector(".ctl.sort .seg");
+    var typeGroup = document.querySelector(".type-seg");
+    if (!typeGroup || !typeGroup.querySelector('[data-type="' + state.type + '"]')) state.type = "all";
+    function ofType(r) { return state.type === "all" || (r.type || "repo") === state.type; }
 
     function renderAll() {
       var rising = state.sort === "rising";
-      allShelf.querySelector(".grid").innerHTML = inCat.slice().sort(SORTS[state.sort].fn)
-        .map(function (r) { return C.card(r, { variant: "dense", rising: rising }); }).join("");
-      allShelf.querySelector(".shelf-count").textContent = count(inCat.length);
+      var list = inCat.filter(ofType);
+      allShelf.querySelector(".grid").innerHTML = list.sort(SORTS[state.sort].fn)
+        .map(function (r) { return C.card(r, { variant: "big", rising: rising, catName: cat.name }); }).join("");
+      allShelf.querySelector(".n-count").textContent = count(list.length);
       allShelf.querySelector(".sort-note").textContent = SORTS[state.sort].note;
+      if (typeGroup) typeGroup.querySelectorAll("button").forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b.dataset.type === state.type));
+      });
       sortGroup.querySelectorAll("button").forEach(function (b) {
         b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort));
       });
@@ -235,9 +242,19 @@
       renderAll();
     });
 
+    if (typeGroup) typeGroup.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-type]");
+      if (!b || b.dataset.type === state.type) return;
+      state.type = b.dataset.type;
+      var u = new URL(location.href);
+      if (state.type === "all") u.searchParams.delete("type"); else u.searchParams.set("type", state.type);
+      history.replaceState(null, "", u);
+      renderAll();
+    });
+
     var sync = wireSearch(input, document.getElementById("q-clear"), function (q) { state.q = q; renderResults(); });
 
-    if (state.sort !== "hot") renderAll(); // the page ships pre-rendered in Hot order
+    if (state.sort !== "hot" || state.type !== "all") renderAll(); // the page ships pre-rendered in Hot order
     setScope(p.get("all") === "1");
     if (p.get("q")) input.value = p.get("q");
     sync();
