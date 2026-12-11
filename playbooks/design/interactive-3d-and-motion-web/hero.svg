@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Interactive 3D and motion websites with AI agents</title>
+<desc id="d">Sketchbook ink drawing: a browser window showing a procedural scene of layered hills, a small house with a curved roof, pine trees and a rust sun, with headline lines and a button drawn over it as the text layer. A scroll bar on its right edge carries chapter ticks and rust gate marks. To the right, a film camera hangs below a dashed rail with three camera marks, its view lines pointing into the scene, and a phone below shows a frame-time chart with bars under a rust threshold line.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- desk line -->
+  <path d="M80 660H1520" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M160 672H1440" stroke="#D8D2C4" stroke-width="1"/>
+
+  <!-- browser window -->
+  <path d="M132 102H1052V622H132Z" fill="url(#x)" opacity=".45" stroke="none"/>
+  <path d="M120 90H1040V610H120Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M120 136H1040" stroke-width="2"/>
+  <circle cx="146" cy="113" r="7" stroke-width="1.6"/><circle cx="170" cy="113" r="7" stroke-width="1.6"/><circle cx="194" cy="113" r="7" stroke-width="1.6"/>
+  <path d="M240 104H640V122H240Z" stroke-width="1.4" stroke="#6B665B"/>
+
+  <!-- scene: sky hatch -->
+  <path d="M124 140H1000V330C860 300 760 290 640 300C480 314 300 300 124 330Z" fill="url(#hl)" opacity=".55" stroke="none"/>
+  <!-- sun -->
+  <circle cx="760" cy="230" r="54" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+  <circle cx="760" cy="230" r="54" stroke-width="1.8"/>
+  <!-- far hills (painted layer) -->
+  <path d="M124 360C220 300 300 290 380 320C470 350 540 280 640 270C740 262 820 320 900 300C950 290 980 300 1000 310V420H124Z" fill="url(#hl)" stroke-width="1.6"/>
+  <!-- mid hills -->
+  <path d="M124 430C240 380 340 370 440 400C540 430 620 380 720 372C820 366 900 410 1000 400V500H124Z" fill="#F3F0E8" stroke-width="1.8"/>
+  <path d="M124 430C240 380 340 370 440 400C540 430 620 380 720 372C820 366 900 410 1000 400V500H124Z" fill="url(#h)" opacity=".35" stroke="none"/>
+  <!-- house with curved roof on mid hill -->
+  <g transform="translate(520 330)" stroke-width="2">
+    <path d="M10 60H130V110H10Z" fill="#F3F0E8"/>
+    <path d="M-14 62C20 50 40 30 70 18C100 30 120 50 154 62" fill="url(#x)"/>
+    <path d="M-14 62C20 50 40 30 70 18C100 30 120 50 154 62" />
+    <path d="M30 70H56V110H30ZM84 72H112V96H84Z" fill="url(#hl)" stroke-width="1.6"/>
+    <path d="M98 72V96M84 84H112" stroke-width="1.2"/>
+  </g>
+  <!-- pines -->
+  <g stroke-width="1.8">
+    <path d="M300 420l22-60l22 60zM322 420v12" fill="url(#h)"/>
+    <path d="M346 410l16-44l16 44zM362 410v10" fill="#F3F0E8"/>
+    <path d="M820 440l20-56l20 56zM840 440v12" fill="url(#h)"/>
+    <path d="M864 446l14-40l14 40zM878 446v10" fill="#F3F0E8"/>
+  </g>
+  <!-- near ground (true 3D near field) -->
+  <path d="M124 540C300 500 520 490 700 510C840 526 940 520 1000 512V606H124Z" fill="url(#x)" opacity=".5" stroke="none"/>
+  <path d="M124 540C300 500 520 490 700 510C840 526 940 520 1000 512" stroke-width="2"/>
+  <path d="M200 580l30-18M260 590l40-24M420 584l34-20M620 592l40-22M760 584l30-18" stroke="#3F3B33" stroke-width="1.4"/>
+
+  <!-- DOM text layer: headline strokes + button -->
+  <path d="M170 186H470" stroke-width="7"/>
+  <path d="M170 220H400" stroke-width="7"/>
+  <path d="M170 254H440M170 274H380" stroke="#3F3B33" stroke-width="2"/>
+  <path d="M170 296H300V334H170Z" fill="#F3F0E8" stroke-width="2"/>
+  <path d="M194 315H276" stroke-width="2"/>
+
+  <!-- scroll bar with chapter ticks and gates -->
+  <path d="M1008 146H1030V600H1008Z" fill="#F3F0E8" stroke-width="1.6"/>
+  <path d="M1012 170H1026V250H1012Z" fill="url(#h)" stroke-width="1.6"/>
+  <path d="M1000 260H1038M1000 380H1038M1000 500H1038" stroke="#B4431A" stroke-width="2.6"/>
+
+  <!-- camera rail with marks -->
+  <path d="M1100 120C1200 70 1340 66 1460 110" stroke="#6B665B" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <circle cx="1100" cy="120" r="9" fill="#F3F0E8" stroke-width="1.8"/>
+  <circle cx="1290" cy="76" r="9" fill="#B4431A" stroke="none" filter="url(#wash)"/>
+  <circle cx="1290" cy="76" r="9" stroke-width="1.8"/>
+  <circle cx="1460" cy="110" r="9" fill="#F3F0E8" stroke-width="1.8"/>
+  <!-- film camera -->
+  <g transform="translate(1250 190)" stroke-width="2.2">
+    <path d="M0 20H120V96H0Z" fill="#F3F0E8"/>
+    <path d="M0 20H120V96H0Z" fill="url(#hl)" opacity=".6" stroke="none"/>
+    <circle cx="34" cy="8" r="20" fill="#F3F0E8"/><circle cx="86" cy="8" r="20" fill="#F3F0E8"/>
+    <circle cx="34" cy="8" r="6" stroke-width="1.4"/><circle cx="86" cy="8" r="6" stroke-width="1.4"/>
+    <path d="M0 40L-46 26V90L0 76Z" fill="url(#x)"/>
+    <path d="M40 96L30 150M80 96L90 150M60 96V150" stroke-width="1.8"/>
+  </g>
+  <!-- view lines into scene -->
+  <path d="M1300 120V164" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 6"/>
+  <path d="M1200 218L860 170M1200 278L860 460" stroke="#3F3B33" stroke-width="1.5" stroke-dasharray="7 9"/>
+
+  <!-- phone with frame-time chart -->
+  <g transform="translate(1180 380) rotate(6)" stroke-width="2.2">
+    <path d="M8 8H228V268H8Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M0 0H220V260H0Z" fill="#F3F0E8" rx="18"/>
+    <path d="M90 14H130" stroke-width="2"/>
+    <path d="M24 60V220H200" stroke-width="1.8"/>
+    <path d="M24 110H200" stroke="#B4431A" stroke-width="2" stroke-dasharray="7 6"/>
+    <path d="M36 220V96H50V220" fill="url(#h)" stroke-width="1.5"/>
+    <path d="M62 220V120H76V220" fill="url(#h)" stroke-width="1.5"/>
+    <path d="M88 220V150H102V220" fill="url(#hl)" stroke-width="1.5"/>
+    <path d="M114 220V170H128V220" fill="url(#hl)" stroke-width="1.5"/>
+    <path d="M140 220V164H154V220" fill="url(#hl)" stroke-width="1.5"/>
+    <path d="M166 220V172H180V220" fill="url(#hl)" stroke-width="1.5"/>
+    <path d="M30 240H90" stroke="#3F3B33" stroke-width="1.5"/>
+  </g>
+</g>
+</svg>

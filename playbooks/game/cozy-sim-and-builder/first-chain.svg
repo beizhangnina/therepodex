@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" role="img" aria-labelledby="t d">
+<title id="t">The first complete chain: gather, process, feed, get faster</title>
+<desc id="d">Loop diagram: four boxes left to right, Gather (catch two fish), Process (grill them at the fire), Feed (one villager) and Faster (their next job finishes sooner, marked in rust). A rust dashed arrow runs back from Faster to Gather: the player sees the effect, so the loop pays off. Above the middle, a card says one data row drives the menu, cost, props, timer and effect.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M126.0 226H386.0V376H126.0Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M120.0 220H380.0V370H120.0Z" fill="#F3F0E8" stroke-width="2"/><path d="M388.0 295.0H492.0" stroke="#17150F" stroke-width="2.2"/><path d="M480.0 303.0L492.0 295.0L480.0 287.0" stroke="#17150F" stroke-width="2.2"/><path d="M506.0 226H766.0V376H506.0Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M500.0 220H760.0V370H500.0Z" fill="#F3F0E8" stroke-width="2"/><path d="M768.0 295.0H872.0" stroke="#17150F" stroke-width="2.2"/><path d="M860.0 303.0L872.0 295.0L860.0 287.0" stroke="#17150F" stroke-width="2.2"/><path d="M886.0 226H1146.0V376H886.0Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M880.0 220H1140.0V370H880.0Z" fill="#F3F0E8" stroke-width="2"/><path d="M1148.0 295.0H1222.0" stroke="#17150F" stroke-width="2.2"/><path d="M1210.0 303.0L1222.0 295.0L1210.0 287.0" stroke="#17150F" stroke-width="2.2"/><path d="M1236.0 226H1496.0V376H1236.0Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1230.0 220H1490.0V370H1230.0Z" fill="#F3F0E8" stroke-width="2"/><path d="M1230.0 220H1490.0V232H1230.0Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1360 380C1360 540 250 540 250 384" stroke="#B4431A" stroke-width="2.2" stroke-dasharray="9 8"/><path d="M242 398L250 382L258 398" stroke="#B4431A" stroke-width="2.2"/><path d="M566 46H1046V156H566Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M560 40H1040V150H560Z" fill="#F3F0E8" stroke-width="2"/><path d="M800 152V212" stroke="#6B665B" stroke-width="1.6" stroke-dasharray="6 7"/></g>
+<text x="250" y="286" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Gather</text>
+<text x="250" y="330" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">catch 2 fish</text>
+<text x="630" y="286" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Process</text>
+<text x="630" y="330" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">grill at the fire</text>
+<text x="1010" y="286" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Feed</text>
+<text x="1010" y="330" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one villager</text>
+<text x="1360" y="286" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Faster</text>
+<text x="1360" y="330" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">next job sooner</text>
+<text x="800" y="86" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one data row drives it</text>
+<text x="800" y="124" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">menu, cost, props, timer, effect</text>
+<text x="805" y="556" text-anchor="middle" font-size="25" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">the player sees the effect, so the loop pays off</text>
+<text x="800" y="612" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Build this whole chain first. Only then add more crops, recipes or buildings.</text>
+</svg>

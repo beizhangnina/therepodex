@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 870" width="1600" height="870" role="img" aria-labelledby="t d">
+<title id="t">Pick a route by what you are starting from</title>
+<desc id="d">Decision diagram: what are you starting from? A new brand: tone, references and logo, then DESIGN.md. A site with no written rules: extract a DESIGN.md, then a brand guide. Product or admin UI: shadcn/ui or Astryx plus five clean-UI rules. UI that works but looks generic: an anti-slop pass with two or three skills at most. Many people making assets: a brand tool with an API behind a team bot.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111.0 376.0H311.0A65.0 65.0 0 0 1 311.0 506.0H111.0A65.0 65.0 0 0 1 111.0 376.0Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105.0 370.0H305.0A65.0 65.0 0 0 1 305.0 500.0H105.0A65.0 65.0 0 0 1 105.0 370.0Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M372 435.0C430 435.0 420 95 470 95" stroke="#17150F" stroke-width="2.2"/><path d="M472 103L486 95L472 87" stroke="#17150F" stroke-width="2.2"/><path d="M490 40H850V150H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 95H926" stroke="#17150F" stroke-width="2"/><path d="M912 103L926 95L912 87" stroke="#17150F" stroke-width="2"/><path d="M936 46H1336V156H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 40H1330V150H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 40H1330V52H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M372 435.0C430 435.0 420 245 470 245" stroke="#17150F" stroke-width="2.2"/><path d="M472 253L486 245L472 237" stroke="#17150F" stroke-width="2.2"/><path d="M490 190H850V300H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 245H926" stroke="#17150F" stroke-width="2"/><path d="M912 253L926 245L912 237" stroke="#17150F" stroke-width="2"/><path d="M936 196H1336V306H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 190H1330V300H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 435.0C430 435.0 420 395 470 395" stroke="#17150F" stroke-width="2.2"/><path d="M472 403L486 395L472 387" stroke="#17150F" stroke-width="2.2"/><path d="M490 340H850V450H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 395H926" stroke="#17150F" stroke-width="2"/><path d="M912 403L926 395L912 387" stroke="#17150F" stroke-width="2"/><path d="M936 346H1336V456H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 340H1330V450H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 435.0C430 435.0 420 545 470 545" stroke="#17150F" stroke-width="2.2"/><path d="M472 553L486 545L472 537" stroke="#17150F" stroke-width="2.2"/><path d="M490 490H850V600H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 545H926" stroke="#17150F" stroke-width="2"/><path d="M912 553L926 545L912 537" stroke="#17150F" stroke-width="2"/><path d="M936 496H1336V606H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 490H1330V600H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 435.0C430 435.0 420 695 470 695" stroke="#17150F" stroke-width="2.2"/><path d="M472 703L486 695L472 687" stroke="#17150F" stroke-width="2.2"/><path d="M490 640H850V750H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 695H926" stroke="#17150F" stroke-width="2"/><path d="M912 703L926 695L912 687" stroke="#17150F" stroke-width="2"/><path d="M936 646H1336V756H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 640H1330V750H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="205" y="427.0" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What are you</text>
+<text x="205" y="467.0" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">starting from?</text>
+<text x="670" y="89" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A new brand</text>
+<text x="670" y="123" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">or sub-brand</text>
+<text x="1130" y="89" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Tone, refs, logo</text>
+<text x="1130" y="123" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">then DESIGN.md</text>
+<text x="1360" y="105" text-anchor="start" font-size="26" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="239" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A site exists,</text>
+<text x="670" y="273" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no written rules</text>
+<text x="1130" y="239" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Extract DESIGN.md</text>
+<text x="1130" y="273" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">then brand guide</text>
+<text x="1360" y="255" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="389" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Product UI or</text>
+<text x="670" y="423" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">admin screens</text>
+<text x="1130" y="389" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">shadcn/ui or Astryx</text>
+<text x="1130" y="423" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">plus the 5 rules</text>
+<text x="1360" y="405" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="539" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">UI works but</text>
+<text x="670" y="573" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">looks generic</text>
+<text x="1130" y="539" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Anti-slop pass</text>
+<text x="1130" y="573" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">2 or 3 skills max</text>
+<text x="1360" y="555" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="689" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Many people</text>
+<text x="670" y="723" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">make assets</text>
+<text x="1130" y="689" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Brand tool + API</text>
+<text x="1130" y="723" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">behind a team bot</text>
+<text x="1360" y="705" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">build time</text>
+</svg>

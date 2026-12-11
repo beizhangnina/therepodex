@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">Decide by stage before you pick channels</title>
+<desc id="d">Decision diagram: where are you now? From 0 to 100 users, go deep on three channels and skip ads and an email system. From 100 to 1,000, fix activation and a welcome sequence and do not open six channels at once. From 1,000 up, add referral and churn work rather than chasing new users only. At any stage, if agents can call the product, open source plus MCP is distribution; skip paid badges.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111 301H271A65 65 0 0 1 271 431H111A65 65 0 0 1 111 301Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105 295H265A65 65 0 0 1 265 425H105A65 65 0 0 1 105 295Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M338 360C410 360 400 140 452 140" stroke="#17150F" stroke-width="2.2"/><path d="M454 148L468 140L454 132" stroke="#17150F" stroke-width="2.2"/><path d="M478 85H822V195H478Z" fill="#F3F0E8" stroke-width="2"/><path d="M830 140H894" stroke="#17150F" stroke-width="2.2"/><path d="M880 148L894 140L880 132" stroke="#17150F" stroke-width="2.2"/><path d="M910 91H1230V201H910Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M904 85H1224V195H904Z" fill="#F3F0E8" stroke-width="2"/><path d="M904 85H1224V97H904Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M338 360C410 360 400 290 452 290" stroke="#17150F" stroke-width="2.2"/><path d="M454 298L468 290L454 282" stroke="#17150F" stroke-width="2.2"/><path d="M478 235H822V345H478Z" fill="#F3F0E8" stroke-width="2"/><path d="M830 290H894" stroke="#17150F" stroke-width="2.2"/><path d="M880 298L894 290L880 282" stroke="#17150F" stroke-width="2.2"/><path d="M910 241H1230V351H910Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M904 235H1224V345H904Z" fill="#F3F0E8" stroke-width="2"/><path d="M338 360C410 360 400 440 452 440" stroke="#17150F" stroke-width="2.2"/><path d="M454 448L468 440L454 432" stroke="#17150F" stroke-width="2.2"/><path d="M478 385H822V495H478Z" fill="#F3F0E8" stroke-width="2"/><path d="M830 440H894" stroke="#17150F" stroke-width="2.2"/><path d="M880 448L894 440L880 432" stroke="#17150F" stroke-width="2.2"/><path d="M910 391H1230V501H910Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M904 385H1224V495H904Z" fill="#F3F0E8" stroke-width="2"/><path d="M338 360C410 360 400 590 452 590" stroke="#17150F" stroke-width="2.2"/><path d="M454 598L468 590L454 582" stroke="#17150F" stroke-width="2.2"/><path d="M478 535H822V645H478Z" fill="#F3F0E8" stroke-width="2"/><path d="M830 590H894" stroke="#17150F" stroke-width="2.2"/><path d="M880 598L894 590L880 582" stroke="#17150F" stroke-width="2.2"/><path d="M910 541H1230V651H910Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M904 535H1224V645H904Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="185" y="352" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Where are</text>
+<text x="185" y="390" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">you now?</text>
+<text x="650" y="60" text-anchor="middle" font-size="22" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">STAGE</text>
+<text x="1064" y="60" text-anchor="middle" font-size="22" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">DO FIRST</text>
+<text x="1262" y="60" text-anchor="start" font-size="22" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">SKIP</text>
+<text x="650" y="134" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">0 to 100 users</text>
+<text x="650" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">nobody knows you</text>
+<text x="1064" y="149" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">3 channels, deep</text>
+<text x="1262" y="149" text-anchor="start" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">ads, email stack</text>
+<text x="650" y="284" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">100 to 1,000</text>
+<text x="650" y="320" text-anchor="middle" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">visits, no one stays</text>
+<text x="1064" y="299" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">activation + welcome</text>
+<text x="1262" y="299" text-anchor="start" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">6 channels at once</text>
+<text x="650" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">1,000 and up</text>
+<text x="650" y="470" text-anchor="middle" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">word of mouth, leaks</text>
+<text x="1064" y="449" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">referral, churn work</text>
+<text x="1262" y="449" text-anchor="start" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">new users only</text>
+<text x="650" y="584" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Any stage</text>
+<text x="650" y="620" text-anchor="middle" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">agents can call it</text>
+<text x="1064" y="599" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">open source + MCP</text>
+<text x="1262" y="599" text-anchor="start" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">paid badges</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" role="img" aria-labelledby="t d">
+<title id="t">From one picture to a rigged, game-ready model</title>
+<desc id="d">Diagram: six stages left to right. Concept: an A-pose image with flat light on plain grey (marked in rust, the input decides quality). Image to 3D: Tripo, Meshy, Hi3D or local TRELLIS. Clean up: QRemeshify, UVgami, baked maps. Rig: UniRig, Mixamo or code. Cloth: Wiggle 2 on its own bone chain. Export: GLB with LOD, sockets and a license list. A dashed arrow loops from clean up back to concept: a messy mesh means redo the picture.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M26 156H246V276H26Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M20 150H240V270H20Z" fill="#F3F0E8" stroke-width="2"/><path d="M20 150H240V162H20Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M246 210H278" stroke="#17150F" stroke-width="2"/><path d="M264 218L278 210L264 202" stroke="#17150F" stroke-width="2"/><path d="M290 156H510V276H290Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M284 150H504V270H284Z" fill="#F3F0E8" stroke-width="2"/><path d="M510 210H542" stroke="#17150F" stroke-width="2"/><path d="M528 218L542 210L528 202" stroke="#17150F" stroke-width="2"/><path d="M554 156H774V276H554Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M548 150H768V270H548Z" fill="#F3F0E8" stroke-width="2"/><path d="M774 210H806" stroke="#17150F" stroke-width="2"/><path d="M792 218L806 210L792 202" stroke="#17150F" stroke-width="2"/><path d="M818 156H1038V276H818Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M812 150H1032V270H812Z" fill="#F3F0E8" stroke-width="2"/><path d="M1038 210H1070" stroke="#17150F" stroke-width="2"/><path d="M1056 218L1070 210L1056 202" stroke="#17150F" stroke-width="2"/><path d="M1082 156H1302V276H1082Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1076 150H1296V270H1076Z" fill="#F3F0E8" stroke-width="2"/><path d="M1302 210H1334" stroke="#17150F" stroke-width="2"/><path d="M1320 218L1334 210L1320 202" stroke="#17150F" stroke-width="2"/><path d="M1346 156H1566V276H1346Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1340 150H1560V270H1340Z" fill="#F3F0E8" stroke-width="2"/><path d="M658 144C658 70 130 70 130 140" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M122 128L130 144L138 128" stroke="#B4431A" stroke-width="2"/></g>
+<text x="130" y="222" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Concept</text>
+<text x="130" y="330" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A-pose</text>
+<text x="130" y="364" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">flat light</text>
+<text x="130" y="398" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">plain grey</text>
+<text x="394" y="222" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Image to 3D</text>
+<text x="394" y="330" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Tripo, Meshy</text>
+<text x="394" y="364" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Hi3D</text>
+<text x="394" y="398" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">TRELLIS (local)</text>
+<text x="658" y="222" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Clean up</text>
+<text x="658" y="330" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">QRemeshify</text>
+<text x="658" y="364" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">UVgami</text>
+<text x="658" y="398" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">bake maps</text>
+<text x="922" y="222" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Rig</text>
+<text x="922" y="330" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">UniRig</text>
+<text x="922" y="364" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Mixamo</text>
+<text x="922" y="398" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">or code</text>
+<text x="1186" y="222" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Cloth</text>
+<text x="1186" y="330" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Wiggle 2</text>
+<text x="1186" y="364" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">own bone chain</text>
+<text x="1450" y="222" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Export</text>
+<text x="1450" y="330" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">GLB + LOD</text>
+<text x="1450" y="364" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">sockets</text>
+<text x="1450" y="398" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">license list</text>
+<text x="394" y="52" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">messy mesh: redo the picture</text>
+<text x="800" y="480" text-anchor="middle" font-size="23" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">The input image decides the model more than the polygon count does.</text>
+</svg>

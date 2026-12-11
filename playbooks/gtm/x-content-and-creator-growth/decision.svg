@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" role="img" aria-labelledby="t d">
+<title id="t">Pick the content form by the job</title>
+<desc id="d">Decision diagram: what is the job this week? Prove a real result: an X Article, the weekly pillar, marked as the default. Test a topic: short posts trying the same hook three ways. Ride a trend: a value-add quote inside 48 hours. Launch a product: a standalone post with a demo from the founder account. Reach at scale: a creator program, only after attribution is in place, paid per video. All but the creator program cost nothing.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111 336H311A64 64 0 0 1 311 464H111A64 64 0 0 1 111 336Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105 330H305A64 64 0 0 1 305 458H105A64 64 0 0 1 105 330Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M372 394C430 394 420 90 470 90" stroke="#17150F" stroke-width="2.2"/><path d="M472 98L486 90L472 82" stroke="#17150F" stroke-width="2.2"/><path d="M490 38H850V142H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 90H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 98L926 90L912 82" stroke="#17150F" stroke-width="2.2"/><path d="M936 44H1336V148H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 38H1330V142H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 38H1330V50H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M372 394C430 394 420 245 470 245" stroke="#17150F" stroke-width="2.2"/><path d="M472 253L486 245L472 237" stroke="#17150F" stroke-width="2.2"/><path d="M490 193H850V297H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 245H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 253L926 245L912 237" stroke="#17150F" stroke-width="2.2"/><path d="M936 199H1336V303H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 193H1330V297H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 394C430 394 420 400 470 400" stroke="#17150F" stroke-width="2.2"/><path d="M472 408L486 400L472 392" stroke="#17150F" stroke-width="2.2"/><path d="M490 348H850V452H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 400H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 408L926 400L912 392" stroke="#17150F" stroke-width="2.2"/><path d="M936 354H1336V458H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 348H1330V452H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 394C430 394 420 555 470 555" stroke="#17150F" stroke-width="2.2"/><path d="M472 563L486 555L472 547" stroke="#17150F" stroke-width="2.2"/><path d="M490 503H850V607H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 555H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 563L926 555L912 547" stroke="#17150F" stroke-width="2.2"/><path d="M936 509H1336V613H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 503H1330V607H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 394C430 394 420 710 470 710" stroke="#17150F" stroke-width="2.2"/><path d="M472 718L486 710L472 702" stroke="#17150F" stroke-width="2.2"/><path d="M490 658H850V762H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 710H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 718L926 710L912 702" stroke="#17150F" stroke-width="2.2"/><path d="M936 664H1336V768H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 658H1330V762H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="205" y="386" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What is the</text>
+<text x="205" y="426" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">job this week?</text>
+<text x="670" y="99" text-anchor="middle" font-size="27" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Prove a real result</text>
+<text x="1130" y="86" text-anchor="middle" font-size="31" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">X Article</text>
+<text x="1130" y="122" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">the weekly pillar</text>
+<text x="1360" y="100" text-anchor="start" font-size="26" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="254" text-anchor="middle" font-size="27" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Test a topic</text>
+<text x="1130" y="241" text-anchor="middle" font-size="31" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Short posts</text>
+<text x="1130" y="277" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">same hook, 3 ways</text>
+<text x="1360" y="255" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="409" text-anchor="middle" font-size="27" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Ride a trend</text>
+<text x="1130" y="396" text-anchor="middle" font-size="31" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Value-add quote</text>
+<text x="1130" y="432" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">inside 48 hours</text>
+<text x="1360" y="410" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="564" text-anchor="middle" font-size="27" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Launch a product</text>
+<text x="1130" y="551" text-anchor="middle" font-size="31" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Post + demo</text>
+<text x="1130" y="587" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">founder account</text>
+<text x="1360" y="565" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="719" text-anchor="middle" font-size="27" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Reach at scale</text>
+<text x="1130" y="706" text-anchor="middle" font-size="31" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Creator program</text>
+<text x="1130" y="742" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">after attribution</text>
+<text x="1360" y="720" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">per video</text>
+</svg>

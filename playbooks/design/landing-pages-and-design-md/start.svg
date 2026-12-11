@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" role="img" aria-labelledby="t d">
+<title id="t">Pick a starting point for a landing page</title>
+<desc id="d">Decision diagram: what must the hero do? Look mature fast: a free template plus DESIGN.md, the default, $0. Match a page you already have: reverse a DESIGN.md from its HTML, $0. Carry atmosphere with no AI look: image to code with three concepts and layers, paid per image. Let people walk into a space: a scroll-scrubbed video hero, one video call. Be a 3D scene: a three.js page via a 3D playbook, $0 plus hours.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M106 261H286A65 65 0 0 1 286 391H106A65 65 0 0 1 106 261Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M100 255H280A65 65 0 0 1 280 385H100A65 65 0 0 1 100 255Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M348 320C410 320 410 70 466 70" stroke="#17150F" stroke-width="2.2"/><path d="M466 78L480 70L466 62" stroke="#17150F" stroke-width="2.2"/><path d="M490 22H850V118H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 70H920" stroke="#17150F" stroke-width="2.2"/><path d="M906 78L920 70L906 62" stroke="#17150F" stroke-width="2.2"/><path d="M936 28H1346V124H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 22H1340V118H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 22H1340V34H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M348 320C410 320 410 190 466 190" stroke="#17150F" stroke-width="2.2"/><path d="M466 198L480 190L466 182" stroke="#17150F" stroke-width="2.2"/><path d="M490 142H850V238H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 190H920" stroke="#17150F" stroke-width="2.2"/><path d="M906 198L920 190L906 182" stroke="#17150F" stroke-width="2.2"/><path d="M936 148H1346V244H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 142H1340V238H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M348 320C410 320 410 310 466 310" stroke="#17150F" stroke-width="2.2"/><path d="M466 318L480 310L466 302" stroke="#17150F" stroke-width="2.2"/><path d="M490 262H850V358H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 310H920" stroke="#17150F" stroke-width="2.2"/><path d="M906 318L920 310L906 302" stroke="#17150F" stroke-width="2.2"/><path d="M936 268H1346V364H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 262H1340V358H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M348 320C410 320 410 430 466 430" stroke="#17150F" stroke-width="2.2"/><path d="M466 438L480 430L466 422" stroke="#17150F" stroke-width="2.2"/><path d="M490 382H850V478H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 430H920" stroke="#17150F" stroke-width="2.2"/><path d="M906 438L920 430L906 422" stroke="#17150F" stroke-width="2.2"/><path d="M936 388H1346V484H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 382H1340V478H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M348 320C410 320 410 550 466 550" stroke="#17150F" stroke-width="2.2"/><path d="M466 558L480 550L466 542" stroke="#17150F" stroke-width="2.2"/><path d="M490 502H850V598H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 550H920" stroke="#17150F" stroke-width="2.2"/><path d="M906 558L920 550L906 542" stroke="#17150F" stroke-width="2.2"/><path d="M936 508H1346V604H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 502H1340V598H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="190" y="312" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What must</text>
+<text x="190" y="350" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">the hero do?</text>
+<text x="670" y="79" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Look mature, fast</text>
+<text x="1135" y="66" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Template + DESIGN.md</text>
+<text x="1135" y="100" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">the default</text>
+<text x="1370" y="79" text-anchor="start" font-size="25" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="184" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Match a page</text>
+<text x="670" y="216" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">you already have</text>
+<text x="1135" y="186" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Reverse DESIGN.md</text>
+<text x="1135" y="220" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">from its HTML</text>
+<text x="1370" y="199" text-anchor="start" font-size="25" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="304" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Carry atmosphere,</text>
+<text x="670" y="336" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">with no AI look</text>
+<text x="1135" y="306" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Image to code</text>
+<text x="1135" y="340" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">3 concepts, layers</text>
+<text x="1370" y="319" text-anchor="start" font-size="25" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">per image</text>
+<text x="670" y="424" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Let people walk</text>
+<text x="670" y="456" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">into a space</text>
+<text x="1135" y="426" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Scroll video hero</text>
+<text x="1135" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one shot, scrubbed</text>
+<text x="1370" y="439" text-anchor="start" font-size="25" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">1 video call</text>
+<text x="670" y="559" text-anchor="middle" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Be a 3D scene</text>
+<text x="1135" y="546" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">three.js page</text>
+<text x="1135" y="580" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">see a 3D playbook</text>
+<text x="1370" y="559" text-anchor="start" font-size="25" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0 + hours</text>
+</svg>

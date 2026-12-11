@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" role="img" aria-labelledby="t d">
+<title id="t">The score-to-target loop</title>
+<desc id="d">Loop diagram: write the rubric in qa, take a before screenshot, change one thing, take an after screenshot, two fresh judges score blind and the lower score counts. If every item is at or above the target, ship. If not, fix the lowest item and go round again. A rust exit marks the plateau rule: if scores stall for several rounds, stop and report why.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M46 126H296V266H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 120H290V260H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M294 190L344 190" stroke="#17150F" stroke-width="2.2"/><path d="M330 182L344 190L330 198" stroke="#17150F" stroke-width="2.2"/><path d="M356 126H606V266H356Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M350 120H600V260H350Z" fill="#F3F0E8" stroke-width="2"/><path d="M604 190L654 190" stroke="#17150F" stroke-width="2.2"/><path d="M640 182L654 190L640 198" stroke="#17150F" stroke-width="2.2"/><path d="M666 126H916V266H666Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M660 120H910V260H660Z" fill="#F3F0E8" stroke-width="2"/><path d="M914 190L964 190" stroke="#17150F" stroke-width="2.2"/><path d="M950 182L964 190L950 198" stroke="#17150F" stroke-width="2.2"/><path d="M976 126H1226V266H976Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M970 120H1220V260H970Z" fill="#F3F0E8" stroke-width="2"/><path d="M1224 190L1274 190" stroke="#17150F" stroke-width="2.2"/><path d="M1260 182L1274 190L1260 198" stroke="#17150F" stroke-width="2.2"/><path d="M1286 126H1536V266H1286Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1280 120H1530V260H1280Z" fill="#F3F0E8" stroke-width="2"/><path d="M1280 120H1530V132H1280Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1405 264V330" stroke="#17150F" stroke-width="2.2"/><path d="M1397 330L1405 344L1413 330" stroke="#17150F" stroke-width="2.2"/><path d="M1246 354H1576V464H1246Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1240 348H1570V458H1240Z" fill="#F3F0E8" stroke-width="2"/><path d="M1405 462L1405 530" stroke="#17150F" stroke-width="2.2"/><path d="M1397 516L1405 530L1413 516" stroke="#17150F" stroke-width="2.2"/><path d="M1236 403H785V280" stroke="#17150F" stroke-width="2.2" stroke-dasharray="8 8"/><path d="M777 280L785 266L793 280" stroke="#17150F" stroke-width="2.2"/><path d="M785 403C700 403 560 465 440 465" stroke="#B4431A" stroke-width="2.4" stroke-dasharray="8 8"/><path d="M440 457L426 465L440 473" stroke="#B4431A" stroke-width="2.4"/><path d="M66 406H426V536H66Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M60 400H420V530H60Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="165" y="182" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Rubric</text>
+<text x="165" y="222" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">qa/area/README</text>
+<text x="475" y="182" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Before shot</text>
+<text x="475" y="222" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">same camera</text>
+<text x="785" y="182" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">One change</text>
+<text x="785" y="222" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">lowest item</text>
+<text x="1095" y="182" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">After shot</text>
+<text x="1095" y="222" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">same camera</text>
+<text x="1405" y="182" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Two judges</text>
+<text x="1405" y="222" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">take the lower</text>
+<text x="1405" y="396" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Every item</text>
+<text x="1405" y="430" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">at target?</text>
+<text x="1405" y="566" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">yes: ship</text>
+<text x="1010" y="386" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no: next round</text>
+<text x="240" y="452" text-anchor="middle" font-size="30" font-weight="600" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Plateau?</text>
+<text x="240" y="492" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">stop and report</text>
+<text x="800" y="600" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">a score just under the target is a fail, not a pass</text>
+</svg>

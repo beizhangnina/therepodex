@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" role="img" aria-labelledby="t d">
+<title id="t">DESIGN.md sits between your anchors and everything the agent makes</title>
+<desc id="d">Pipeline diagram: three inputs on the left, an anchor template, a reference page and number rules, feed one DESIGN.md sheet in the middle with seven sections: tone, color 90/10, type, grid 4px, components, motion, acceptance. Three outputs on the right read from it: the comp the owner approves, the code in one HTML file, and the review in a fresh session. A rust dashed line returns from the review to the file: lessons go back into DESIGN.md.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M46 84H406V188H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 78H400V182H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M406 130C500 130 500 300 586 300" stroke="#17150F" stroke-width="2"/><path d="M46 244H406V348H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 238H400V342H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M406 290C500 290 500 300 586 300" stroke="#17150F" stroke-width="2"/><path d="M46 404H406V508H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 398H400V502H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M406 450C500 450 500 300 586 300" stroke="#17150F" stroke-width="2"/><path d="M574 292L590 300L574 308" stroke="#17150F" stroke-width="2.2"/><path d="M610 50H1010V550H610Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M600 40H1000V540H600Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M600 40H1000V54H600Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M630 128H970" stroke="#6B665B" stroke-width="1.4"/><path d="M900 208h22v22h-22z" fill="#F3F0E8" stroke-width="1.6"/><path d="M928 208h22v22h-22z" fill="url(#h)" stroke-width="1.6"/><path d="M956 208h22v22h-22z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M956 208h22v22h-22z" stroke-width="1.6"/><path d="M1006 300C1100 300 1100 130 1186 130" stroke="#17150F" stroke-width="2"/><path d="M1174 122L1190 130L1174 138" stroke="#17150F" stroke-width="2.2"/><path d="M1206 84H1566V188H1206Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1200 78H1560V182H1200Z" fill="#F3F0E8" stroke-width="2"/><path d="M1200 78H1560V90H1200Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1006 300C1100 300 1100 290 1186 290" stroke="#17150F" stroke-width="2"/><path d="M1174 282L1190 290L1174 298" stroke="#17150F" stroke-width="2.2"/><path d="M1206 244H1566V348H1206Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1200 238H1560V342H1200Z" fill="#F3F0E8" stroke-width="2"/><path d="M1006 300C1100 300 1100 450 1186 450" stroke="#17150F" stroke-width="2"/><path d="M1174 442L1190 450L1174 458" stroke="#17150F" stroke-width="2.2"/><path d="M1206 404H1566V508H1206Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1200 398H1560V502H1200Z" fill="#F3F0E8" stroke-width="2"/><path d="M1380 508V590H800V560" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M792 572L800 558L808 572" stroke="#B4431A" stroke-width="2"/></g>
+<text x="220" y="124" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Anchor template</text>
+<text x="220" y="158" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">tokens, layout</text>
+<text x="220" y="284" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Reference page</text>
+<text x="220" y="318" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">reverse its HTML</text>
+<text x="220" y="444" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Number rules</text>
+<text x="220" y="478" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">90/10, 4px, 11px</text>
+<text x="800" y="108" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">DESIGN.md</text>
+<text x="650" y="178" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">0  Tone</text>
+<text x="650" y="230" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">1  Color 90/10</text>
+<text x="650" y="282" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">2  Type</text>
+<text x="650" y="334" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">3  Grid 4px</text>
+<text x="650" y="386" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">4  Components</text>
+<text x="650" y="438" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">5  Motion</text>
+<text x="650" y="490" text-anchor="start" font-size="25" font-weight="400" fill="#3F3B33" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">6  Acceptance</text>
+<text x="1380" y="124" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Comp</text>
+<text x="1380" y="158" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">owner approves</text>
+<text x="1380" y="284" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Code</text>
+<text x="1380" y="318" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one HTML file</text>
+<text x="1380" y="444" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Review</text>
+<text x="1380" y="478" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">fresh session</text>
+<text x="1090" y="628" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">lessons go back into the file</text>
+</svg>

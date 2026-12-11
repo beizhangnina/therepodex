@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">3D souls-like and action games with AI agents</title>
+<desc id="d">Sketchbook ink drawing of a boss fight in a stone arena: a small knight with sword and shield on the left starts a dodge roll, while a towering horned boss in a tattered cloak raises a greatsword whose glow and dashed swing path, marked in rust, telegraph the strike onto a rust impact zone on the floor. Health and stamina bars sit top left, a boss bar along the bottom, and a scoring sheet with check marks top right.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+  <!-- arena floor -->
+  <path d="M110 600C300 560 1300 560 1490 600C1300 650 300 650 110 600Z" fill="url(#hl)" stroke-width="1.8"/>
+  <path d="M100 640H1500" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M260 612L330 586M420 630L470 596M860 632L900 600M1180 626L1240 594M1330 612L1380 590" stroke="#6B665B" stroke-width="1.3"/>
+  <!-- left pillar and arch -->
+  <path d="M80 600V230L125 170L170 230V600Z" fill="#F3F0E8" stroke-width="2"/>
+  <path d="M140 600V240L170 230V600Z" fill="url(#h)" stroke="none"/>
+  <path d="M80 300H170M80 420H170M80 520H170" stroke="#6B665B" stroke-width="1.3"/>
+  <!-- right pillar (broken) -->
+  <path d="M1430 600V330L1452 312L1470 326L1490 306L1520 330V600Z" fill="#F3F0E8" stroke-width="2"/>
+  <path d="M1490 600V330L1520 330V600Z" fill="url(#h)" stroke="none"/>
+  <path d="M1430 420H1520M1430 520H1520" stroke="#6B665B" stroke-width="1.3"/>
+  <path d="M1380 600l14-18l20 4l6 14z" fill="url(#hl)" stroke-width="1.6"/>
+
+  <!-- impact zone (telegraph) -->
+  <path d="M560 590C580 568 760 566 790 590C770 612 580 614 560 590Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".35"/>
+  <path d="M560 590C580 568 760 566 790 590C770 612 580 614 560 590Z" stroke="#B4431A" stroke-width="1.8" stroke-dasharray="7 7"/>
+
+  <!-- boss cloak -->
+  <path d="M960 300C934 400 922 500 902 590L930 576L948 598L972 578L996 600L1020 580L1046 602L1072 580L1098 600L1124 578L1150 598L1176 576L1212 590C1196 500 1186 400 1160 300Z" fill="url(#h)" stroke-width="2.2"/>
+  <path d="M1000 420L992 590M1060 420V596M1118 420L1128 590" stroke="#3F3B33" stroke-width="1.4"/>
+  <!-- boss torso -->
+  <path d="M990 300H1130L1112 424H1008Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M1010 340H1110M1016 380H1104" stroke="#6B665B" stroke-width="1.4"/>
+  <!-- raised arms -->
+  <path d="M948 304L1040 158L1062 172L986 316Z" fill="url(#hl)" stroke-width="2"/>
+  <path d="M1170 304L1076 160L1056 176L1136 320Z" fill="url(#hl)" stroke-width="2"/>
+  <!-- pauldrons -->
+  <path d="M934 300C934 270 1010 266 1018 298C1010 322 944 326 934 300Z" fill="url(#x)" stroke-width="2"/>
+  <path d="M1102 298C1110 266 1186 270 1186 300C1176 326 1110 322 1102 298Z" fill="url(#x)" stroke-width="2"/>
+  <!-- helm and horns -->
+  <path d="M1036 300L1030 240C1046 220 1076 220 1092 240L1086 300Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M1034 250C1012 246 998 232 996 212M1088 250C1110 246 1124 232 1126 212" stroke-width="2.4"/>
+  <path d="M1046 264H1076" stroke="#B4431A" stroke-width="5"/>
+  <!-- greatsword glow + blade -->
+  <path d="M1050 160L784 50" stroke="#B4431A" stroke-width="26" opacity=".3" filter="url(#wash)"/>
+  <path d="M1054 152L788 42L780 58L1046 170Z" fill="#F3F0E8" stroke-width="2"/>
+  <path d="M1040 136L1074 184" stroke-width="4"/>
+  <path d="M1060 164L1086 176" stroke-width="5"/>
+  <!-- swing path -->
+  <path d="M768 56C600 120 540 380 640 556" stroke="#B4431A" stroke-width="2.2" stroke-dasharray="10 9"/>
+  <path d="M624 548L642 562L646 540" stroke="#B4431A" stroke-width="2.2"/>
+
+  <!-- knight cape -->
+  <path d="M490 452C470 520 474 560 478 592L498 582L512 596L528 584C522 540 528 500 530 452Z" fill="url(#x)" opacity=".8" stroke-width="1.8"/>
+  <!-- knight legs -->
+  <path d="M494 592L500 518H516L512 592Z" fill="url(#h)" stroke-width="2"/>
+  <path d="M530 592L524 518H540L550 592Z" fill="url(#h)" stroke-width="2"/>
+  <!-- knight torso and helm -->
+  <path d="M492 522L486 452C504 438 536 438 554 452L548 522Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M498 424C498 398 542 398 542 424C542 444 498 444 498 424Z" fill="#F3F0E8" stroke-width="2.2"/>
+  <path d="M504 424H536" stroke-width="2.4"/>
+  <!-- shield -->
+  <path d="M458 452H500V492C500 516 486 530 479 534C472 530 458 516 458 492Z" fill="url(#hl)" stroke-width="2.2"/>
+  <path d="M479 458V528M462 484H496" stroke="#3F3B33" stroke-width="1.4"/>
+  <!-- sword arm and sword -->
+  <path d="M550 462L586 446" stroke-width="3"/>
+  <path d="M584 452L644 380" stroke-width="3"/>
+  <path d="M574 438L596 458" stroke-width="3"/>
+  <!-- dodge: motion and ghost roll -->
+  <path d="M470 604C430 626 392 620 372 602" stroke="#3F3B33" stroke-width="1.8" stroke-dasharray="6 7"/>
+  <path d="M384 594L370 600L382 612" stroke="#3F3B33" stroke-width="1.8"/>
+  <path d="M300 560C300 526 356 526 356 560C356 594 300 594 300 560Z" stroke="#6B665B" stroke-width="1.6" stroke-dasharray="5 6"/><path d="M314 562C314 546 342 546 342 562C342 574 326 576 322 566" stroke="#6B665B" stroke-width="1.4"/>
+  <path d="M438 470C420 480 414 500 418 520M424 456C402 468 394 494 398 520" stroke="#6B665B" stroke-width="1.3"/>
+
+  <!-- HUD: player bars -->
+  <path d="M60 50H360V68H60Z" stroke-width="1.8"/>
+  <path d="M62 52H300V66H62Z" fill="url(#h)" stroke="none"/>
+  <path d="M60 80H280V92H60Z" stroke-width="1.6"/>
+  <path d="M62 82H200V90H62Z" fill="url(#hl)" stroke="none"/>
+  <!-- HUD: boss bar -->
+  <path d="M400 668H1200V684H400Z" stroke-width="1.8"/>
+  <path d="M402 670H1020V682H402Z" fill="url(#x)" stroke="none"/>
+
+  <!-- scoring sheet -->
+  <g transform="translate(1230 60) rotate(3)">
+    <path d="M6 6H186V206H6Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M0 0H180V200H0Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M20 30H120M20 70H110M20 110H130M20 150H100" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M140 24l8 10l14-20M140 64l8 10l14-20M140 104l8 10l14-20" stroke-width="2"/>
+    <path d="M140 144l18 18M158 144l-18 18" stroke-width="2"/>
+    <path d="M20 180H160" stroke="#B4431A" stroke-width="2.2"/>
+  </g>
+</g>
+</svg>

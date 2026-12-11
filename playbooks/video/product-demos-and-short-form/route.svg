@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">Pick a route by what you have to show</title>
+<desc id="d">Decision diagram: what can you show? Real product screens: a launch video from screen recordings and code motion, 60 to 90 seconds, the default (marked in rust). A concept only: a 60-second explainer with AI background clips and text drawn in code. One action: a 20-second feature demo scripted as timed events in Remotion. A song: a beat-cut promo, 30 to 60 seconds. A post or a page: a talking reel made with HTML Reel, 15 to 45 seconds.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M131.0 291H301.0A65.0 65.0 0 0 1 301.0 421H131.0A65.0 65.0 0 0 1 131.0 291Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M125.0 285H295.0A65.0 65.0 0 0 1 295.0 415H125.0A65.0 65.0 0 0 1 125.0 285Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M362 350C420 350 410 80 470 80" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M472 72L486 80L472 88" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M470 80H484" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M490 28H850V132H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 80H912" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M912 72L926 80L912 88" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M936 34H1336V138H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 28H1330V132H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 28H1330V40H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M362 350C420 350 410 215 470 215" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M472 207L486 215L472 223" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M470 215H484" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M490 163H850V267H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 215H912" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M912 207L926 215L912 223" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M936 169H1336V273H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 163H1330V267H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M362 350C420 350 410 350 470 350" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M472 342L486 350L472 358" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M470 350H484" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M490 298H850V402H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 350H912" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M912 342L926 350L912 358" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M936 304H1336V408H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 298H1330V402H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M362 350C420 350 410 485 470 485" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M472 477L486 485L472 493" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M470 485H484" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M490 433H850V537H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 485H912" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M912 477L926 485L912 493" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M936 439H1336V543H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 433H1330V537H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M362 350C420 350 410 620 470 620" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M472 612L486 620L472 628" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M470 620H484" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M490 568H850V672H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 620H912" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M912 612L926 620L912 628" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M936 574H1336V678H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 568H1330V672H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="210" y="342" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What can</text>
+<text x="210" y="382" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">you show?</text>
+<text x="670" y="74" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Real product</text>
+<text x="670" y="108" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">screens</text>
+<text x="1130" y="76" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Launch video</text>
+<text x="1130" y="112" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">recording + code motion</text>
+<text x="1360" y="90" text-anchor="start" font-size="26" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">60-90 s</text>
+<text x="670" y="209" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A concept</text>
+<text x="670" y="243" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">only</text>
+<text x="1130" y="211" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">60 s explainer</text>
+<text x="1130" y="247" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">AI clips + code text</text>
+<text x="1360" y="225" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">60 s</text>
+<text x="670" y="344" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">One action</text>
+<text x="670" y="378" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">to land</text>
+<text x="1130" y="346" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Feature demo</text>
+<text x="1130" y="382" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">timed events, Remotion</text>
+<text x="1360" y="360" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">20 s</text>
+<text x="670" y="479" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A song you</text>
+<text x="670" y="513" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">want to cut to</text>
+<text x="1130" y="481" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Beat-cut promo</text>
+<text x="1130" y="517" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one track, shot library</text>
+<text x="1360" y="495" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">30-60 s</text>
+<text x="670" y="614" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A post or</text>
+<text x="670" y="648" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">a landing page</text>
+<text x="1130" y="616" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Talking reel</text>
+<text x="1130" y="652" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">script, HTML scenes</text>
+<text x="1360" y="630" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">15-45 s</text>
+</svg>

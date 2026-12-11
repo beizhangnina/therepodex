@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-labelledby="t d">
+<title id="t">The verify loop</title>
+<desc id="d">Diagram: five steps left to right. Red check: write the failing check first. Build: one small task. Green: the check passes. Ask what it proves and what it does not. Fresh review: a new session that only reports, then commit. Review findings loop back to Build. If a fix fails twice, revert to the last commit, shrink the problem and start again from a red check.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M36 196H326V366H36Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M30 190H320V360H30Z" fill="#F3F0E8" stroke-width="2"/><path d="M30 190H320V202H30Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M324 275.0H334" stroke="#17150F" stroke-width="2"/><path d="M322 267.0L336 275.0L322 283.0" stroke="#17150F" stroke-width="2"/><path d="M346 196H636V366H346Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M340 190H630V360H340Z" fill="#F3F0E8" stroke-width="2"/><path d="M634 275.0H644" stroke="#17150F" stroke-width="2"/><path d="M632 267.0L646 275.0L632 283.0" stroke="#17150F" stroke-width="2"/><path d="M656 196H946V366H656Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M650 190H940V360H650Z" fill="#F3F0E8" stroke-width="2"/><path d="M944 275.0H954" stroke="#17150F" stroke-width="2"/><path d="M942 267.0L956 275.0L942 283.0" stroke="#17150F" stroke-width="2"/><path d="M966 196H1256V366H966Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M960 190H1250V360H960Z" fill="#F3F0E8" stroke-width="2"/><path d="M1254 275.0H1264" stroke="#17150F" stroke-width="2"/><path d="M1252 267.0L1266 275.0L1252 283.0" stroke="#17150F" stroke-width="2"/><path d="M1276 196H1566V366H1276Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1270 190H1560V360H1270Z" fill="#F3F0E8" stroke-width="2"/><path d="M1415.0 184C1415.0 70 485.0 70 485.0 184" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M477.0 172L485.0 186L493.0 172" stroke="#B4431A" stroke-width="2"/><path d="M485.0 366V448" stroke="#17150F" stroke-width="2"/><path d="M477.0 436L485.0 450L493.0 436" stroke="#17150F" stroke-width="2"/><path d="M346 458H636V558H346Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M340 452H630V552H340Z" fill="#F3F0E8" stroke-width="2"/><path d="M336 502H175.0V368" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M167.0 380L175.0 366L183.0 380" stroke="#17150F" stroke-width="1.8"/></g>
+<text x="175.0" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">1</text>
+<text x="175.0" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Red check</text>
+<text x="175.0" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">write it first</text>
+<text x="485.0" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">2</text>
+<text x="485.0" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Build</text>
+<text x="485.0" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one small task</text>
+<text x="795.0" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">3</text>
+<text x="795.0" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Green</text>
+<text x="795.0" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">check passes</text>
+<text x="1105.0" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">4</text>
+<text x="1105.0" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Proves what?</text>
+<text x="1105.0" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">and what not?</text>
+<text x="1415.0" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">5</text>
+<text x="1415.0" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Fresh review</text>
+<text x="1415.0" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">then commit</text>
+<text x="800" y="62" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">findings: back to build</text>
+<text x="501.0" y="418" text-anchor="start" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">fails twice</text>
+<text x="485.0" y="494" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Revert</text>
+<text x="485.0" y="530" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">shrink the problem</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" width="1600" height="560" role="img" aria-labelledby="t d">
+<title id="t">The channel loop: pick three, run, attribute, review</title>
+<desc id="d">Loop diagram: pick at most three channels where your users already ask questions, run them every week and log each action, attribute signups with a how did you find us question, and review every 30 to 60 days. A rust arrow returns from review to pick: keep what brought users, cut the rest, try one new channel. The check under review says kill a channel that brought no users.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M66 206H376V356H66Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M60 200H370V350H60Z" fill="#F3F0E8" stroke-width="2"/><path d="M378 275H442" stroke="#17150F" stroke-width="2.2"/><path d="M428 283L442 275L428 267" stroke="#17150F" stroke-width="2.2"/><path d="M456 206H766V356H456Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M450 200H760V350H450Z" fill="#F3F0E8" stroke-width="2"/><path d="M768 275H832" stroke="#17150F" stroke-width="2.2"/><path d="M818 283L832 275L818 267" stroke="#17150F" stroke-width="2.2"/><path d="M846 206H1156V356H846Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M840 200H1150V350H840Z" fill="#F3F0E8" stroke-width="2"/><path d="M1158 275H1222" stroke="#17150F" stroke-width="2.2"/><path d="M1208 283L1222 275L1208 267" stroke="#17150F" stroke-width="2.2"/><path d="M1236 206H1546V356H1236Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1230 200H1540V350H1230Z" fill="#F3F0E8" stroke-width="2"/><path d="M1230 200H1540V212H1230Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1385 192C1385 70 215 70 215 186" stroke="#B4431A" stroke-width="2.2" stroke-dasharray="8 8"/><path d="M207 172L215 188L223 172" stroke="#B4431A" stroke-width="2.2"/><path d="M1385 358V384" stroke="#6B665B" stroke-width="1.4"/><path d="M1385 386l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M995 358V384" stroke="#6B665B" stroke-width="1.4"/><path d="M995 386l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/></g>
+<text x="215" y="268" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Pick 3</text>
+<text x="215" y="312" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">where your users ask</text>
+<text x="605" y="268" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Run weekly</text>
+<text x="605" y="312" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">log every action</text>
+<text x="995" y="268" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Attribute</text>
+<text x="995" y="312" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">how did you find us?</text>
+<text x="1385" y="268" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Review</text>
+<text x="1385" y="312" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">every 30 to 60 days</text>
+<text x="800" y="60" text-anchor="middle" font-size="25" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">keep what brought users, cut the rest, try one new</text>
+<text x="1385" y="452" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no users yet:</text>
+<text x="1385" y="480" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">kill that channel</text>
+<text x="995" y="452" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">note sample size</text>
+<text x="800" y="540" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">◇ = the check before you move on</text>
+</svg>

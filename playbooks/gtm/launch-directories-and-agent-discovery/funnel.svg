@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-labelledby="t d">
+<title id="t">From a big channel pool to a few real submissions a day</title>
+<desc id="d">Funnel diagram, six boxes that shrink from left to right: a channel pool of 743 in one list; about 500 still alive after probing; vetted with backlink-guard for spam signs; relevant, scored 4 or 5 and still taking new sites; one batch of 10 or fewer; and today, 2 to 4 real submissions, marked in rust. A note says every submission gets one ledger line with its status, and never to click submit twice on an unclear result.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M46 96H256V456H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 90H250V450H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M254 270H290" stroke="#17150F" stroke-width="2"/><path d="M276 278L290 270L276 262" stroke="#17150F" stroke-width="2"/><path d="M302 121H512V431H302Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M296 115H506V425H296Z" fill="#F3F0E8" stroke-width="2"/><path d="M510 270H546" stroke="#17150F" stroke-width="2"/><path d="M532 278L546 270L532 262" stroke="#17150F" stroke-width="2"/><path d="M558 146H768V406H558Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M552 140H762V400H552Z" fill="#F3F0E8" stroke-width="2"/><path d="M766 270H802" stroke="#17150F" stroke-width="2"/><path d="M788 278L802 270L788 262" stroke="#17150F" stroke-width="2"/><path d="M814 166H1024V386H814Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M808 160H1018V380H808Z" fill="#F3F0E8" stroke-width="2"/><path d="M1022 270H1058" stroke="#17150F" stroke-width="2"/><path d="M1044 278L1058 270L1044 262" stroke="#17150F" stroke-width="2"/><path d="M1070 186H1280V366H1070Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1064 180H1274V360H1064Z" fill="#F3F0E8" stroke-width="2"/><path d="M1278 270H1314" stroke="#17150F" stroke-width="2"/><path d="M1300 278L1314 270L1300 262" stroke="#17150F" stroke-width="2"/><path d="M1326 201H1536V351H1326Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1320 195H1530V345H1320Z" fill="#F3F0E8" stroke-width="2"/><path d="M1320 195H1530V207H1320Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/></g>
+<text x="145" y="256" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Channel pool</text>
+<text x="145" y="290" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">743 in a list</text>
+<text x="401" y="242" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Still alive</text>
+<text x="401" y="276" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">about 500</text>
+<text x="401" y="304" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">probe first</text>
+<text x="657" y="242" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Vetted</text>
+<text x="657" y="276" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">backlink-guard</text>
+<text x="657" y="304" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no spam signs</text>
+<text x="913" y="242" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Relevant</text>
+<text x="913" y="276" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">scored 4-5</text>
+<text x="913" y="304" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">takes new sites</text>
+<text x="1169" y="256" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">One batch</text>
+<text x="1169" y="290" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">10 or fewer</text>
+<text x="1425" y="242" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Today</text>
+<text x="1425" y="276" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">2 to 4 real</text>
+<text x="1425" y="304" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">submissions</text>
+<text x="800" y="530" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Every submission gets one ledger line: submitted, pending, verify email,</text>
+<text x="800" y="562" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">live, failed or rejected. Never click submit twice on an unclear result.</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" width="1600" height="580" role="img" aria-labelledby="t d">
+<title id="t">Seven phases from brief to release, with gates</title>
+<desc id="d">Diagram: seven phases left to right, P0 Brief with the pixel rules in the PRD, P1 Look with target shots, P2 Graybox for feel and camera, P3 Sprites with sheets and normal maps (marked in rust), P4 Light with post effects, VFX and audio, P5 QA with the rule check, and P6 Ship. Each has a gate. Two arrows loop back: from QA to sprites when a pixel rule fails, and from lighting to the look when the result drifts from the target shot.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 216H224V396H28Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M22 210H218V390H22Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M222 300H226" stroke="#17150F" stroke-width="2"/><path d="M224 308L240 300L224 292" stroke="#17150F" stroke-width="2"/>
+<path d="M120 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M120 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M248 216H444V396H248Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M242 210H438V390H242Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M442 300H446" stroke="#17150F" stroke-width="2"/><path d="M444 308L460 300L444 292" stroke="#17150F" stroke-width="2"/>
+<path d="M340 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M340 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M468 216H664V396H468Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M462 210H658V390H462Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M662 300H666" stroke="#17150F" stroke-width="2"/><path d="M664 308L680 300L664 292" stroke="#17150F" stroke-width="2"/>
+<path d="M560 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M560 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M688 216H884V396H688Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M682 210H878V390H682Z" fill="#F3F0E8" stroke-width="2"/><path d="M682 210H878V222H682Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+<path d="M882 300H886" stroke="#17150F" stroke-width="2"/><path d="M884 308L900 300L884 292" stroke="#17150F" stroke-width="2"/>
+<path d="M780 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M780 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M908 216H1104V396H908Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M902 210H1098V390H902Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M1102 300H1106" stroke="#17150F" stroke-width="2"/><path d="M1104 308L1120 300L1104 292" stroke="#17150F" stroke-width="2"/>
+<path d="M1000 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M1000 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M1128 216H1324V396H1128Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1122 210H1318V390H1122Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M1322 300H1326" stroke="#17150F" stroke-width="2"/><path d="M1324 308L1340 300L1324 292" stroke="#17150F" stroke-width="2"/>
+<path d="M1220 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M1220 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M1348 216H1544V396H1348Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1342 210H1538V390H1342Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M1440 398V416" stroke="#6B665B" stroke-width="1.4"/><path d="M1440 418l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/>
+<path d="M1220 204C1220 80 780 80 780 200" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M772 190L780 204L788 190" stroke="#B4431A" stroke-width="2"/>
+<path d="M1000 204C1000 150 340 150 340 200" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M332 190L340 204L348 190" stroke="#17150F" stroke-width="1.8"/>
+</g>
+<text x="120" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P0</text>
+<text x="120" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Brief</text>
+<text x="120" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">rules in PRD</text>
+<text x="120" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">PRD approved</text>
+<text x="340" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P1</text>
+<text x="340" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Look</text>
+<text x="340" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">target shots</text>
+<text x="340" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">master ref</text>
+<text x="560" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P2</text>
+<text x="560" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Graybox</text>
+<text x="560" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">feel, camera</text>
+<text x="560" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">feel tuned</text>
+<text x="780" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P3</text>
+<text x="780" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Sprites</text>
+<text x="780" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">sheets, normals</text>
+<text x="780" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">frames match</text>
+<text x="1000" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P4</text>
+<text x="1000" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Light</text>
+<text x="1000" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">post, VFX, audio</text>
+<text x="1000" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">1x + 4x shots</text>
+<text x="1220" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P5</text>
+<text x="1220" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">QA</text>
+<text x="1220" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">rule check</text>
+<text x="1220" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">judges 8+</text>
+<text x="1440" y="264" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P6</text>
+<text x="1440" y="312" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Ship</text>
+<text x="1440" y="356" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">web, itch.io</text>
+<text x="1440" y="482" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">live link</text>
+<text x="1000.0" y="62" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">a pixel rule fails: back to sprites</text>
+<text x="320" y="168" text-anchor="end" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">off the look: back to P1</text>
+<text x="800" y="560" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">diamond = the gate to pass before the next phase</text>
+</svg>

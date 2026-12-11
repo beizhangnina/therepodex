@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" width="1600" height="480" role="img" aria-labelledby="t d">
+<title id="t">The shape of a launch video</title>
+<desc id="d">Six blocks left to right: Hook, the result first, 0 to 3 seconds, which must work on mute (marked in rust); Problem the viewer knows, 3 to 12 seconds; Promise in eight words or fewer, 12 to 18 seconds; Proof 1, the key action, 18 to 36 seconds; Proof 2, a new situation, 36 to 51 seconds; Next step, try it, 51 to 60 seconds. A bracket over the two proofs reads: same promise, proven twice.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M106 176H326V326H106Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M100 170H320V320H100Z" fill="#F3F0E8" stroke-width="2"/><path d="M100 170H320V182H100Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M322 245H332" stroke="#17150F" stroke-width="2" fill="none"/><path d="M342 176H562V326H342Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M336 170H556V320H336Z" fill="#F3F0E8" stroke-width="2"/><path d="M558 245H568" stroke="#17150F" stroke-width="2" fill="none"/><path d="M578 176H798V326H578Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M572 170H792V320H572Z" fill="#F3F0E8" stroke-width="2"/><path d="M794 245H804" stroke="#17150F" stroke-width="2" fill="none"/><path d="M814 176H1034V326H814Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M808 170H1028V320H808Z" fill="#F3F0E8" stroke-width="2"/><path d="M1030 245H1040" stroke="#17150F" stroke-width="2" fill="none"/><path d="M1050 176H1270V326H1050Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1044 170H1264V320H1044Z" fill="#F3F0E8" stroke-width="2"/><path d="M1266 245H1276" stroke="#17150F" stroke-width="2" fill="none"/><path d="M1286 176H1506V326H1286Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1280 170H1500V320H1280Z" fill="#F3F0E8" stroke-width="2"/><path d="M100 400H1500" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M100 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M336 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M572 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M808 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M1044 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M1280 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M1500 392V408" stroke="#6B665B" stroke-width="1.6" fill="none"/><path d="M210 132V160" stroke="#B4431A" stroke-width="1.8" fill="none" stroke-dasharray="6 6"/><path d="M812 150V136H1260V150" stroke="#B4431A" stroke-width="2" fill="none"/></g>
+<text x="210" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Hook</text>
+<text x="210" y="284" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">result first</text>
+<text x="210" y="372" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">0-3 s</text>
+<text x="446" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Problem</text>
+<text x="446" y="284" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">they know it</text>
+<text x="446" y="372" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">3-12 s</text>
+<text x="682" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Promise</text>
+<text x="682" y="284" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">8 words</text>
+<text x="682" y="372" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">12-18 s</text>
+<text x="918" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Proof 1</text>
+<text x="918" y="284" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">key action</text>
+<text x="918" y="372" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">18-36 s</text>
+<text x="1154" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Proof 2</text>
+<text x="1154" y="284" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">new situation</text>
+<text x="1154" y="372" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">36-51 s</text>
+<text x="1390" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Next step</text>
+<text x="1390" y="284" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">try it</text>
+<text x="1390" y="372" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">51-60 s</text>
+<text x="210" y="120" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">works on mute</text>
+<text x="1036" y="118" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">same promise, proven twice</text>
+<text x="800" y="450" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">times are for a 60-second main cut</text>
+</svg>

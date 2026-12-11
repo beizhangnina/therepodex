@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">AI video and image production with agents</title>
+<desc id="d">Sketchbook ink drawing: on the left a wall of pinned still keyframes, one stamped approved in rust; in the middle a two-part character sheet, a clean face card and a faceless front-and-back outfit card, with a small voice waveform card; on the right a video model box sends a film strip that curls into a phone screen where the same figure walks.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+  <!-- one keyframe still: a figure in a room -->
+  <g id="still">
+    <path d="M0 0H150V100H0Z" fill="#F3F0E8"/>
+    <path d="M0 70H150M40 70L52 18H110L122 70" stroke="#6B665B" stroke-width="1.2"/>
+    <path d="M58 22H104V52H58Z" fill="url(#hl)" stroke-width="1.2"/>
+    <circle cx="80" cy="46" r="8" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M80 54V78M80 62L70 72M80 62L92 70M80 78L72 94M80 78L88 94" stroke-width="1.8"/>
+  </g>
+  <path id="pin" d="M0 0m-6 0a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"/>
+</defs>
+
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- table line -->
+  <path d="M80 640H1520" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M160 652H1440" stroke="#D8D2C4" stroke-width="1"/>
+
+  <!-- keyframe wall -->
+  <g transform="translate(90 120)" stroke-width="2">
+    <path d="M10 10H420V430H10Z" fill="url(#x)" opacity=".35" stroke="none"/>
+    <path d="M0 0H410V420H0Z" fill="#F3F0E8" stroke-width="2.2"/>
+    <use href="#still" transform="translate(30 36) rotate(-3)"/>
+    <use href="#still" transform="translate(220 30) rotate(2)"/>
+    <use href="#still" transform="translate(28 170) rotate(2)"/>
+    <use href="#still" transform="translate(222 168) rotate(-2)"/>
+    <use href="#still" transform="translate(32 300) rotate(-1)"/>
+    <use href="#still" transform="translate(224 302) rotate(3)"/>
+    <use href="#pin" x="105" y="40" fill="#17150F"/>
+    <use href="#pin" x="295" y="34" fill="#17150F"/>
+    <use href="#pin" x="103" y="174" fill="#17150F"/>
+    <use href="#pin" x="297" y="172" fill="#17150F"/>
+    <use href="#pin" x="107" y="304" fill="#17150F"/>
+    <use href="#pin" x="299" y="306" fill="#17150F"/>
+    <!-- approved stamp on one still -->
+    <g transform="translate(300 250) rotate(-14)">
+      <path d="M-46 -22H46V22H-46Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".85"/>
+      <path d="M-46 -22H46V22H-46Z" stroke-width="1.8"/>
+      <path d="M-24 0L-8 14L26 -14" stroke="#F3F0E8" stroke-width="5"/>
+    </g>
+    <!-- crossed-out still -->
+    <path d="M36 304L178 398M178 304L36 398" stroke="#3F3B33" stroke-width="1.6"/>
+  </g>
+
+  <!-- character sheet: face card -->
+  <g transform="translate(590 150) rotate(-4)" stroke-width="2">
+    <path d="M8 8H208V268H8Z" fill="url(#x)" opacity=".4" stroke="none"/>
+    <path d="M0 0H200V260H0Z" fill="#F3F0E8"/>
+    <path d="M100 60C140 60 150 100 146 130C142 170 122 196 100 196C78 196 58 170 54 130C50 100 60 60 100 60Z" fill="#F3F0E8" stroke-width="2.2"/>
+    <path d="M54 118C50 70 80 42 112 46C140 50 156 80 148 120C136 96 110 88 86 92C70 96 60 106 54 118Z" fill="url(#h)" stroke-width="1.8"/>
+    <path d="M80 136h14M110 136h14M100 146v20l-6 4M88 180c8 6 18 6 26 0" stroke-width="1.8"/>
+    <path d="M40 226H160" stroke="#6B665B" stroke-width="1.4"/>
+  </g>
+
+  <!-- character sheet: faceless outfit card, front and back -->
+  <g transform="translate(800 170) rotate(3)" stroke-width="2">
+    <path d="M8 8H258V288H8Z" fill="url(#x)" opacity=".4" stroke="none"/>
+    <path d="M0 0H250V280H0Z" fill="#F3F0E8"/>
+    <!-- front -->
+    <path d="M70 44a14 14 0 1 0 0.1 0" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 5"/>
+    <path d="M48 74H92L100 150H40Z" fill="url(#hl)" stroke-width="2"/>
+    <path d="M48 76L30 140M92 76L110 140M52 150L50 236M88 150L90 236M44 236h12M84 236h12" stroke-width="2"/>
+    <path d="M70 80V146" stroke-width="1.4"/>
+    <!-- back -->
+    <path d="M180 44a14 14 0 1 0 0.1 0" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 5"/>
+    <path d="M158 74H202L210 150H150Z" fill="url(#h)" stroke-width="2"/>
+    <path d="M158 76L140 140M202 76L220 140M162 150L160 236M198 150L200 236M154 236h12M194 236h12" stroke-width="2"/>
+    <path d="M125 30V250" stroke="#6B665B" stroke-width="1.2" stroke-dasharray="5 7"/>
+  </g>
+
+  <!-- voice card -->
+  <g transform="translate(640 470) rotate(-2)" stroke-width="2">
+    <path d="M6 6H306V96H6Z" fill="url(#x)" opacity=".4" stroke="none"/>
+    <path d="M0 0H300V90H0Z" fill="#F3F0E8"/>
+    <path d="M20 45h10v-14h10v34h10v-46h10v58h10v-40h10v22h10v-30h10v50h10v-36h10v20h10v-12h10v30h10v-22h10v8h10v-18h10v26h10v-10h10v6h10v-4h10" stroke-width="1.6"/>
+  </g>
+
+  <!-- video model box -->
+  <g transform="translate(1140 110)" stroke-width="2">
+    <path d="M8 8H228V158H8Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M0 0H220V150H0Z" fill="#F3F0E8" stroke-width="2.2"/>
+    <path d="M0 0H220V12H0Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <circle cx="110" cy="80" r="40" fill="url(#hl)" stroke-width="2"/>
+    <circle cx="110" cy="80" r="18" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M220 60L270 40V120L220 100" fill="#F3F0E8" stroke-width="2"/>
+  </g>
+
+  <!-- film strip from model down to phone -->
+  <g stroke-width="2">
+    <path d="M1240 262C1240 330 1180 360 1180 420" stroke-width="2"/>
+    <path d="M1300 262C1300 330 1240 360 1240 420" stroke-width="2"/>
+    <path d="M1244 280h52M1236 310h52M1222 340h50M1208 370h46M1196 400h46" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M1246 290h8v8h-8zM1284 290h8v8h-8zM1232 322h8v8h-8zM1272 322h8v8h-8zM1216 354h8v8h-8zM1254 354h8v8h-8z" stroke-width="1.2"/>
+  </g>
+
+  <!-- phone -->
+  <g transform="translate(1110 400)" stroke-width="2">
+    <path d="M8 8H208V238H8Z" fill="url(#x)" opacity=".4" stroke="none"/>
+    <path d="M20 0H180Q200 0 200 20V210Q200 230 180 230H20Q0 230 0 210V20Q0 0 20 0Z" fill="#F3F0E8" stroke-width="2.4"/>
+    <path d="M14 24H186V200H14Z" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M14 160H186" stroke="#6B665B" stroke-width="1.2"/>
+    <!-- walking figure with motion lines -->
+    <circle cx="104" cy="82" r="11" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M104 93V130M104 104L90 118M104 104L120 114M104 130L92 156M104 130L118 154" stroke-width="2"/>
+    <path d="M60 96h18M54 112h22M62 128h14" stroke="#B4431A" stroke-width="2"/>
+    <path d="M80 214h40" stroke-width="2"/>
+  </g>
+
+  <!-- arrows: wall to sheet, sheet to model -->
+  <path d="M510 260C540 240 560 240 580 252" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <path d="M566 242l16 10l-16 8" stroke="#3F3B33" stroke-width="1.8"/>
+  <path d="M1060 210C1090 180 1110 175 1132 182" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <path d="M1118 172l16 10l-16 8" stroke="#3F3B33" stroke-width="1.8"/>
+  <path d="M950 520C1010 540 1050 540 1096 520" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <path d="M1084 512l14 8l-16 6" stroke="#3F3B33" stroke-width="1.8"/>
+</g>
+</svg>

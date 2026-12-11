@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 660" width="1600" height="660" role="img" aria-labelledby="t d">
+<title id="t">One implementation, three thin wrappers</title>
+<desc id="d">Architecture diagram. On the left, one box of core logic. Three arrows fan out to three thin wrappers: a skill file that routes and sets rules, a CLI with a README that does the actions, and one MCP server that takes a category parameter, marked in rust. The skill and the CLI feed your own agent on your machine. The MCP server feeds other people's agents, read-only and rate limited.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M66 256H426V406H66Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M60 250H420V400H60Z" fill="#F3F0E8" stroke-width="2"/><path d="M60 250H420V262H60Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M586 66H986V186H586Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M580 60H980V180H580Z" fill="#F3F0E8" stroke-width="2"/><path d="M428 325C500 325 500 120 562 120" stroke="#17150F" stroke-width="2"/><path d="M562 112L576 120L562 128" stroke="#17150F" stroke-width="2"/><path d="M586 276H986V396H586Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M580 270H980V390H580Z" fill="#F3F0E8" stroke-width="2"/><path d="M428 325C500 325 500 330 562 330" stroke="#17150F" stroke-width="2"/><path d="M562 322L576 330L562 338" stroke="#17150F" stroke-width="2"/><path d="M586 486H986V606H586Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M580 480H980V600H580Z" fill="#F3F0E8" stroke-width="2"/><path d="M580 480H980V492H580Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M428 325C500 325 500 540 562 540" stroke="#17150F" stroke-width="2"/><path d="M562 532L576 540L562 548" stroke="#17150F" stroke-width="2"/><path d="M1146 156H1546V286H1146Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1140 150H1540V280H1140Z" fill="#F3F0E8" stroke-width="2"/><path d="M1146 476H1546V616H1146Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1140 470H1540V610H1140Z" fill="#F3F0E8" stroke-width="2"/><path d="M988 120C1060 120 1060 200 1124 200" stroke="#17150F" stroke-width="2"/><path d="M1124 192L1138 200L1124 208" stroke="#17150F" stroke-width="2"/><path d="M988 330C1060 330 1060 240 1124 240" stroke="#17150F" stroke-width="2"/><path d="M1124 232L1138 240L1124 248" stroke="#17150F" stroke-width="2"/><path d="M988 540H1124" stroke="#17150F" stroke-width="2"/><path d="M1124 532L1138 540L1124 548" stroke="#17150F" stroke-width="2"/></g>
+<text x="240" y="318" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Core logic</text>
+<text x="240" y="360" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one library, tested</text>
+<text x="780" y="114" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Skill</text>
+<text x="780" y="152" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">SKILL.md: routes, rules</text>
+<text x="780" y="324" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">CLI + README</text>
+<text x="780" y="362" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">actions, text output</text>
+<text x="780" y="534" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">One MCP server</text>
+<text x="780" y="572" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">category parameter</text>
+<text x="1340" y="208" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Your agent</text>
+<text x="1340" y="248" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">local, near-zero context</text>
+<text x="1340" y="530" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Others' agents</text>
+<text x="1340" y="572" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">read-only, rate limited</text>
+</svg>

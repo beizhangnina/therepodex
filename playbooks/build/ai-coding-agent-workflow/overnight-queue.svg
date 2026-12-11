@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" width="1600" height="620" role="img" aria-labelledby="t d">
+<title id="t">An overnight run from a queue</title>
+<desc id="d">Diagram: a QUEUE.md sheet with ticked and open items feeds a loop of four steps: take the next item, build and run its check, tick it and commit, write a five-line status, then take the next item. From the build step, a look gate in rust stops for a person to approve a screenshot. The run stops when the queue is done or after 40 turns.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M68 128H368V528H68Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M60 120H360V520H60Z" fill="#F3F0E8" stroke-width="2"/><path d="M94 220h26v26h-26z" fill="#F3F0E8" stroke-width="1.8"/><path d="M98 234l8 8l14-20" stroke="#17150F" stroke-width="2.2"/><path d="M140 234H310" stroke="#6B665B" stroke-width="1.4"/><path d="M94 268h26v26h-26z" fill="#F3F0E8" stroke-width="1.8"/><path d="M98 282l8 8l14-20" stroke="#17150F" stroke-width="2.2"/><path d="M140 282H280" stroke="#6B665B" stroke-width="1.4"/><path d="M94 316h26v26h-26z" fill="#F3F0E8" stroke-width="1.8"/><path d="M98 330l8 8l14-20" stroke="#17150F" stroke-width="2.2"/><path d="M140 330H250" stroke="#6B665B" stroke-width="1.4"/><path d="M94 364h26v26h-26z" fill="#F3F0E8" stroke-width="1.8"/><path d="M140 378H310" stroke="#6B665B" stroke-width="1.4"/><path d="M94 412h26v26h-26z" fill="#F3F0E8" stroke-width="1.8"/><path d="M140 426H280" stroke="#6B665B" stroke-width="1.4"/><path d="M94 460h26v26h-26z" fill="#F3F0E8" stroke-width="1.8"/><path d="M140 474H250" stroke="#6B665B" stroke-width="1.4"/><path d="M476 126H776V246H476Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M470 120H770V240H470Z" fill="#F3F0E8" stroke-width="2"/><path d="M876 126H1176V246H876Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M870 120H1170V240H870Z" fill="#F3F0E8" stroke-width="2"/><path d="M876 406H1176V526H876Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M870 400H1170V520H870Z" fill="#F3F0E8" stroke-width="2"/><path d="M476 406H776V526H476Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M470 400H770V520H470Z" fill="#F3F0E8" stroke-width="2"/><path d="M364 300C410 300 410 180 462 180" stroke="#17150F" stroke-width="2"/><path d="M452 172L466 180L452 188" stroke="#17150F" stroke-width="2"/><path d="M774 180H862" stroke="#17150F" stroke-width="2"/><path d="M852 172L866 180L852 188" stroke="#17150F" stroke-width="2"/><path d="M1020 246V392" stroke="#17150F" stroke-width="2"/><path d="M1012 382L1020 396L1028 382" stroke="#17150F" stroke-width="2"/><path d="M866 460H778" stroke="#17150F" stroke-width="2"/><path d="M788 452L774 460L788 468" stroke="#17150F" stroke-width="2"/><path d="M620 394V248" stroke="#17150F" stroke-width="2"/><path d="M612 258L620 244L628 258" stroke="#17150F" stroke-width="2"/><path d="M1276 126H1566V246H1276Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1270 120H1560V240H1270Z" fill="#F3F0E8" stroke-width="2"/><path d="M1270 120H1560V132H1270Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1176 180H1262" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M1252 172L1266 180L1252 188" stroke="#B4431A" stroke-width="2"/><path d="M1276 406H1566V526H1276Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1270 400H1560V520H1270Z" fill="#F3F0E8" stroke-width="2"/><path d="M1176 460H1262" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M1252 452L1266 460L1252 468" stroke="#17150F" stroke-width="1.8"/></g>
+<text x="210" y="172" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">QUEUE.md</text>
+<text x="620" y="172" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Take next</text>
+<text x="620" y="210" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">item</text>
+<text x="1020" y="172" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Build + run</text>
+<text x="1020" y="210" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">its check</text>
+<text x="1020" y="452" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Tick +</text>
+<text x="1020" y="490" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">commit</text>
+<text x="620" y="452" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Write a</text>
+<text x="620" y="490" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">5-line status</text>
+<text x="1415" y="172" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Look gate</text>
+<text x="1415" y="210" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">person approves</text>
+<text x="1415" y="450" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Stop</text>
+<text x="1415" y="488" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">done or 40 turns</text>
+<text x="800" y="592" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">each pass: tick, commit, status, then the next item in the same turn</text>
+</svg>

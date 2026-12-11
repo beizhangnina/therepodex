@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Landing pages and DESIGN.md with AI agents</title>
+<desc id="d">Sketchbook ink drawing: on the left a DESIGN.md sheet pinned with a clip, showing three color swatches (paper, ink and one rust accent), a type scale of shrinking lines and a 4px grid ruler. A dashed arrow leads to a large browser window in the middle with a floating pill nav, a big two-line headline ending in a curly italic stroke, a hatched photo hero with hills, one rust call-to-action button and numbered sections. A second arrow leads to a phone on the right showing the same page, narrower.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- desk lines -->
+  <path d="M90 650H1510" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M170 662H1430" stroke="#D8D2C4" stroke-width="1"/>
+
+  <!-- DESIGN.md sheet -->
+  <g transform="translate(110 150) rotate(-4)" stroke-width="2">
+    <path d="M10 10H300V450H10Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M0 0H290V440H0Z" fill="#F3F0E8"/>
+    <path d="M110 -14H180V14H110Z" fill="url(#hl)" stroke-width="1.8"/>
+    <!-- title scribble -->
+    <path d="M24 44H170" stroke-width="3"/>
+    <path d="M24 66H120" stroke="#6B665B" stroke-width="1.4"/>
+    <!-- swatches -->
+    <path d="M24 92H84V152H24Z" fill="#F3F0E8"/>
+    <path d="M98 92H158V152H98Z" fill="url(#h)"/>
+    <path d="M172 92H232V152H172Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <path d="M172 92H232V152H172Z"/>
+    <path d="M24 166H70M98 166H144M172 166H218" stroke="#6B665B" stroke-width="1.3"/>
+    <!-- type scale -->
+    <path d="M24 204H230" stroke-width="7"/>
+    <path d="M24 236H190" stroke-width="4.5"/>
+    <path d="M24 262H160" stroke-width="3"/>
+    <path d="M24 284H200M24 300H180M24 316H210" stroke="#6B665B" stroke-width="1.4"/>
+    <!-- 4px grid ruler -->
+    <path d="M24 370H266" stroke-width="1.8"/>
+    <path d="M24 370v-14M44 370v-8M64 370v-8M84 370v-14M104 370v-8M124 370v-8M144 370v-14M164 370v-8M184 370v-8M204 370v-14M224 370v-8M244 370v-8M264 370v-14" stroke-width="1.4"/>
+    <path d="M24 396H140M24 414H200" stroke="#6B665B" stroke-width="1.4"/>
+  </g>
+
+  <!-- arrow sheet to browser -->
+  <path d="M420 330C450 300 470 300 494 312" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <path d="M480 302l16 10l-16 8" stroke="#3F3B33" stroke-width="1.8"/>
+
+  <!-- browser window -->
+  <g transform="translate(520 110)" stroke-width="2">
+    <path d="M10 10H720V510H10Z" fill="url(#x)" opacity=".4" stroke="none"/>
+    <path d="M0 0H710V500H0Z" fill="#F3F0E8"/>
+    <path d="M0 0H710V36H0Z" fill="url(#hl)"/>
+    <path d="M0 36H710" stroke-width="2"/>
+    <circle cx="22" cy="18" r="6"/><circle cx="42" cy="18" r="6"/><circle cx="62" cy="18" r="6"/>
+    <path d="M120 10H560V26H120Z" fill="#F3F0E8" stroke-width="1.4"/>
+    <!-- floating pill nav -->
+    <path d="M250 56H460A16 16 0 0 1 460 88H250A16 16 0 0 1 250 56Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M262 72H300M318 72H356M374 72H412" stroke="#6B665B" stroke-width="1.6"/>
+    <circle cx="444" cy="72" r="5" fill="#B4431A" stroke="none"/>
+    <!-- eyebrow -->
+    <path d="M60 120H170" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 5"/>
+    <!-- big headline -->
+    <path d="M60 156H390" stroke-width="12"/>
+    <path d="M60 196H270" stroke-width="12"/>
+    <path d="M290 204c10-26 26-30 36-20c-8 6-14 16-2 22c14 4 30-8 44-22" stroke-width="5"/>
+    <!-- body lines -->
+    <path d="M60 232H300M60 250H270" stroke="#6B665B" stroke-width="1.6"/>
+    <!-- CTA -->
+    <path d="M60 274H200A18 18 0 0 1 200 310H60A18 18 0 0 1 60 274Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <path d="M60 274H200A18 18 0 0 1 200 310H60A18 18 0 0 1 60 274Z" stroke-width="1.8"/>
+    <path d="M90 292H170" stroke="#F3F0E8" stroke-width="2.4"/>
+    <!-- photo hero -->
+    <path d="M440 110H670V320H440Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M440 260C490 200 530 210 560 240C590 200 630 190 670 230V320H440Z" fill="url(#h)" stroke-width="1.6"/>
+    <circle cx="610" cy="160" r="20" stroke-width="1.6"/>
+    <!-- numbered sections -->
+    <path d="M40 350H670" stroke="#6B665B" stroke-width="1.2"/>
+    <g stroke-width="1.8">
+      <path d="M60 380H240V470H60Z" fill="#F3F0E8"/>
+      <path d="M265 380H445V470H265Z" fill="#F3F0E8"/>
+      <path d="M470 380H650V470H470Z" fill="#F3F0E8"/>
+      <path d="M76 396h10v18M76 414h16" stroke-width="1.6"/>
+      <path d="M281 396h14l-14 18h16" stroke-width="1.6"/>
+      <path d="M486 396h14l-8 8c10 0 10 12 0 12h-6" stroke-width="1.6"/>
+      <path d="M76 438H210M76 454H180M281 438H415M281 454H385M486 438H620M486 454H590" stroke="#6B665B" stroke-width="1.3"/>
+    </g>
+  </g>
+
+  <!-- arrow browser to phone -->
+  <path d="M1248 300C1278 274 1300 274 1320 288" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <path d="M1306 278l16 10l-16 8" stroke="#3F3B33" stroke-width="1.8"/>
+
+  <!-- phone -->
+  <g transform="translate(1330 170) rotate(4)" stroke-width="2">
+    <path d="M10 10H200V430H10Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M24 0H166A24 24 0 0 1 190 24V396A24 24 0 0 1 166 420H24A24 24 0 0 1 0 396V24A24 24 0 0 1 24 0Z" fill="#F3F0E8"/>
+    <path d="M70 14H120" stroke-width="3"/>
+    <path d="M50 38H140A10 10 0 0 1 140 58H50A10 10 0 0 1 50 38Z" stroke-width="1.5"/>
+    <path d="M22 90H160" stroke-width="8"/>
+    <path d="M22 116H110" stroke-width="8"/>
+    <path d="M118 120c6-14 16-16 22-10c-6 4-6 10 2 12c8 0 14-6 20-12" stroke-width="3"/>
+    <path d="M22 144H150M22 158H130" stroke="#6B665B" stroke-width="1.3"/>
+    <path d="M22 176H110A12 12 0 0 1 110 200H22A12 12 0 0 1 22 176Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <path d="M22 176H110A12 12 0 0 1 110 200H22A12 12 0 0 1 22 176Z" stroke-width="1.6"/>
+    <path d="M22 220H168V330H22Z" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M22 300C52 268 80 274 96 288C116 266 144 262 168 284V330H22Z" fill="url(#h)" stroke-width="1.4"/>
+    <path d="M22 350H168V396H22Z" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M34 366h8v16M34 382h12" stroke-width="1.4"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" width="1600" height="620" role="img" aria-labelledby="t d">
+<title id="t">The walk-in check every building passes</title>
+<desc id="d">Diagram: five steps left to right. 1 Set the scale: camera, unit and door height. 2 Place the building three ways: flat, rotated and on a slope. 3 Walk a villager from the street to the door (marked in rust). 4 Save, reload and walk it again. 5 Check the build animation: its last frame matches the loaded building. A rust arrow loops from step 3 back to step 1 when the villager is blocked.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M30 176H292V376H30Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M24 170H286V370H24Z" fill="#F3F0E8" stroke-width="2"/><path d="M294 270.0H330" stroke="#17150F" stroke-width="2.2"/><path d="M318 278.0L330 270.0L318 262.0" stroke="#17150F" stroke-width="2.2"/><path d="M344 176H606V376H344Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M338 170H600V370H338Z" fill="#F3F0E8" stroke-width="2"/><path d="M608 270.0H644" stroke="#17150F" stroke-width="2.2"/><path d="M632 278.0L644 270.0L632 262.0" stroke="#17150F" stroke-width="2.2"/><path d="M658 176H920V376H658Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M652 170H914V370H652Z" fill="#F3F0E8" stroke-width="2"/><path d="M652 170H914V182H652Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M922 270.0H958" stroke="#17150F" stroke-width="2.2"/><path d="M946 278.0L958 270.0L946 262.0" stroke="#17150F" stroke-width="2.2"/><path d="M972 176H1234V376H972Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M966 170H1228V370H966Z" fill="#F3F0E8" stroke-width="2"/><path d="M1236 270.0H1272" stroke="#17150F" stroke-width="2.2"/><path d="M1260 278.0L1272 270.0L1260 262.0" stroke="#17150F" stroke-width="2.2"/><path d="M1286 176H1548V376H1286Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1280 170H1542V370H1280Z" fill="#F3F0E8" stroke-width="2"/><path d="M783.0 380C783.0 500 155.0 500 155.0 384" stroke="#B4431A" stroke-width="2.2" stroke-dasharray="9 8"/><path d="M147.0 398L155.0 382L163.0 398" stroke="#B4431A" stroke-width="2.2"/></g>
+<text x="155.0" y="220" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">1</text>
+<text x="155.0" y="266" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Set the scale</text>
+<text x="155.0" y="310" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">camera, unit,</text>
+<text x="155.0" y="342" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">door height</text>
+<text x="469.0" y="220" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">2</text>
+<text x="469.0" y="266" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Place 3 ways</text>
+<text x="469.0" y="310" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">flat, rotated,</text>
+<text x="469.0" y="342" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">on a slope</text>
+<text x="783.0" y="220" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">3</text>
+<text x="783.0" y="266" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Walk to door</text>
+<text x="783.0" y="310" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">street to door,</text>
+<text x="783.0" y="342" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no blocked steps</text>
+<text x="1097.0" y="220" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">4</text>
+<text x="1097.0" y="266" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Save, reload</text>
+<text x="1097.0" y="310" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">walk it again</text>
+<text x="1411.0" y="220" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">5</text>
+<text x="1411.0" y="266" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Build anim</text>
+<text x="1411.0" y="310" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">last frame =</text>
+<text x="1411.0" y="342" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">loaded building</text>
+<text x="469.0" y="540" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">villager blocked: fix scale or door first</text>
+<text x="800" y="92" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Every building passes this before it gets detail</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">Three routes to sprites that do not drift</title>
+<desc id="d">Pipeline diagram. Code route: pixelcore draws a procedural scene, then the palette is locked. Art route (marked in rust): one approved master reference, then Agent Sprite Forge or SpriteKiln for frames, Pixel Snapper to fix the grid and palette, and Sprite Normals so lights affect the sprite. Props: four views go through sprite-stacking for a rotatable pseudo-3D sprite. All three end in sprite sheets with a source list, sent to the engine.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+<path d="M46 106H296V206H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 100H290V200H40Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M296 150H332" stroke="#17150F" stroke-width="2"/><path d="M330 158L346 150L330 142" stroke="#17150F" stroke-width="2"/>
+<path d="M356 106H606V206H356Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M350 100H600V200H350Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M606 150H1282" stroke="#17150F" stroke-width="2"/><path d="M1280 158L1296 150L1280 142" stroke="#17150F" stroke-width="2"/>
+<path d="M46 306H296V406H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 300H290V400H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M40 300H290V312H40Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+<path d="M296 350H332" stroke="#17150F" stroke-width="2"/><path d="M330 358L346 350L330 342" stroke="#17150F" stroke-width="2"/>
+<path d="M356 306H606V406H356Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M350 300H600V400H350Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M606 350H642" stroke="#17150F" stroke-width="2"/><path d="M640 358L656 350L640 342" stroke="#17150F" stroke-width="2"/>
+<path d="M666 306H916V406H666Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M660 300H910V400H660Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M916 350H952" stroke="#17150F" stroke-width="2"/><path d="M950 358L966 350L950 342" stroke="#17150F" stroke-width="2"/>
+<path d="M976 306H1226V406H976Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M970 300H1220V400H970Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M1226 350H1282" stroke="#17150F" stroke-width="2"/><path d="M1280 358L1296 350L1280 342" stroke="#17150F" stroke-width="2"/>
+<path d="M46 506H296V606H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 500H290V600H40Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M296 550H332" stroke="#17150F" stroke-width="2"/><path d="M330 558L346 550L330 542" stroke="#17150F" stroke-width="2"/>
+<path d="M356 506H606V606H356Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M350 500H600V600H350Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M606 550H1282" stroke="#17150F" stroke-width="2"/><path d="M1280 558L1296 550L1280 542" stroke="#17150F" stroke-width="2"/>
+<path d="M1306 96H1566V616H1306Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1300 90H1560V610H1300Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M1330 130H1374V190H1330Z" fill="url(#hl)" stroke-width="1.6"/><path d="M1344 146h16v14h-16zM1342 162h20v16h-20z" fill="#17150F" stroke="none"/><path d="M1382 130H1426V190H1382Z" fill="url(#hl)" stroke-width="1.6"/><path d="M1396 146h16v14h-16zM1394 162h20v16h-20z" fill="#17150F" stroke="none"/><path d="M1434 130H1478V190H1434Z" fill="url(#hl)" stroke-width="1.6"/><path d="M1448 146h16v14h-16zM1446 162h20v16h-20z" fill="#17150F" stroke="none"/><path d="M1486 130H1530V190H1486Z" fill="url(#hl)" stroke-width="1.6"/><path d="M1500 146h16v14h-16zM1498 162h20v16h-20z" fill="#17150F" stroke="none"/>
+</g>
+<text x="40" y="80" text-anchor="start" font-size="24" font-weight="600" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">Code route</text>
+<text x="165.0" y="146" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">pixelcore</text>
+<text x="165.0" y="180" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">procedural scene</text>
+<text x="475.0" y="146" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">palette lock</text>
+<text x="475.0" y="180" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">quantize light</text>
+<text x="40" y="280" text-anchor="start" font-size="24" font-weight="600" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">Art route</text>
+<text x="165.0" y="346" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">master ref</text>
+<text x="165.0" y="380" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one approved art</text>
+<text x="475.0" y="346" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Sprite Forge</text>
+<text x="475.0" y="380" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">or SpriteKiln</text>
+<text x="785.0" y="346" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Pixel Snapper</text>
+<text x="785.0" y="380" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">grid + palette</text>
+<text x="1095.0" y="346" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Sprite Normals</text>
+<text x="1095.0" y="380" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">so light hits</text>
+<text x="40" y="480" text-anchor="start" font-size="24" font-weight="600" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">Props</text>
+<text x="165.0" y="546" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">four views</text>
+<text x="165.0" y="580" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">top, side, front</text>
+<text x="475.0" y="546" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">sprite-stacking</text>
+<text x="475.0" y="580" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">pseudo-3D</text>
+<text x="1430" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Sprite</text>
+<text x="1430" y="340" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">sheets</text>
+<text x="1430" y="390" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">+ source list</text>
+<text x="1430" y="424" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">to the engine</text>
+<text x="800" y="680" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one master reference and one palette for every frame</text>
+</svg>

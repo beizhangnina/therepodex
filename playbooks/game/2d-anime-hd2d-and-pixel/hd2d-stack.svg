@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">What makes HD-2D: five layers</title>
+<desc id="d">Layer diagram, top to bottom as the camera sees them: tilt-shift blur that softens the top and bottom of the frame, bloom on lamps and magic, dynamic lights for torches and time of day, pixel sprites with normal maps so they catch the light (marked in rust), and the 3D world, where smooth shading is fine.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 90H760L700 160H140Z" fill="#F3F0E8" stroke-width="2"/><path d="M200 90H760L700 160H140Z" fill="url(#hl)" opacity=".55" stroke="none"/><path d="M780 125H840" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 6"/>
+<path d="M200 205H760L700 275H140Z" fill="#F3F0E8" stroke-width="2"/><path d="M200 205H760L700 275H140Z" fill="url(#hl)" opacity=".55" stroke="none"/><path d="M780 240H840" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 6"/>
+<path d="M200 320H760L700 390H140Z" fill="#F3F0E8" stroke-width="2"/><path d="M200 320H760L700 390H140Z" fill="url(#h)" opacity=".55" stroke="none"/><path d="M780 355H840" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 6"/>
+<path d="M200 435H760L700 505H140Z" fill="#F3F0E8" stroke-width="2"/><path d="M200 435H760L750 447H190Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M320 457h20v14h-20zM316 471h28v20h-28z" fill="#17150F" stroke="none"/><path d="M390 457h20v14h-20zM386 471h28v20h-28z" fill="#17150F" stroke="none"/><path d="M460 457h20v14h-20zM456 471h28v20h-28z" fill="#17150F" stroke="none"/><path d="M530 457h20v14h-20zM526 471h28v20h-28z" fill="#17150F" stroke="none"/><path d="M600 457h20v14h-20zM596 471h28v20h-28z" fill="#17150F" stroke="none"/><path d="M780 470H840" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 6"/>
+<path d="M200 550H760L700 620H140Z" fill="#F3F0E8" stroke-width="2"/><path d="M200 550H760L700 620H140Z" fill="url(#x)" opacity=".55" stroke="none"/><path d="M780 585H840" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="4 6"/>
+<path d="M60 70c20-24 60-24 80 0c-20 24-60 24-80 0z" fill="#F3F0E8" stroke-width="2"/><circle cx="100" cy="70" r="9" fill="#17150F" stroke="none"/><path d="M100 96V640" stroke="#6B665B" stroke-width="1.6" stroke-dasharray="6 8"/><path d="M92 626L100 640L108 626" stroke="#6B665B" stroke-width="1.6"/>
+</g>
+<text x="860" y="120" text-anchor="start" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Tilt-shift blur</text>
+<text x="860" y="154" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">top and bottom of frame go soft</text>
+<text x="860" y="235" text-anchor="start" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Bloom</text>
+<text x="860" y="269" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">lamps and magic glow</text>
+<text x="860" y="350" text-anchor="start" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Dynamic lights</text>
+<text x="860" y="384" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">torches, day and night</text>
+<text x="860" y="465" text-anchor="start" font-size="30" font-weight="600" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Pixel sprites + normals</text>
+<text x="860" y="499" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">sprites catch the light</text>
+<text x="860" y="580" text-anchor="start" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">3D world</text>
+<text x="860" y="614" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">smooth shading is fine here</text>
+</svg>

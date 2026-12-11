@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-labelledby="t d">
+<title id="t">Car hard points before the body</title>
+<desc id="d">Side profile of a car drawn in metres with +Y up and +Z toward the nose. Dimension lines mark the length (4.2 m), the wheelbase in rust (2.6 m), the roof height and the tire radius. A panel on the right lists what one steering value drives: front wheels, uprights, steering wheel and the driver hands.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M120 470H1080" stroke="#D8D2C4" stroke-width="1.6"/><path d="M200 420L210 360C220 340 260 330 330 326L470 300C530 250 600 236 700 236H780C850 236 900 270 940 316L1010 330C1040 336 1050 360 1050 390V420Z" fill="#F3F0E8" stroke-width="2.4"/><path d="M500 300L560 252H690V300ZM710 252H790C830 252 860 276 885 300H710Z" fill="url(#hl)" stroke-width="1.8"/><circle cx="340" cy="420" r="50" fill="url(#h)" stroke-width="2.4"/><circle cx="340" cy="420" r="18" fill="#F3F0E8" stroke-width="2"/><circle cx="900" cy="420" r="50" fill="url(#h)" stroke-width="2.4"/><circle cx="900" cy="420" r="18" fill="#F3F0E8" stroke-width="2"/><path d="M340 530H900M340 518V542M900 518V542" stroke="#B4431A" stroke-width="2"/><path d="M200 200H1050M200 188V212M1050 188V212" stroke="#3F3B33" stroke-width="1.8"/><path d="M1110 236V470M1098 236H1122M1098 470H1122" stroke="#3F3B33" stroke-width="1.8"/><path d="M340 420L376 384" stroke="#17150F" stroke-width="1.8"/><path d="M240 150V90" stroke-width="2.2"/><path d="M232 104L240 88L248 104" stroke-width="2.2"/><path d="M240 150H160" stroke-width="2.2"/><path d="M174 142L158 150L174 158" stroke-width="2.2"/><path d="M1246 126H1566V456H1246Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1240 120H1560V450H1240Z" fill="#F3F0E8" stroke-width="2"/><path d="M1270 222H1300" stroke="#3F3B33" stroke-width="1.8"/><path d="M1292 216L1302 222L1292 228" stroke="#3F3B33" stroke-width="1.8"/><path d="M1270 278H1300" stroke="#3F3B33" stroke-width="1.8"/><path d="M1292 272L1302 278L1292 284" stroke="#3F3B33" stroke-width="1.8"/><path d="M1270 334H1300" stroke="#3F3B33" stroke-width="1.8"/><path d="M1292 328L1302 334L1292 340" stroke="#3F3B33" stroke-width="1.8"/><path d="M1270 390H1300" stroke="#3F3B33" stroke-width="1.8"/><path d="M1292 384L1302 390L1292 396" stroke="#3F3B33" stroke-width="1.8"/></g>
+<text x="240" y="78" text-anchor="middle" font-size="22" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">+Y up</text>
+<text x="146" y="158" text-anchor="end" font-size="22" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">+Z nose</text>
+<text x="625" y="180" text-anchor="middle" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">length 4.2 m</text>
+<text x="620" y="575" text-anchor="middle" font-size="24" font-weight="600" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">wheelbase 2.6 m</text>
+<text x="1140" y="360" text-anchor="start" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">roof</text>
+<text x="1140" y="392" text-anchor="start" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">height</text>
+<text x="268" y="370" text-anchor="end" font-size="22" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">tire r</text>
+<text x="1400" y="175" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one steer value</text>
+<text x="1316" y="230" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">front wheels</text>
+<text x="1316" y="286" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">uprights</text>
+<text x="1316" y="342" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">steering wheel</text>
+<text x="1316" y="398" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">driver hands</text>
+</svg>

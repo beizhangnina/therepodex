@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">The Article skeleton</title>
+<desc id="d">Diagram of the X Article structure. Packaging first, which takes half the time: a title with result, time and tool; a banner with the big result on a dark background; a share post of three short lines. Then the story with real, dated numbers in six steps: before and after, an honest note, where I started, the day I got help, day by day, what it does now. It ends with a list readers can copy, then one link and one question.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M86 98H506V228H86Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M80 92H500V222H80Z" fill="#F3F0E8" stroke-width="2"/><path d="M80 92H500V104H80Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M506 157H554" stroke="#17150F" stroke-width="2.2"/><path d="M540 165L554 157L540 149" stroke="#17150F" stroke-width="2.2"/><path d="M566 98H986V228H566Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M560 92H980V222H560Z" fill="#F3F0E8" stroke-width="2"/><path d="M986 157H1034" stroke="#17150F" stroke-width="2.2"/><path d="M1020 165L1034 157L1020 149" stroke="#17150F" stroke-width="2.2"/><path d="M1046 98H1466V228H1046Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1040 92H1460V222H1040Z" fill="#F3F0E8" stroke-width="2"/><path d="M86 348H292V518H86Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M80 342H286V512H80Z" fill="#F3F0E8" stroke-width="2"/><path d="M290 427H322" stroke="#17150F" stroke-width="2"/><path d="M308 435L322 427L308 419" stroke="#17150F" stroke-width="2"/><path d="M332 348H538V518H332Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M326 342H532V512H326Z" fill="#F3F0E8" stroke-width="2"/><path d="M536 427H568" stroke="#17150F" stroke-width="2"/><path d="M554 435L568 427L554 419" stroke="#17150F" stroke-width="2"/><path d="M578 348H784V518H578Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M572 342H778V512H572Z" fill="#F3F0E8" stroke-width="2"/><path d="M782 427H814" stroke="#17150F" stroke-width="2"/><path d="M800 435L814 427L800 419" stroke="#17150F" stroke-width="2"/><path d="M824 348H1030V518H824Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M818 342H1024V512H818Z" fill="#F3F0E8" stroke-width="2"/><path d="M1028 427H1060" stroke="#17150F" stroke-width="2"/><path d="M1046 435L1060 427L1046 419" stroke="#17150F" stroke-width="2"/><path d="M1070 348H1276V518H1070Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1064 342H1270V512H1064Z" fill="#F3F0E8" stroke-width="2"/><path d="M1274 427H1306" stroke="#17150F" stroke-width="2"/><path d="M1292 435L1306 427L1292 419" stroke="#17150F" stroke-width="2"/><path d="M1316 348H1522V518H1316Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1310 342H1516V512H1310Z" fill="#F3F0E8" stroke-width="2"/><path d="M86 616H726V706H86Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M80 610H720V700H80Z" fill="#F3F0E8" stroke-width="2"/><path d="M726 655H834" stroke="#17150F" stroke-width="2.2"/><path d="M820 663L834 655L820 647" stroke="#17150F" stroke-width="2.2"/><path d="M846 616H1526V706H846Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M840 610H1520V700H840Z" fill="#F3F0E8" stroke-width="2"/><path d="M840 610H1520V622H840Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/></g>
+<text x="80" y="66" text-anchor="start" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">PACKAGING: half the time</text>
+<text x="290" y="152" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Title</text>
+<text x="290" y="192" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">result, time, tool</text>
+<text x="770" y="152" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Banner</text>
+<text x="770" y="192" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">big result, dark</text>
+<text x="1250" y="152" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Share post</text>
+<text x="1250" y="192" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">3 short lines</text>
+<text x="80" y="316" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">THE STORY: real numbers, with dates</text>
+<text x="183" y="384" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">1</text>
+<text x="183" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Before</text>
+<text x="183" y="472" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">and after</text>
+<text x="429" y="384" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">2</text>
+<text x="429" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Honest</text>
+<text x="429" y="472" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">note</text>
+<text x="675" y="384" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">3</text>
+<text x="675" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Where I</text>
+<text x="675" y="472" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">started</text>
+<text x="921" y="384" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">4</text>
+<text x="921" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">The day I</text>
+<text x="921" y="472" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">got help</text>
+<text x="1167" y="384" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">5</text>
+<text x="1167" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Day by</text>
+<text x="1167" y="472" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">day</text>
+<text x="1413" y="384" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">6</text>
+<text x="1413" y="434" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What it</text>
+<text x="1413" y="472" text-anchor="middle" font-size="28" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">does now</text>
+<text x="80" y="586" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">THE END</text>
+<text x="400" y="666" text-anchor="middle" font-size="29" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A list readers can copy</text>
+<text x="1180" y="666" text-anchor="middle" font-size="29" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">One link, one question</text>
+</svg>

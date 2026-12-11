@@ -301,6 +301,7 @@ export async function build({ now = Date.now() } = {}) {
   }
   const useIndexLD = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Use cases | TheRepodex', url: `${SITE}/use/`, inLanguage: 'en',
     mainEntity: { '@type': 'ItemList', numberOfItems: useCases.length, itemListElement: useCases.map((u, k) => ({ '@type': 'ListItem', position: k + 1, name: u.title, url: SITE + usePath(u) })) } };
+  await mkdir(join(DIST, 'use'), { recursive: true });
   await writeFile(join(DIST, 'use', 'index.html'), fill(await readFile(join(SRC, 'use-index.html'), 'utf8'), {
     V, PAGE: 'use-index', SOURCE_LINK: sourceLink, N: String(useCases.length), GOALS: useCases.map((u, i) => goalItem(u, i, false, true)).join(''),
     INTRO: 'Start from what you want to make. Each page walks through the job step by step, with the open-source repos worth using at each step and why.',

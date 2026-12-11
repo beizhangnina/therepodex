@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 680" width="1600" height="680" role="img" aria-labelledby="t d">
+<title id="t">The weekly loop: find, draft, publish, watch</title>
+<desc id="d">Diagram: four boxes left to right. Find non-brand opportunities in four tracks, Draft one rolling diff, Publish where a person clicks once (marked in rust), and Watch for 14 days. A rust arrow from Watch back to Draft reads roll back on a drop of 25 percent or more; a dotted arrow from Watch back to Find closes the weekly loop.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+<path d="M126 206H426V356H126Z" fill="url(#x)" opacity=".45" stroke="none"/>
+<path d="M120 200H420V350H120Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M430 275H470" stroke="#17150F" stroke-width="2"/>
+<path d="M456 267L470 275L456 283" stroke="#17150F" stroke-width="2"/>
+<path d="M486 206H786V356H486Z" fill="url(#x)" opacity=".45" stroke="none"/>
+<path d="M480 200H780V350H480Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M790 275H830" stroke="#17150F" stroke-width="2"/>
+<path d="M816 267L830 275L816 283" stroke="#17150F" stroke-width="2"/>
+<path d="M846 206H1146V356H846Z" fill="url(#x)" opacity=".45" stroke="none"/>
+<path d="M840 200H1140V350H840Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M840 200H1140V212H840Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+<path d="M1150 275H1190" stroke="#17150F" stroke-width="2"/>
+<path d="M1176 267L1190 275L1176 283" stroke="#17150F" stroke-width="2"/>
+<path d="M1206 206H1506V356H1206Z" fill="url(#x)" opacity=".45" stroke="none"/>
+<path d="M1200 200H1500V350H1200Z" fill="#F3F0E8" stroke-width="2"/>
+<path d="M1350 358C1350 470 270 470 270 362" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/>
+<path d="M262 376L270 360L278 376" stroke="#17150F" stroke-width="1.8"/>
+<path d="M1350 192C1350 80 630 80 630 188" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/>
+<path d="M622 174L630 190L638 174" stroke="#B4431A" stroke-width="2"/>
+</g>
+<text x="270" y="262" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Find</text>
+<text x="270" y="306" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">non-brand, 4 tracks</text>
+<text x="630" y="262" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Draft</text>
+<text x="630" y="306" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one rolling diff</text>
+<text x="990" y="262" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Publish</text>
+<text x="990" y="306" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">a person clicks once</text>
+<text x="1350" y="262" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Watch</text>
+<text x="1350" y="306" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">14 days</text>
+<text x="810" y="500" text-anchor="middle" font-size="24" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">next week: fresh Search Console data</text>
+<text x="990" y="66" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">drop of 25% or more: roll back</text>
+<text x="800" y="590" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">The agent never edits robots.txt, noindex, or pages with traffic</text>
+<text x="800" y="630" text-anchor="middle" font-size="24" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">No data yet means waiting_for_data, not zero</text>
+</svg>

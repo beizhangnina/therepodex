@@ -20,7 +20,7 @@ dist/
 data/repos.raw.json
 data/repos.generated.json
 # Design working files
-design/
+/design/
 
 # Local planning doc (mentions private vault paths)
 MASTER-PLAN-5-DOMAIN-FLYWHEEL.md

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" role="img" aria-labelledby="t d">
+<title id="t">A feature demo as one event timeline</title>
+<desc id="d">Timeline at 30 frames per second from frame 60 to 240. Events: frame 90 card settles, 120 cursor moves, 150 cursor on the button, 165 press, 180 result appears, 204 the result is readable and held to 240 (hatched). Under the axis, the sound row puts a click on frame 165 and a reveal sound on frame 180, both in rust.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M140.0 300H1500.0" stroke="#17150F" stroke-width="2.2" fill="none"/><path d="M367 166V292" stroke="#6B665B" stroke-width="1.4" fill="none" stroke-dasharray="5 6"/><path d="M360 300a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" stroke="#17150F" stroke-width="1.8" fill="#F3F0E8"/><path d="M593 230V292" stroke="#6B665B" stroke-width="1.4" fill="none" stroke-dasharray="5 6"/><path d="M586 300a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" stroke="#17150F" stroke-width="1.8" fill="#F3F0E8"/><path d="M820 166V292" stroke="#6B665B" stroke-width="1.4" fill="none" stroke-dasharray="5 6"/><path d="M813 300a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" stroke="#17150F" stroke-width="1.8" fill="#F3F0E8"/><path d="M933 230V292" stroke="#6B665B" stroke-width="1.4" fill="none" stroke-dasharray="5 6"/><path d="M926 300a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" stroke="#17150F" stroke-width="1.8" fill="#F3F0E8"/><path d="M1047 166V292" stroke="#6B665B" stroke-width="1.4" fill="none" stroke-dasharray="5 6"/><path d="M1040 300a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" stroke="#17150F" stroke-width="1.8" fill="#F3F0E8"/><path d="M1228 230V292" stroke="#6B665B" stroke-width="1.4" fill="none" stroke-dasharray="5 6"/><path d="M1221 300a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" stroke="#17150F" stroke-width="1.8" fill="#F3F0E8"/><path d="M1238.0 284H1500.0V316H1238.0Z" stroke="#17150F" stroke-width="1.6" fill="url(#hl)"/><path d="M933 352V392" stroke="#B4431A" stroke-width="1.6" fill="none" stroke-dasharray="4 5"/><path d="M919 398h8l10-8v24l-10-8h-8z" stroke="#B4431A" stroke-width="1.8" fill="#B4431A"/><path d="M1047 352V392" stroke="#B4431A" stroke-width="1.6" fill="none" stroke-dasharray="4 5"/><path d="M1033 398h8l10-8v24l-10-8h-8z" stroke="#B4431A" stroke-width="1.8" fill="#B4431A"/></g>
+<text x="367" y="150" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">card settles</text>
+<text x="367" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">90</text>
+<text x="593" y="214" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">cursor moves</text>
+<text x="593" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">120</text>
+<text x="820" y="150" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">on button</text>
+<text x="820" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">150</text>
+<text x="933" y="214" text-anchor="middle" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">press</text>
+<text x="933" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">165</text>
+<text x="1047" y="150" text-anchor="middle" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">result</text>
+<text x="1047" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">180</text>
+<text x="1228" y="214" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">readable hold</text>
+<text x="1228" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">204</text>
+<text x="1500.0" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">240</text>
+<text x="140.0" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">60</text>
+<text x="933" y="450" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">click</text>
+<text x="1047" y="450" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">reveal</text>
+<text x="60" y="410" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">sound</text>
+<text x="60" y="80" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">frames at 30 fps</text>
+</svg>

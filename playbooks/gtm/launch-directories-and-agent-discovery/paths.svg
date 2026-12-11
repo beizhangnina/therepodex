@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 690" width="1600" height="690" role="img" aria-labelledby="t d">
+<title id="t">Pick the path by who needs to find you</title>
+<desc id="d">Decision diagram: who needs to find you? Search engines and AI crawlers: discovery files such as llms.txt, a sitemap and schema, in week one, marked as the place to start. Agents and developers: the MCP registries, five steps in order, once the MCP endpoint is stable. People: Show HN, Product Hunt and X on launch day, once there is a demo to try. Search ranking: a few vetted directories, ten or fewer per batch, once the site has real content.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111.0 286H311.0A65.0 65.0 0 0 1 311.0 416H111.0A65.0 65.0 0 0 1 111.0 286Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105.0 280H305.0A65.0 65.0 0 0 1 305.0 410H105.0A65.0 65.0 0 0 1 105.0 280Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M372 345C430 345 420 95 470 95" stroke="#17150F" stroke-width="2.2"/><path d="M472 103L486 95L472 87" stroke="#17150F" stroke-width="2.2"/><path d="M490 40H850V150H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 95H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 103L926 95L912 87" stroke="#17150F" stroke-width="2.2"/><path d="M936 46H1336V156H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 40H1330V150H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 40H1330V52H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M372 345C430 345 420 265 470 265" stroke="#17150F" stroke-width="2.2"/><path d="M472 273L486 265L472 257" stroke="#17150F" stroke-width="2.2"/><path d="M490 210H850V320H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 265H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 273L926 265L912 257" stroke="#17150F" stroke-width="2.2"/><path d="M936 216H1336V326H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 210H1330V320H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 345C430 345 420 435 470 435" stroke="#17150F" stroke-width="2.2"/><path d="M472 443L486 435L472 427" stroke="#17150F" stroke-width="2.2"/><path d="M490 380H850V490H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 435H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 443L926 435L912 427" stroke="#17150F" stroke-width="2.2"/><path d="M936 386H1336V496H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 380H1330V490H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 345C430 345 420 605 470 605" stroke="#17150F" stroke-width="2.2"/><path d="M472 613L486 605L472 597" stroke="#17150F" stroke-width="2.2"/><path d="M490 550H850V660H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 605H926" stroke="#17150F" stroke-width="2.2"/><path d="M912 613L926 605L912 597" stroke="#17150F" stroke-width="2.2"/><path d="M936 556H1336V666H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 550H1330V660H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="205" y="336" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Who needs</text>
+<text x="205" y="376" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">to find you?</text>
+<text x="670" y="89" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Search and AI</text>
+<text x="670" y="123" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">crawlers read it</text>
+<text x="1130" y="89" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Discovery files</text>
+<text x="1130" y="123" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">llms.txt, sitemap, schema</text>
+<text x="1356" y="104" text-anchor="start" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">week one</text>
+<text x="670" y="259" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Agents and devs</text>
+<text x="670" y="293" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">install your tool</text>
+<text x="1130" y="259" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">MCP registries</text>
+<text x="1130" y="293" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">five steps, in order</text>
+<text x="1356" y="274" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">stable MCP</text>
+<text x="670" y="429" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">People</text>
+<text x="670" y="463" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">hear about it first</text>
+<text x="1130" y="429" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Show HN, PH, X</text>
+<text x="1130" y="463" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">on launch day</text>
+<text x="1356" y="444" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">tryable demo</text>
+<text x="670" y="599" text-anchor="middle" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Search ranking</text>
+<text x="670" y="633" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">needs backlinks</text>
+<text x="1130" y="599" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A few directories</text>
+<text x="1130" y="633" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">vetted, 10 a batch</text>
+<text x="1356" y="614" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">real content</text>
+</svg>

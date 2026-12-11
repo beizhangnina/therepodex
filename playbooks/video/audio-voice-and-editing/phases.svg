@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" width="1600" height="560" role="img" aria-labelledby="t d">
+<title id="t">Seven phases from sound plan to delivery, with gates</title>
+<desc id="d">Diagram: seven phases left to right: P0 Plan, P1 Cast voice and track, P2 Script on the beat, P3 Align word timing, P4 Mix into stems (marked in rust), P5 Export and test, P6 Review. Each has a gate below it. Two arrows loop back: from Export to Mix when loudness or peaks fail, and from Align to Cast when cuts miss the beat.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M28 196H224V376H28Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M22 190H218V370H22Z" fill="#F3F0E8" stroke-width="2"/><path d="M222 280H240" stroke="#17150F" stroke-width="2"/><path d="M228 288L242 280L228 272" stroke="#17150F" stroke-width="2"/><path d="M120 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M120 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M248 196H444V376H248Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M242 190H438V370H242Z" fill="#F3F0E8" stroke-width="2"/><path d="M442 280H460" stroke="#17150F" stroke-width="2"/><path d="M448 288L462 280L448 272" stroke="#17150F" stroke-width="2"/><path d="M340 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M340 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M468 196H664V376H468Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M462 190H658V370H462Z" fill="#F3F0E8" stroke-width="2"/><path d="M662 280H680" stroke="#17150F" stroke-width="2"/><path d="M668 288L682 280L668 272" stroke="#17150F" stroke-width="2"/><path d="M560 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M560 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M688 196H884V376H688Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M682 190H878V370H682Z" fill="#F3F0E8" stroke-width="2"/><path d="M882 280H900" stroke="#17150F" stroke-width="2"/><path d="M888 288L902 280L888 272" stroke="#17150F" stroke-width="2"/><path d="M780 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M780 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M908 196H1104V376H908Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M902 190H1098V370H902Z" fill="#F3F0E8" stroke-width="2"/><path d="M902 190H1098V202H902Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1102 280H1120" stroke="#17150F" stroke-width="2"/><path d="M1108 288L1122 280L1108 272" stroke="#17150F" stroke-width="2"/><path d="M1000 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M1000 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M1128 196H1324V376H1128Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1122 190H1318V370H1122Z" fill="#F3F0E8" stroke-width="2"/><path d="M1322 280H1340" stroke="#17150F" stroke-width="2"/><path d="M1328 288L1342 280L1328 272" stroke="#17150F" stroke-width="2"/><path d="M1220 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M1220 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M1348 196H1544V376H1348Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1342 190H1538V370H1342Z" fill="#F3F0E8" stroke-width="2"/><path d="M1440 378V396" stroke="#6B665B" stroke-width="1.4"/><path d="M1440 398l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M1220 184C1220 100 1000 100 1000 180" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M992 170L1000 184L1008 170" stroke="#B4431A" stroke-width="2"/><path d="M780 184C780 110 340 110 340 180" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M332 170L340 184L348 170" stroke="#17150F" stroke-width="1.8"/></g>
+<text x="120" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P0</text>
+<text x="120" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Plan</text>
+<text x="120" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">voice, budget</text>
+<text x="120" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">direction ok</text>
+<text x="340" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P1</text>
+<text x="340" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Cast</text>
+<text x="340" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">voice, track</text>
+<text x="340" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">beat map set</text>
+<text x="560" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P2</text>
+<text x="560" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Script</text>
+<text x="560" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">on the beat</text>
+<text x="560" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one-take read</text>
+<text x="780" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P3</text>
+<text x="780" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Align</text>
+<text x="780" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">word timing</text>
+<text x="780" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">captions fit</text>
+<text x="1000" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P4</text>
+<text x="1000" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Mix</text>
+<text x="1000" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">stems</text>
+<text x="1000" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">hits on frames</text>
+<text x="1220" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P5</text>
+<text x="1220" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Export</text>
+<text x="1220" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">encode, test</text>
+<text x="1220" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">-14 LUFS ok</text>
+<text x="1440" y="244" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P6</text>
+<text x="1440" y="292" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Review</text>
+<text x="1440" y="336" text-anchor="middle" font-size="23" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">checklist</text>
+<text x="1440" y="460" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">all pass</text>
+<text x="1108" y="70" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">peaks over -2 dBTP: back to the mix</text>
+<text x="428" y="80" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">cuts miss the beat: back to the beat map</text>
+<text x="800" y="540" text-anchor="middle" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">◇ = the gate to pass before the next phase</text>
+</svg>

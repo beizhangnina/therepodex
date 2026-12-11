@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" role="img" aria-labelledby="t d">
+<title id="t">The launch pipeline</title>
+<desc id="d">Pipeline diagram: an agent session and a daily script both push to the main branch on GitHub. Cloudflare, marked in rust, builds and deploys on every push, publishing static pages, data files such as llms.txt and JSON, and a read-only MCP Worker. A dashed rust line in front of the outputs marks Cloudflare Access for private projects.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M46 126H336V246H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 120H330V240H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M46 406H336V526H46Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M40 400H330V520H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M446 266H716V386H446Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M440 260H710V380H440Z" fill="#F3F0E8" stroke-width="2"/><path d="M806 266H1096V386H806Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M800 260H1090V380H800Z" fill="#F3F0E8" stroke-width="2"/><path d="M800 260H1090V272H800Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M336 180C390 180 380 300 424 304" stroke="#17150F" stroke-width="2.2"/><path d="M424 312L438 304L424 296" stroke="#17150F" stroke-width="2.2"/><path d="M336 460C390 460 380 340 424 336" stroke="#17150F" stroke-width="2.2"/><path d="M424 344L438 336L424 328" stroke="#17150F" stroke-width="2.2"/><path d="M716 320H770" stroke="#17150F" stroke-width="2.2"/><path d="M770 328L784 320L770 312" stroke="#17150F" stroke-width="2.2"/><path d="M1096 320C1150 320 1130 145 1170 145" stroke="#17150F" stroke-width="2.2"/><path d="M1170 153L1184 145L1170 137" stroke="#17150F" stroke-width="2.2"/><path d="M1196 96H1536V206H1196Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1190 90H1530V200H1190Z" fill="#F3F0E8" stroke-width="2"/><path d="M1096 320C1150 320 1130 315 1170 315" stroke="#17150F" stroke-width="2.2"/><path d="M1170 323L1184 315L1170 307" stroke="#17150F" stroke-width="2.2"/><path d="M1196 266H1536V376H1196Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1190 260H1530V370H1190Z" fill="#F3F0E8" stroke-width="2"/><path d="M1096 320C1150 320 1130 485 1170 485" stroke="#17150F" stroke-width="2.2"/><path d="M1170 493L1184 485L1170 477" stroke="#17150F" stroke-width="2.2"/><path d="M1196 436H1536V546H1196Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1190 430H1530V540H1190Z" fill="#F3F0E8" stroke-width="2"/><path d="M1170 70V590" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/></g>
+<text x="185" y="172" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Agent session</text>
+<text x="185" y="210" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">brief to code</text>
+<text x="185" y="452" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Daily script</text>
+<text x="185" y="490" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">data, then push</text>
+<text x="575" y="312" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">GitHub</text>
+<text x="575" y="350" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">main branch</text>
+<text x="945" y="316" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Cloudflare</text>
+<text x="945" y="354" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">build + deploy</text>
+<text x="1360" y="139" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Pages</text>
+<text x="1360" y="173" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">static HTML</text>
+<text x="1360" y="309" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Data files</text>
+<text x="1360" y="343" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">/llms.txt, JSON</text>
+<text x="1360" y="479" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">/mcp</text>
+<text x="1360" y="513" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">read-only Worker</text>
+<text x="1360" y="40" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Access in front if private</text>
+<text x="945" y="450" text-anchor="middle" font-size="24" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">push = deploy</text>
+</svg>

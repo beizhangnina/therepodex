@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">Route first: one station system and landmarks seen before the turn</title>
+<desc id="d">Top-down sketch of a road that turns left near a landmark tower. Tick marks along the centerline show the station system: distance along the road, side offset and height, shared by road, curbs, colliders and buildings. A dashed sight line runs from the car to the tower. A rust mark shows where the driver first reads the landmark, at least three seconds of driving before the turn.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M80 470H1120C1170 470 1200 440 1200 390V90" stroke-width="2.4"/><path d="M80 560H1160C1250 560 1290 500 1290 420V90" stroke-width="2.4"/><path d="M80 515H1140C1215 515 1245 470 1245 405V90" stroke="#6B665B" stroke-width="1.6" stroke-dasharray="14 12"/><path d="M140 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M260 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M380 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M500 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M620 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M740 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M860 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M980 505V525" stroke="#3F3B33" stroke-width="1.6"/><path d="M1100 505V525" stroke="#3F3B33" stroke-width="1.6"/><g transform="translate(250 515)"><path d="M-40 -18H34L44 -8V8L34 18H-40Z" fill="url(#h)" stroke-width="2"/><path d="M-30 -22H-14M-30 22H-14M14 -22H30M14 22H30" stroke-width="3"/></g><path d="M300 505L1330 250" stroke="#6B665B" stroke-width="1.4" stroke-dasharray="6 8"/><path d="M1330 150H1420V300H1330Z" fill="url(#hl)" stroke-width="2"/><path d="M1340 150L1375 80L1410 150" fill="#F3F0E8" stroke-width="2"/><circle cx="1375" cy="112" r="10" fill="#B4431A" stroke="none" filter="url(#wash)"/><path d="M780 445V585" stroke="#B4431A" stroke-width="2.4"/><path d="M1170 445V585" stroke="#17150F" stroke-width="2.4"/><path d="M780 620H1170M780 608V632M1170 608V632" stroke="#B4431A" stroke-width="2"/><path d="M120 600H280V660H120Z" fill="#F3F0E8" stroke-width="1.6"/><path d="M360 600H520V660H360Z" fill="#F3F0E8" stroke-width="1.6"/><path d="M600 600H760V660H600Z" fill="#F3F0E8" stroke-width="1.6"/><path d="M120 140H320" stroke-width="2.2"/><path d="M306 132L322 140L306 148" stroke-width="2.2"/><path d="M120 140V250" stroke-width="2.2"/><path d="M112 236L120 252L128 236" stroke-width="2.2"/><path d="M120 140L200 90" stroke-width="2.2"/><path d="M184 90L202 88L194 104" stroke-width="2.2"/></g>
+<text x="340" y="148" text-anchor="start" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">distance</text>
+<text x="140" y="284" text-anchor="start" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">side offset</text>
+<text x="214" y="80" text-anchor="start" font-size="24" font-weight="500" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">height</text>
+<text x="120" y="330" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one station system for road,</text>
+<text x="120" y="362" text-anchor="start" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">curbs, colliders and buildings</text>
+<text x="780" y="425" text-anchor="middle" font-size="26" font-weight="600" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">first read</text>
+<text x="1110" y="425" text-anchor="end" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">turn</text>
+<text x="975" y="662" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">at least 3 s of driving</text>
+<text x="1440" y="360" text-anchor="start" font-size="26" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">landmark</text>
+<text x="1440" y="392" text-anchor="start" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">seen before</text>
+<text x="1440" y="420" text-anchor="start" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">the turn</text>
+</svg>

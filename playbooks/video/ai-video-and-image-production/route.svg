@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 790" width="1600" height="790" role="img" aria-labelledby="t d">
+<title id="t">Pick a route by what has to be on screen</title>
+<desc id="d">Decision diagram: what has to be on screen? Real-looking people, places or mood: cloud image-to-video with a reference pack, the default, about 5 to 9 dollars a clip. An exact camera move: the same route plus a capsule camera reference rendered in three.js. UI, text, logos or numbers: code or 3D, no generation fees. No cloud spend and a strong GPU: local models such as ComfyUI with Wan2.2. Motion from a clip into 3D: video to motion capture.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111 336.0H311A65 65 0 0 1 311 466.0H111A65 65 0 0 1 111 336.0Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105 330.0H305A65 65 0 0 1 305 460.0H105A65 65 0 0 1 105 330.0Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M372 395.0C430 395.0 420 95 470 95" stroke-width="2.2"/><path d="M472.0 103.0L486 95L472.0 87.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 40H850V150H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 95L926 95" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 103.0L926 95L912.0 87.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 46H1336V156H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 40H1330V150H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 40H1330V52H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M372 395.0C430 395.0 420 245 470 245" stroke-width="2.2"/><path d="M472.0 253.0L486 245L472.0 237.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 190H850V300H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 245L926 245" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 253.0L926 245L912.0 237.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 196H1336V306H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 190H1330V300H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 395.0C430 395.0 420 395 470 395" stroke-width="2.2"/><path d="M472.0 403.0L486 395L472.0 387.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 340H850V450H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 395L926 395" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 403.0L926 395L912.0 387.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 346H1336V456H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 340H1330V450H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 395.0C430 395.0 420 545 470 545" stroke-width="2.2"/><path d="M472.0 553.0L486 545L472.0 537.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 490H850V600H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 545L926 545" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 553.0L926 545L912.0 537.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 496H1336V606H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 490H1330V600H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 395.0C430 395.0 420 695 470 695" stroke-width="2.2"/><path d="M472.0 703.0L486 695L472.0 687.0" stroke="#17150F" stroke-width="2.2"/><path d="M490 640H850V750H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 695L926 695" stroke="#17150F" stroke-width="2.2"/><path d="M912.0 703.0L926 695L912.0 687.0" stroke="#17150F" stroke-width="2.2"/><path d="M936 646H1336V756H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 640H1330V750H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="205" y="386.0" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What has to</text>
+<text x="205" y="426.0" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">be on screen?</text>
+<text x="670" y="88" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Real-looking people,</text>
+<text x="670" y="122" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">places or mood</text>
+<text x="1130" y="90" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Cloud image-to-video</text>
+<text x="1130" y="125" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">route A, reference pack</text>
+<text x="1360" y="105" text-anchor="start" font-size="26" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$5-9 a clip</text>
+<text x="670" y="238" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">An exact</text>
+<text x="670" y="272" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">camera move</text>
+<text x="1130" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A + capsule camera</text>
+<text x="1130" y="275" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">three.js reference</text>
+<text x="1360" y="255" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">+ model calls</text>
+<text x="670" y="388" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">UI, text, logos</text>
+<text x="670" y="422" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">or numbers</text>
+<text x="1130" y="390" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Code or 3D</text>
+<text x="1130" y="425" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">HyperFrames, Blender</text>
+<text x="1360" y="405" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0</text>
+<text x="670" y="538" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">No cloud spend,</text>
+<text x="670" y="572" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">a strong GPU</text>
+<text x="1130" y="540" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Local models</text>
+<text x="1130" y="575" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">ComfyUI, Wan2.2</text>
+<text x="1360" y="555" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">$0 + GPU</text>
+<text x="670" y="688" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Motion from a clip</text>
+<text x="670" y="722" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">into 3D</text>
+<text x="1130" y="690" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Video to mocap</text>
+<text x="1130" y="725" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">RGBMocap</text>
+<text x="1360" y="705" text-anchor="start" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">free</text>
+</svg>

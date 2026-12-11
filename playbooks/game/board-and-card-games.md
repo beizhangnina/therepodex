@@ -4,6 +4,7 @@ category: game
 title: Board, card and turn-based games with AI agents
 summary: Write the rulebook first, let a simulator set the numbers, then build the board. A step-by-step playbook for digital board games, card games, deckbuilders and turn-based tactics made with coding agents.
 version: 1.0
+order: 1
 updated: 2026-12-09
 source_rev: aa7bd9f
 hero: hero.svg

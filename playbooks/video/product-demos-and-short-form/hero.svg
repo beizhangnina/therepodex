@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="t d">
+<title id="t">Product demos and short-form video with AI agents</title>
+<desc id="d">Sketchbook ink drawing: on the left a phone held upright plays a short vertical clip with caption bars and a muted speaker; in the middle a laptop shows a product window with a cursor pressing a button that has a rust burst; along the bottom a film strip of frames sits over a timeline whose rust tick marks show where the click and the reveal sounds land.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 640H1500" stroke="#D8D2C4" stroke-width="1.5"/>
+  <path d="M180 652H1420" stroke="#D8D2C4" stroke-width="1"/>
+
+  <!-- phone -->
+  <g transform="translate(190 90) rotate(-6)" stroke-width="2.2">
+    <path d="M10 10H270V500H10Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M0 0H260V490H0Z" fill="#F3F0E8"/>
+    <path d="M16 40H244V420H16Z" fill="url(#hl)" stroke-width="1.6"/>
+    <path d="M104 20H156" stroke-width="2"/>
+    <path d="M110 450a20 20 0 1 0 40 0a20 20 0 1 0 -40 0" stroke-width="1.6"/>
+    <!-- product shot in clip -->
+    <path d="M50 110H210V230H50Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M66 132H150M66 156H190M66 180H130" stroke="#6B665B" stroke-width="1.4"/>
+    <path d="M150 196H196V218H150Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <!-- caption bars -->
+    <path d="M30 330H230V396H30Z" fill="#3F3B33" opacity=".85" stroke="none"/>
+    <path d="M52 352H208M70 376H190" stroke="#F3F0E8" stroke-width="5"/>
+    <!-- muted speaker -->
+    <path d="M196 60h10l12-10v32l-12-10h-10z" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M224 58l12 16M236 58l-12 16" stroke-width="1.6"/>
+  </g>
+
+  <!-- laptop -->
+  <g transform="translate(560 120)" stroke-width="2.2">
+    <path d="M10 10H590V370H10Z" fill="url(#x)" opacity=".4" stroke="none"/>
+    <path d="M0 0H580V360H0Z" fill="#F3F0E8"/>
+    <path d="M20 20H560V340H20Z" stroke-width="1.6"/>
+    <path d="M-60 360H640L600 400H-20Z" fill="url(#h)" stroke-width="2"/>
+    <!-- window chrome -->
+    <path d="M20 60H560" stroke-width="1.4"/>
+    <path d="M40 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M62 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M84 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" stroke-width="1.4"/>
+    <!-- sidebar -->
+    <path d="M20 60H140V340H20Z" fill="url(#hl)" stroke-width="1.4"/>
+    <path d="M40 100H110M40 140H120M40 180H100M40 220H115" stroke="#3F3B33" stroke-width="1.6"/>
+    <!-- report card -->
+    <path d="M180 90H520V300H180Z" fill="#F3F0E8" stroke-width="1.8"/>
+    <path d="M206 120H380M206 150H480M206 176H440M206 202H470" stroke="#6B665B" stroke-width="1.4"/>
+    <!-- button -->
+    <path d="M360 236H500V280H360Z" fill="#F3F0E8" stroke-width="2"/>
+    <path d="M384 258H476" stroke-width="2"/>
+    <!-- press burst -->
+    <path d="M512 228l20-16M520 252h24M512 276l20 14M350 226l-16-14" stroke="#B4431A" stroke-width="2.4"/>
+    <!-- cursor -->
+    <path d="M440 262l0 52l13-12l11 24l11-5l-11-23l18-2z" fill="#17150F" stroke="#F3F0E8" stroke-width="1.8"/>
+  </g>
+
+  <!-- result card popping out -->
+  <g transform="translate(1250 150) rotate(5)" stroke-width="2">
+    <path d="M8 8H208V268H8Z" fill="url(#x)" opacity=".45" stroke="none"/>
+    <path d="M0 0H200V260H0Z" fill="#F3F0E8"/>
+    <path d="M60 40H120L140 60V140H60Z" stroke-width="2"/>
+    <path d="M120 40V60H140M76 84H124M76 104H124M76 124H110" stroke-width="1.6"/>
+    <path d="M120 150a22 22 0 1 0 44 0a22 22 0 1 0 -44 0" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/>
+    <path d="M131 150l8 8l15-16" stroke="#F3F0E8" stroke-width="3"/>
+    <path d="M40 200H160M60 226H140" stroke="#6B665B" stroke-width="1.4"/>
+  </g>
+  <path d="M1170 230C1200 200 1220 196 1244 204" stroke="#3F3B33" stroke-width="1.6" stroke-dasharray="6 8"/>
+  <path d="M1230 194l16 10l-16 8" stroke="#3F3B33" stroke-width="1.8"/>
+
+  <!-- film strip + timeline -->
+  <g transform="translate(260 548)" stroke-width="2">
+    <path d="M0 0H1080V70H0Z" fill="url(#h)" opacity=".8"/>
+    <path d="M20 12H160V58H20ZM190 12H330V58H190ZM360 12H500V58H360ZM530 12H670V58H530ZM700 12H840V58H700ZM870 12H1010V58H870Z" fill="#F3F0E8" stroke-width="1.6"/>
+    <path d="M0 100H1080" stroke-width="2"/>
+    <path d="M90 92v16M260 92v16M430 92v16M770 92v16M940 92v16" stroke="#6B665B" stroke-width="1.6"/>
+    <path d="M600 80v40M650 80v40" stroke="#B4431A" stroke-width="3"/>
+    <path d="M560 34l8-6v12zM700 34h120" stroke="#6B665B" stroke-width="1.6"/>
+  </g>
+</g>
+</svg>

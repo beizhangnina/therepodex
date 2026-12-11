@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">After launch: small loops feed one weekly review</title>
+<desc id="d">Diagram: four small loops, each watching one thing: uptime with a curl each hour, the daily data run succeeding within 24 hours, security logs and odd signups, and dependency scans and updates. All four feed a weekly review, marked in rust. From the review, day 14 picks one fix for the steepest drop in the funnel, and the kill date cuts the project by default.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M66 96H426V216H66Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M60 90H420V210H60Z" fill="#F3F0E8" stroke-width="2"/><path d="M128 138A22 22 0 1 0 132 154" stroke="#17150F" stroke-width="2.2"/><path d="M118 134L130 136L132 124" stroke="#17150F" stroke-width="2.2"/><path d="M66 356H426V476H66Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M60 350H420V470H60Z" fill="#F3F0E8" stroke-width="2"/><path d="M128 398A22 22 0 1 0 132 414" stroke="#17150F" stroke-width="2.2"/><path d="M118 394L130 396L132 384" stroke="#17150F" stroke-width="2.2"/><path d="M1186 96H1546V216H1186Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1180 90H1540V210H1180Z" fill="#F3F0E8" stroke-width="2"/><path d="M1248 138A22 22 0 1 0 1252 154" stroke="#17150F" stroke-width="2.2"/><path d="M1238 134L1250 136L1252 124" stroke="#17150F" stroke-width="2.2"/><path d="M1186 356H1546V476H1186Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1180 350H1540V470H1180Z" fill="#F3F0E8" stroke-width="2"/><path d="M1248 398A22 22 0 1 0 1252 414" stroke="#17150F" stroke-width="2.2"/><path d="M1238 394L1250 396L1252 384" stroke="#17150F" stroke-width="2.2"/><path d="M626 216H986V356H626Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M620 210H980V350H620Z" fill="#F3F0E8" stroke-width="2"/><path d="M620 210H980V222H620Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M426 150C520 150 520 260 604 262" stroke="#17150F" stroke-width="2.2"/><path d="M604 270L618 262L604 254" stroke="#17150F" stroke-width="2.2"/><path d="M426 410C520 410 520 300 604 298" stroke="#17150F" stroke-width="2.2"/><path d="M604 306L618 298L604 290" stroke="#17150F" stroke-width="2.2"/><path d="M1174 150C1080 150 1080 260 996 262" stroke="#17150F" stroke-width="2.2"/><path d="M996 270L982 262L996 254" stroke="#17150F" stroke-width="2.2"/><path d="M1174 410C1080 410 1080 300 996 298" stroke="#17150F" stroke-width="2.2"/><path d="M996 306L982 298L996 290" stroke="#17150F" stroke-width="2.2"/><path d="M406 546H766V666H406Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M400 540H760V660H400Z" fill="#F3F0E8" stroke-width="2"/><path d="M846 546H1206V666H846Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M840 540H1200V660H840Z" fill="#F3F0E8" stroke-width="2"/><path d="M760 356C760 440 580 440 580 522" stroke="#17150F" stroke-width="2"/><path d="M572 522L580 536L588 522" stroke="#17150F" stroke-width="2"/><path d="M840 356C840 440 1020 440 1020 522" stroke="#17150F" stroke-width="2"/><path d="M1012 522L1020 536L1028 522" stroke="#17150F" stroke-width="2"/></g>
+<text x="270" y="142" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Uptime</text>
+<text x="270" y="180" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">curl each hour</text>
+<text x="270" y="402" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Data run</text>
+<text x="270" y="440" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">success in 24h</text>
+<text x="1390" y="142" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Security</text>
+<text x="1390" y="180" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">logs, odd signups</text>
+<text x="1390" y="402" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Dependencies</text>
+<text x="1390" y="440" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">scan, update</text>
+<text x="800" y="272" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Weekly review</text>
+<text x="800" y="314" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one page, one owner</text>
+<text x="580" y="592" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Day 14</text>
+<text x="580" y="630" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">fix the steepest drop</text>
+<text x="1020" y="592" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Kill date</text>
+<text x="1020" y="630" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">cut by default</text>
+<text x="800" y="50" text-anchor="middle" font-size="26" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one loop watches one thing</text>
+</svg>

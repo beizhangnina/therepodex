@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-labelledby="t d">
+<title id="t">Seven phases from stage to review, with gates</title>
+<desc id="d">Diagram: seven phases left to right. P0 Stage, a brief with three channels, which you approve. P1 Materials, drafts and plans, which you approve. P2 Run weekly actions with a log. P3 Attribute with a source survey, marked in rust. P4 Activate with a ten-day path and approved drafts. P5 Retain with segments and referral after abuse checks. P6 Review every 30 to 60 days: keep or kill. P4 and P5 apply only once you have users. A rust arrow loops from review back to P0; a dark arrow loops from attribution back to running when there is no signal.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M28 206H224V386H28Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M22 200H218V380H22Z" fill="#F3F0E8" stroke-width="2"/><path d="M222 290H238" stroke-width="2"/><path d="M226 298L240 290L226 282" stroke-width="2"/><path d="M120 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M120 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M248 206H444V386H248Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M242 200H438V380H242Z" fill="#F3F0E8" stroke-width="2"/><path d="M442 290H458" stroke-width="2"/><path d="M446 298L460 290L446 282" stroke-width="2"/><path d="M340 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M340 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M468 206H664V386H468Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M462 200H658V380H462Z" fill="#F3F0E8" stroke-width="2"/><path d="M662 290H678" stroke-width="2"/><path d="M666 298L680 290L666 282" stroke-width="2"/><path d="M560 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M560 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M688 206H884V386H688Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M682 200H878V380H682Z" fill="#F3F0E8" stroke-width="2"/><path d="M682 200H878V212H682Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M882 290H898" stroke-width="2"/><path d="M886 298L900 290L886 282" stroke-width="2"/><path d="M780 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M780 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M908 206H1104V386H908Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M902 200H1098V380H902Z" fill="#F3F0E8" stroke-width="2"/><path d="M1102 290H1118" stroke-width="2"/><path d="M1106 298L1120 290L1106 282" stroke-width="2"/><path d="M1000 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M1000 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M1128 206H1324V386H1128Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1122 200H1318V380H1122Z" fill="#F3F0E8" stroke-width="2"/><path d="M1322 290H1338" stroke-width="2"/><path d="M1326 298L1340 290L1326 282" stroke-width="2"/><path d="M1220 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M1220 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M1348 206H1544V386H1348Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1342 200H1538V380H1342Z" fill="#F3F0E8" stroke-width="2"/><path d="M1440 388V406" stroke="#6B665B" stroke-width="1.4"/><path d="M1440 408l14 14l-14 14l-14-14z" fill="#F3F0E8" stroke-width="1.6"/><path d="M902 500V514H1318V500" stroke="#6B665B" stroke-width="1.6"/><path d="M1440 192C1440 40 120 40 120 186" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M112 172L120 188L128 172" stroke="#B4431A" stroke-width="2"/><path d="M780 192C780 150 560 150 560 186" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M552 172L560 188L568 172" stroke="#17150F" stroke-width="1.8"/></g>
+<text x="120" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P0</text>
+<text x="120" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Stage</text>
+<text x="120" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">brief.yaml</text>
+<text x="120" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">you approve</text>
+<text x="340" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P1</text>
+<text x="340" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Materials</text>
+<text x="340" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">drafts, plans</text>
+<text x="340" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">you approve</text>
+<text x="560" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P2</text>
+<text x="560" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Run</text>
+<text x="560" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">weekly actions</text>
+<text x="560" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">log kept</text>
+<text x="780" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P3</text>
+<text x="780" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Attribute</text>
+<text x="780" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">source survey</text>
+<text x="780" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">source table</text>
+<text x="1000" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P4</text>
+<text x="1000" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Activate</text>
+<text x="1000" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">path, 10 days</text>
+<text x="1000" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">drafts approved</text>
+<text x="1220" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P5</text>
+<text x="1220" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Retain</text>
+<text x="1220" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">segments, refer</text>
+<text x="1220" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">abuse checks</text>
+<text x="1440" y="252" text-anchor="middle" font-size="26" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">P6</text>
+<text x="1440" y="300" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Review</text>
+<text x="1440" y="344" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">30 to 60 days</text>
+<text x="1440" y="468" text-anchor="middle" font-size="21" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">keep or kill</text>
+<text x="1110" y="548" text-anchor="middle" font-size="22" font-weight="500" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">only once you have users</text>
+<text x="800" y="32" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">every 30 to 60 days: pick channels again</text>
+<text x="800" y="150" text-anchor="start" font-size="22" font-weight="400" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no signal: change the content</text>
+</svg>

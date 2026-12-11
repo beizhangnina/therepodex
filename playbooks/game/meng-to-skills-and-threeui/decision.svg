@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 660" width="1600" height="660" role="img" aria-labelledby="t d">
+<title id="t">Which resource for which job</title>
+<desc id="d">Decision diagram: what do you need right now? A look to aim for: a ThreeUI template, with free Community source under MIT. A method for one game system: a SKILL.md from MengTo/Skills, free and MIT, marked in rust as the default. A quality bar: workflow-score-to-target plus dream-loop. The original lesson or prompt behind a technique: the DesignCode MCP, which needs a DesignCode access key.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M111.0 261H311.0A65.0 65.0 0 0 1 311.0 391H111.0A65.0 65.0 0 0 1 111.0 261Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M105.0 255H305.0A65.0 65.0 0 0 1 305.0 385H105.0A65.0 65.0 0 0 1 105.0 255Z" fill="#F3F0E8" stroke-width="2.2"/><path d="M372 320C430 320 420 95 470 95" stroke="#17150F" stroke-width="2.2"/><path d="M472 87L486 95L472 103" stroke="#17150F" stroke-width="2.2"/><path d="M496 46H856V156H496Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M490 40H850V150H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 95H912" stroke="#17150F" stroke-width="2.2"/><path d="M912 87L926 95L912 103" stroke="#17150F" stroke-width="2.2"/><path d="M936 46H1336V156H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 40H1330V150H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 320C430 320 420 245 470 245" stroke="#17150F" stroke-width="2.2"/><path d="M472 237L486 245L472 253" stroke="#17150F" stroke-width="2.2"/><path d="M496 196H856V306H496Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M490 190H850V300H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 245H912" stroke="#17150F" stroke-width="2.2"/><path d="M912 237L926 245L912 253" stroke="#17150F" stroke-width="2.2"/><path d="M936 196H1336V306H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 190H1330V300H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M930 190H1330V202H930Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M372 320C430 320 420 395 470 395" stroke="#17150F" stroke-width="2.2"/><path d="M472 387L486 395L472 403" stroke="#17150F" stroke-width="2.2"/><path d="M496 346H856V456H496Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M490 340H850V450H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 395H912" stroke="#17150F" stroke-width="2.2"/><path d="M912 387L926 395L912 403" stroke="#17150F" stroke-width="2.2"/><path d="M936 346H1336V456H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 340H1330V450H930Z" fill="#F3F0E8" stroke-width="2"/><path d="M372 320C430 320 420 545 470 545" stroke="#17150F" stroke-width="2.2"/><path d="M472 537L486 545L472 553" stroke="#17150F" stroke-width="2.2"/><path d="M496 496H856V606H496Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M490 490H850V600H490Z" fill="#F3F0E8" stroke-width="2"/><path d="M856 545H912" stroke="#17150F" stroke-width="2.2"/><path d="M912 537L926 545L912 553" stroke="#17150F" stroke-width="2.2"/><path d="M936 496H1336V606H936Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M930 490H1330V600H930Z" fill="#F3F0E8" stroke-width="2"/></g>
+<text x="205" y="312" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What do you</text>
+<text x="205" y="352" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">need right now?</text>
+<text x="670" y="104" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A look to aim for</text>
+<text x="1130" y="90" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">ThreeUI template</text>
+<text x="1130" y="125" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">copy its light and UI</text>
+<text x="1352" y="104" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">free tier: MIT</text>
+<text x="670" y="239" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A method for</text>
+<text x="670" y="273" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one game system</text>
+<text x="1130" y="240" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">MengTo/Skills</text>
+<text x="1130" y="275" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one SKILL.md per system</text>
+<text x="1352" y="254" text-anchor="start" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">free, MIT</text>
+<text x="670" y="404" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">A quality bar</text>
+<text x="1130" y="390" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">score-to-target</text>
+<text x="1130" y="425" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">plus dream-loop</text>
+<text x="1352" y="404" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">free, MIT</text>
+<text x="670" y="539" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">The original lesson</text>
+<text x="670" y="573" text-anchor="middle" font-size="26" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">or prompt</text>
+<text x="1130" y="540" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">DesignCode MCP</text>
+<text x="1130" y="575" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">search, read, cite</text>
+<text x="1352" y="554" text-anchor="start" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="JetBrains Mono, SFMono-Regular, Menlo, monospace">needs a key</text>
+</svg>

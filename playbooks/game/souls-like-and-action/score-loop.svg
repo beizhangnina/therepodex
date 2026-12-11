@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 660" width="1600" height="660" role="img" aria-labelledby="t d">
+<title id="t">Chase a target shot, and let a fresh judge keep or revert each change</title>
+<desc id="d">Diagram: capture the game at a fixed camera in 4K, repaint it into a target shot with the same framing, let an agent make one change in its own files, capture the same camera again, and show a fresh judge the shuffled pair as X and Y. If the change wins or ties, keep it and commit; if not, revert. Then make the next change. A full round uses two judges scoring out of 10 and keeps the lower score; stop at 8 or 9.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M36 96H296V236H36Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M30 90H290V230H30Z" fill="#F3F0E8" stroke-width="2"/><path d="M296 160H336" stroke="#17150F" stroke-width="2"/><path d="M322 168L336 160L322 152" stroke="#17150F" stroke-width="2"/><path d="M348 96H608V236H348Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M342 90H602V230H342Z" fill="#F3F0E8" stroke-width="2"/><path d="M608 160H648" stroke="#17150F" stroke-width="2"/><path d="M634 168L648 160L634 152" stroke="#17150F" stroke-width="2"/><path d="M660 96H920V236H660Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M654 90H914V230H654Z" fill="#F3F0E8" stroke-width="2"/><path d="M920 160H960" stroke="#17150F" stroke-width="2"/><path d="M946 168L960 160L946 152" stroke="#17150F" stroke-width="2"/><path d="M972 96H1232V236H972Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M966 90H1226V230H966Z" fill="#F3F0E8" stroke-width="2"/><path d="M1232 160H1272" stroke="#17150F" stroke-width="2"/><path d="M1258 168L1272 160L1258 152" stroke="#17150F" stroke-width="2"/><path d="M1284 96H1544V236H1284Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1278 90H1538V230H1278Z" fill="#F3F0E8" stroke-width="2"/><path d="M1278 90H1538V102H1278Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M1408 238V312" stroke="#17150F" stroke-width="2"/><path d="M1400 298L1408 312L1416 298" stroke="#17150F" stroke-width="2"/><path d="M1408 318L1528 390L1408 462L1288 390Z" fill="#F3F0E8" stroke-width="2"/><path d="M1284 390H1146" stroke="#17150F" stroke-width="2"/><path d="M1160 398L1146 390L1160 382" stroke="#17150F" stroke-width="2"/><path d="M866 341H1146V451H866Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M860 335H1140V445H860Z" fill="#F3F0E8" stroke-width="2"/><path d="M1408 466V500" stroke="#17150F" stroke-width="2"/><path d="M1400 486L1408 500L1416 486" stroke="#17150F" stroke-width="2"/><path d="M1294 512H1534V592H1294Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M1288 506H1528V586H1288Z" fill="#F3F0E8" stroke-width="2"/><path d="M1284 546H1000V451" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M1000 445V546H160V244" stroke="#17150F" stroke-width="1.8" stroke-dasharray="8 8"/><path d="M152 256L160 240L168 256" stroke="#17150F" stroke-width="1.8"/></g>
+<text x="160.0" y="150" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Capture</text>
+<text x="160.0" y="192" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">fixed camera, 4K</text>
+<text x="472.0" y="150" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Target</text>
+<text x="472.0" y="192" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">repainted shot</text>
+<text x="784.0" y="150" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Change</text>
+<text x="784.0" y="192" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one fix, own files</text>
+<text x="1096.0" y="150" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">X and Y</text>
+<text x="1096.0" y="192" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">shuffled pair</text>
+<text x="1408.0" y="150" text-anchor="middle" font-size="32" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Fresh judge</text>
+<text x="1408.0" y="192" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">never the author</text>
+<text x="1408" y="398" text-anchor="middle" font-size="24" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">win or tie?</text>
+<text x="1000" y="384" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Keep</text>
+<text x="1000" y="422" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">and commit</text>
+<text x="1220" y="372" text-anchor="middle" font-size="22" font-weight="500" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">yes</text>
+<text x="1408" y="556" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Revert</text>
+<text x="1424" y="490" text-anchor="start" font-size="22" font-weight="500" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">no</text>
+<text x="580" y="532" text-anchor="middle" font-size="24" font-weight="500" fill="#6B665B" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">next change</text>
+<text x="800" y="630" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Full round: two judges score out of 10, keep the lower. Stop at 8 or 9.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t d">
+<title id="t">An always-on agent: inbox, one worker, outbox</title>
+<desc id="d">Diagram: three triggers on the left, a message, a webhook and a timer coming due, all write to an inbox, marked in rust, that removes duplicates by source id and acknowledges fast. One worker per inbox picks up the event. Above it sits memory, holding only what cannot be looked up later; below it a key proxy, so the agent never holds real credentials. The worker ends every run in one of three ways in the outbox: send a result, decide there is nothing to say, or ask permission. A dashed rust line shows the answer to a permission request coming back into the inbox as a new event.</desc>
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="21" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3F3B33" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="x" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+    <path d="M0 0V7M0 0H7" stroke="#3F3B33" stroke-width="1"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#6B665B" stroke-width="0.9"/>
+  </pattern>
+</defs>
+<g filter="url(#wob)" fill="none" stroke="#17150F" stroke-linecap="round" stroke-linejoin="round"><path d="M40 150H260V230H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M268 190C320 190 310 320 346 320" stroke="#17150F" stroke-width="2"/><path d="M40 280H260V360H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M268 320C320 320 310 320 346 320" stroke="#17150F" stroke-width="2"/><path d="M40 410H260V490H40Z" fill="#F3F0E8" stroke-width="2"/><path d="M268 450C320 450 310 320 346 320" stroke="#17150F" stroke-width="2"/><path d="M344 312L358 320L344 328" stroke="#17150F" stroke-width="2"/><path d="M376 246H666V406H376Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M370 240H660V400H370Z" fill="#F3F0E8" stroke-width="2"/><path d="M370 240H660V252H370Z" fill="#B4431A" stroke="none" filter="url(#wash)" opacity=".9"/><path d="M668 320H736" stroke="#17150F" stroke-width="2"/><path d="M736 312L750 320L736 328" stroke="#17150F" stroke-width="2"/><path d="M766 246H1066V406H766Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M760 240H1060V400H760Z" fill="#F3F0E8" stroke-width="2"/><path d="M766 56H1066V176H766Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M760 50H1060V170H760Z" fill="#F3F0E8" stroke-width="2"/><path d="M910 178V232" stroke="#17150F" stroke-width="2"/><path d="M902 192L910 178L918 192" stroke="#17150F" stroke-width="2"/><path d="M766 476H1066V596H766Z" fill="url(#x)" opacity=".45" stroke="none"/><path d="M760 470H1060V590H760Z" fill="#F3F0E8" stroke-width="2"/><path d="M910 408V462" stroke="#17150F" stroke-width="2"/><path d="M902 448L910 462L918 448" stroke="#17150F" stroke-width="2"/><path d="M1200 150H1540V230H1200Z" fill="#F3F0E8" stroke-width="2"/><path d="M1068 320C1130 320 1120 190 1180 190" stroke="#17150F" stroke-width="2"/><path d="M1180 182L1194 190L1180 198" stroke="#17150F" stroke-width="2"/><path d="M1200 280H1540V360H1200Z" fill="#F3F0E8" stroke-width="2"/><path d="M1068 320C1130 320 1120 320 1180 320" stroke="#17150F" stroke-width="2"/><path d="M1180 312L1194 320L1180 328" stroke="#17150F" stroke-width="2"/><path d="M1200 410H1540V490H1200Z" fill="#F3F0E8" stroke-width="2"/><path d="M1068 320C1130 320 1120 450 1180 450" stroke="#17150F" stroke-width="2"/><path d="M1180 442L1194 450L1180 458" stroke="#17150F" stroke-width="2"/><path d="M1370 498V630H515V408" stroke="#B4431A" stroke-width="2" stroke-dasharray="8 8"/><path d="M507 422L515 408L523 422" stroke="#B4431A" stroke-width="2"/></g>
+<text x="150" y="200" text-anchor="middle" font-size="26" font-weight="500" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">message</text>
+<text x="150" y="330" text-anchor="middle" font-size="26" font-weight="500" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">webhook</text>
+<text x="150" y="460" text-anchor="middle" font-size="26" font-weight="500" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">timer due</text>
+<text x="515" y="306" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Inbox</text>
+<text x="515" y="346" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">dedupe by id</text>
+<text x="515" y="378" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">ack fast</text>
+<text x="910" y="306" text-anchor="middle" font-size="34" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Worker</text>
+<text x="910" y="346" text-anchor="middle" font-size="24" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">one per inbox</text>
+<text x="910" y="102" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Memory</text>
+<text x="910" y="140" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">what you can't re-find</text>
+<text x="910" y="522" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Key proxy</text>
+<text x="910" y="560" text-anchor="middle" font-size="22" font-weight="400" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">agent holds no keys</text>
+<text x="1370" y="200" text-anchor="middle" font-size="26" font-weight="500" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">send a result</text>
+<text x="1370" y="330" text-anchor="middle" font-size="26" font-weight="500" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">nothing to say</text>
+<text x="1370" y="460" text-anchor="middle" font-size="26" font-weight="500" fill="#3F3B33" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">ask permission</text>
+<text x="1370" y="120" text-anchor="middle" font-size="30" font-weight="600" fill="#17150F" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Outbox</text>
+<text x="1210" y="670" text-anchor="middle" font-size="24" font-weight="500" fill="#B4431A" stroke="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">the answer comes back as a new event</text>
+</svg>
