@@ -771,6 +771,18 @@ cloudflare/kitesurf:
         icon: globe
       - label: Workers page
         icon: cloud
+cloudflare/security-audit-skill:
+  short_name: security-audit-skill
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Your code
+        icon: file-code
+      - label: Audit skill
+        icon: shield-check
+      - label: Findings
+        icon: list-checks
 cobusgreyling/grok-bot-templates:
   short_name: Grok Bot Templates
   diagram:
@@ -2521,6 +2533,18 @@ lroolle/awesome-grokbot-templates:
         icon: search
       - label: Sales
         icon: megaphone
+luca-blight/thin-grok-bot-deep-work-on-cli:
+  short_name: thin-grok-bot
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Grok Bot
+        icon: bot
+      - label: Thin-bot skill
+        icon: sparkles
+      - label: Cursor / grok
+        icon: terminal
 lucas-martinic/polyfork-catalog:
   short_name: polyfork-catalog
   diagram:
@@ -2673,6 +2697,20 @@ manimcommunity/manim:
         icon: sigma
       - label: Math animation
         icon: film
+matteotitta/genesys-skills:
+  short_name: genesys-skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: genesys-skills
+        icon: megaphone
+      - label: Positioning
+        icon: target
+      - label: Content plan
+        icon: calendar-days
+      - label: LinkedIn
+        icon: box
 matteotitta/repo-structure-in-house:
   short_name: repo-structure
   diagram:
