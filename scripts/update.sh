@@ -38,6 +38,7 @@ fi
 log "rows";    node scripts/assign-rows.mjs        || fail "rows"
 if command -v claude >/dev/null 2>&1; then
   log "one-liners (new repos only)"; node scripts/generate-oneliners.mjs || log "one-liner generator failed; falling back to descriptions"
+  log "covers (new repos only)"; node scripts/generate-covers.mjs || log "cover generator failed; new repos get the default cover"
 fi
 log "build";   node scripts/build.mjs              || fail "build"
 log "test";    npm test --silent >/dev/null 2>&1   || fail "tests"

@@ -19,6 +19,12 @@ const PARALLEL = 3;
 const arg = (name) => { const i = process.argv.indexOf(name); return i > -1 ? process.argv[i + 1] : null; };
 const FORCE = process.argv.includes('--force');
 const LIMIT = Number(arg('--limit')) || Infinity;
+const STRICT = `
+
+A previous reply for these repos broke a rule. Check every node before you answer:
+- each label is 14 characters or fewer (count them; "Verified findings" is too long, "Findings" is fine)
+- io and pipeline have exactly 3 nodes, hub has exactly 4 with core 0
+- every icon is a real Lucide icon name`;
 
 const ICONS = new Set((await readdir(join(ROOT, 'node_modules/lucide-static/icons'))).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)));
 
@@ -84,21 +90,34 @@ async function main() {
   console.log(`${repos.length} live, ${extraIds.size} hand-written, ${Object.keys(existing).length} cached, ${todo.length} to generate in ${batches.length} batches`);
 
   const out = { ...existing };
+  const toItem = (r) => ({ id: r.id, name: r.name, category: r.category, what_it_does: lines[r.id] || '', github_description: (r.description || '').slice(0, 300), topics: (r.topics || []).slice(0, 8) });
+  const missed = [];
   let done = 0, failed = 0, next = 0;
   await Promise.all(Array.from({ length: PARALLEL }, async () => {
     while (next < batches.length) {
       const batch = batches[next++];
-      const items = batch.map((r) => ({ id: r.id, name: r.name, category: r.category, what_it_does: lines[r.id] || '', github_description: (r.description || '').slice(0, 300), topics: (r.topics || []).slice(0, 8) }));
+      const items = batch.map(toItem);
       let got = parseReply(await claude(prompt(examples, items)));
       if (!got) got = parseReply(await claude(prompt(examples, items)));
       const lower = Object.fromEntries(Object.entries(got || {}).map(([k, v]) => [k.toLowerCase(), v]));
       for (const r of batch) {
         const e = cleanEntry(lower[r.id.toLowerCase()]);
-        if (e) { out[r.id] = e; done++; } else failed++;
+        if (e) { out[r.id] = e; done++; } else missed.push(r);
       }
-      console.log(`  ${done} written, ${failed} left to the default cover`);
+      console.log(`  ${done} written, ${missed.length} to retry`);
     }
   }));
+
+  // One stricter pass for replies that broke a rule (usually a label over 16 characters).
+  for (let i = 0; i < missed.length; i += BATCH) {
+    const batch = missed.slice(i, i + BATCH);
+    const got = parseReply(await claude(prompt(examples, batch.map(toItem)) + STRICT));
+    const lower = Object.fromEntries(Object.entries(got || {}).map(([k, v]) => [k.toLowerCase(), v]));
+    for (const r of batch) {
+      const e = cleanEntry(lower[r.id.toLowerCase()]);
+      if (e) { out[r.id] = e; done++; } else failed++;
+    }
+  }
 
   const live = new Set(repos.map((r) => r.id));
   const sorted = Object.fromEntries(Object.keys(out).filter((k) => live.has(k)).sort().map((k) => [k, out[k]]));
