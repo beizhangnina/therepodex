@@ -72,7 +72,7 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 <!-- catalog:start -->
 
-469 repos, updated 2026-12-10. Browse and search at https://therepodex.com.
+469 repos, updated 2026-12-11. Browse and search at https://therepodex.com.
 
 [GTM](#gtm) (67) · [Design](#design) (128) · [Build](#build) (118) · [Video](#video) (94) · [Game](#game) (62)
 
