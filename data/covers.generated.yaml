@@ -179,6 +179,18 @@ agricidaniel/claude-ads:
         icon: shield-check
       - label: Audit report
         icon: file-text
+ahmedkhaleel2004/gitdiagram:
+  short_name: gitdiagram
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: GitHub repo
+        icon: box
+      - label: gitdiagram
+        icon: workflow
+      - label: Diagram + video
+        icon: clapperboard
 ahujasid/mcp-for-blender:
   short_name: Blender MCP
   diagram:
@@ -423,6 +435,20 @@ anthropics/skills:
         icon: sparkles
       - label: New abilities
         icon: wand-sparkles
+appwrite/appwrite:
+  short_name: Appwrite
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Appwrite
+        icon: server
+      - label: Auth
+        icon: key-round
+      - label: Database
+        icon: database
+      - label: Functions
+        icon: code
 aquasecurity/trivy:
   short_name: Trivy
   diagram:
@@ -483,6 +509,18 @@ arminando/gamerig:
         icon: bone
       - label: Game-ready rig
         icon: gamepad-2
+arnasdon/wacrm:
+  short_name: wacrm
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: WhatsApp chats
+        icon: message-circle
+      - label: wacrm
+        icon: users
+      - label: Sales pipeline
+        icon: chart-line
 aronhy/marketing-skill-hub:
   short_name: marketing-skill-hub
   diagram:
@@ -545,6 +583,18 @@ auburn/fastnoise2:
         icon: cpu
       - label: Noise map
         icon: image
+awesomeguy2323/future-city-walk:
+  short_name: future-city-walk
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Python code
+        icon: file-code
+      - label: Blender
+        icon: box
+      - label: 3D city
+        icon: building-2
 axtonliu/axton-obsidian-visual-skills:
   short_name: Obsidian Visual Skills
   diagram:
@@ -557,6 +607,18 @@ axtonliu/axton-obsidian-visual-skills:
         icon: sparkles
       - label: Diagrams
         icon: workflow
+baidu/unlimited-svg:
+  short_name: Unlimited-SVG
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Image / prompt
+        icon: image
+      - label: Unlimited-SVG
+        icon: pen-tool
+      - label: SVG graphic
+        icon: shapes
 ban-ge/hanfu-pose:
   short_name: hanfu-pose
   diagram:
@@ -621,6 +683,20 @@ benjitaylor/skills:
         icon: film
       - label: Bento grids
         icon: layout-template
+bilalgursen/liquid-glass:
+  short_name: liquid-glass
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: liquid-glass
+        icon: sparkles
+      - label: Buttons
+        icon: square
+      - label: Switches
+        icon: toggle-right
+      - label: Sliders
+        icon: sliders-horizontal
 blender/blender:
   short_name: Blender
   diagram:
@@ -783,6 +859,30 @@ cloudflare/security-audit-skill:
         icon: shield-check
       - label: Findings
         icon: list-checks
+cloudflare/skills:
+  short_name: Cloudflare skills
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Coding agent
+        icon: bot
+      - label: Skills
+        icon: puzzle
+      - label: Cloudflare app
+        icon: cloud
+cnr-isti-vclab/pymeshlab:
+  short_name: PyMeshLab
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Broken mesh
+        icon: box
+      - label: PyMeshLab
+        icon: wand-sparkles
+      - label: Clean mesh
+        icon: layers
 cobusgreyling/grok-bot-templates:
   short_name: Grok Bot Templates
   diagram:
@@ -821,6 +921,18 @@ cocopon/tweakpane:
         icon: layout-panel-left
       - label: Live values
         icon: activity
+comet-ml/opik:
+  short_name: Opik
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: LLM app
+        icon: bot
+      - label: Opik
+        icon: scan-search
+      - label: Dashboards
+        icon: chart-line
 commonstackai/uncommonroute:
   short_name: UncommonRoute
   diagram:
@@ -845,6 +957,18 @@ composiohq/awesome-claude-skills:
         icon: list
       - label: Skill plugged in
         icon: puzzle
+composiohq/composio:
+  short_name: Composio
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: Composio
+        icon: plug
+      - label: SaaS apps
+        icon: globe
 conardli/garden-skills:
   short_name: garden-skills
   diagram:
@@ -871,6 +995,20 @@ confettifx/the-forge:
         icon: layers
       - label: PC / console
         icon: monitor-smartphone
+croffasia/itsaplan:
+  short_name: itsaplan
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: itsaplan
+        icon: list-checks
+      - label: Issues
+        icon: bug
+      - label: Gantt plans
+        icon: calendar-clock
+      - label: AI agents
+        icon: bot
 cruzedevelopment/use-ui-libraries:
   short_name: use-ui-libraries
   diagram:
@@ -883,6 +1021,18 @@ cruzedevelopment/use-ui-libraries:
         icon: library
       - label: Library UI
         icon: layout-template
+cursor/plugins:
+  short_name: Cursor plugins
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Plugin spec
+        icon: file-text
+      - label: Cursor plugins
+        icon: plug
+      - label: Extended Cursor
+        icon: code
 d3voz/openjutsu:
   short_name: openjutsu
   diagram:
@@ -1029,6 +1179,30 @@ dimpurr/grok-bot-gateway:
         icon: plug
       - label: Grok Bot
         icon: bot
+dlr-rm/blenderproc:
+  short_name: BlenderProc
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Python script
+        icon: file-code
+      - label: BlenderProc
+        icon: box
+      - label: Photoreal images
+        icon: image
+dmtrkovalenko/fframes:
+  short_name: fframes
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Video code
+        icon: code
+      - label: fframes
+        icon: cpu
+      - label: Rendered video
+        icon: film
 donmccurdy/gltf-transform:
   short_name: glTF-Transform
   diagram:
@@ -1353,6 +1527,18 @@ finktheartist/sakuga-vfx:
         icon: sparkles
       - label: Smoke + impact
         icon: wand-sparkles
+firecrawl/firecrawl:
+  short_name: Firecrawl
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Website
+        icon: globe
+      - label: Firecrawl
+        icon: search
+      - label: LLM-ready data
+        icon: database
 firecrawl/open-lovable:
   short_name: open-lovable
   diagram:
@@ -1401,6 +1587,18 @@ flaqai/backlink_skills:
         icon: filter
       - label: 743 directories
         icon: database
+fogleman/sdf:
+  short_name: sdf
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Python SDFs
+        icon: code
+      - label: sdf
+        icon: box
+      - label: 3D mesh
+        icon: layers
 franciscop/ola:
   short_name: Ola
   diagram:
@@ -1643,6 +1841,18 @@ google-labs-code/stitch-skills:
         icon: puzzle
       - label: UI pages
         icon: layout-template
+googlechrome/modern-web-guidance:
+  short_name: modern-web-guidance
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: Web guidance
+        icon: book-open-check
+      - label: Current code
+        icon: file-code
 googlecloudplatform/generative-ai:
   short_name: generative-ai
   diagram:
@@ -1939,6 +2149,20 @@ hypit-ai/hypit:
         icon: copy
       - label: 100 variants
         icon: layers
+ibelick/skills:
+  short_name: ibelick skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Agent skills
+        icon: sparkles
+      - label: Site palette
+        icon: palette
+      - label: Type styles
+        icon: type
+      - label: Film / photo
+        icon: camera
 igoraherne/spellcast3d:
   short_name: Spellcast3d
   diagram:
@@ -2015,6 +2239,18 @@ itchio/butler:
         icon: terminal
       - label: itch.io page
         icon: globe
+itsthecsguy/ratchet:
+  short_name: ratchet
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: CLAUDE.md rules
+        icon: file-text
+      - label: ratchet
+        icon: shield-check
+      - label: Fixed checks
+        icon: list-checks
 ivanmurzak/unity-mcp:
   short_name: Unity-MCP
   diagram:
@@ -2039,6 +2275,20 @@ jackvitick/socialync-mcp:
         icon: calendar-clock
       - label: Social posts
         icon: share-2
+jakeschincariol/instagram-agent-skill:
+  short_name: Instagram Agent Skill
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Instagram skills
+        icon: box
+      - label: Reel hooks
+        icon: clapperboard
+      - label: Captions
+        icon: captions
+      - label: Weekly plan
+        icon: calendar-clock
 jakubkrehel/make-interfaces-feel-better:
   short_name: Interfaces Feel Better
   diagram:
@@ -2051,6 +2301,18 @@ jakubkrehel/make-interfaces-feel-better:
         icon: sparkles
       - label: Better feel
         icon: wand-sparkles
+jamesdimachkie/make-the-film:
+  short_name: make-the-film
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Open brief
+        icon: file-text
+      - label: make-the-film
+        icon: film
+      - label: Short film
+        icon: clapperboard
 jaredtrichard/grok-factory:
   short_name: grok-factory
   diagram:
@@ -2261,6 +2523,108 @@ kajisho5/ffmpeg-skill:
         icon: film
       - label: Captioned cut
         icon: captions
+kevinpbuckley/vibeue:
+  short_name: VibeUE
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your prompt
+        icon: message-square
+      - label: VibeUE
+        icon: gamepad-2
+      - label: UE5 scene
+        icon: mountain
+kevintngo/game-dev-guide:
+  short_name: game-dev-guide
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Game dev guide
+        icon: book-open
+      - label: 42 concepts
+        icon: list-checks
+      - label: 3D demos
+        icon: box
+      - label: Prompts
+        icon: message-square
+kevintngo/hollowcore:
+  short_name: hollowcore
+  diagram:
+    layout: pipeline
+    core: 2
+    nodes:
+      - label: 106-word prompt
+        icon: message-square
+      - label: AI art + audio
+        icon: sparkles
+      - label: Sci-fi game
+        icon: gamepad-2
+kevintngo/last-lantern:
+  short_name: last-lantern
+  diagram:
+    layout: pipeline
+    core: 2
+    nodes:
+      - label: Full prompt
+        icon: message-square
+      - label: AI build
+        icon: bot
+      - label: Browser game
+        icon: gamepad-2
+kevintngo/looseleaf:
+  short_name: looseleaf
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: shadcn registry
+        icon: package
+      - label: looseleaf
+        icon: pen-tool
+      - label: React UI
+        icon: layout-template
+kevintngo/starglade:
+  short_name: starglade
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: starglade
+        icon: gamepad-2
+      - label: 1v1 MOBA
+        icon: swords
+      - label: Pixel art
+        icon: image
+      - label: In browser
+        icon: globe
+kevintngo/statechart-art:
+  short_name: statechart-art
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: statechart-art
+        icon: pen-tool
+      - label: 4 statecharts
+        icon: workflow
+      - label: Boba shop
+        icon: store
+      - label: Drawn in code
+        icon: code
+kevintngo/voidlight:
+  short_name: voidlight
+  diagram:
+    layout: pipeline
+    core: 2
+    nodes:
+      - label: AI images
+        icon: image
+      - label: Tripo 3D
+        icon: box
+      - label: Souls-like
+        icon: gamepad-2
 khronosgroup/gltf-blender-io:
   short_name: glTF-Blender-IO
   diagram:
@@ -2361,6 +2725,18 @@ kylonai/self-driving-growth:
         icon: bot
       - label: Human approval
         icon: user-check
+kylonai/self-driving-seo:
+  short_name: self-driving-seo
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Find topics
+        icon: search
+      - label: Draft
+        icon: pen-line
+      - label: You publish
+        icon: chart-line
 kyy-logs/code-review-gate-skill:
   short_name: code-review-gate
   diagram:
@@ -2445,6 +2821,18 @@ leonxlnx/earshot:
         icon: audio-waveform
       - label: Sound effect
         icon: volume-2
+libigl/libigl-python-bindings:
+  short_name: libigl
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: 3D mesh
+        icon: box
+      - label: libigl
+        icon: wand-sparkles
+      - label: Smooth mesh
+        icon: layers
 librechat-ai/librechat:
   short_name: LibreChat
   diagram:
@@ -2581,6 +2969,18 @@ lucide-icons/lucide:
         icon: shapes
       - label: SVG icon
         icon: pen-tool
+luminabench/lumina-sfx:
+  short_name: lumina-sfx
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Sound idea
+        icon: message-square
+      - label: lumina-sfx
+        icon: audio-waveform
+      - label: WAV files
+        icon: music
 lumizone/postsider:
   short_name: Postsider
   diagram:
@@ -2723,6 +3123,18 @@ matteotitta/repo-structure-in-house:
         icon: folder-tree
       - label: Claude writing
         icon: pen-line
+maximhq/bifrost:
+  short_name: Bifrost
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: OpenAI API call
+        icon: plug
+      - label: Bifrost
+        icon: server
+      - label: Many LLMs
+        icon: cpu
 maximilianfeix/plinkfx:
   short_name: plinkfx
   diagram:
@@ -2971,6 +3383,30 @@ milind-soni/openmausbot:
         icon: bot
       - label: Virtual machine
         icon: server
+mitchstares/drawio-design:
+  short_name: drawio-design
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Diagram brief
+        icon: file-text
+      - label: drawio-design
+        icon: workflow
+      - label: draw.io file
+        icon: shapes
+mjmirza/app-store-compliance:
+  short_name: app-store-compliance
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Your app
+        icon: smartphone
+      - label: Rule check
+        icon: shield-check
+      - label: Ready to submit
+        icon: circle-check
 mkay00/grok-bot-second-brain:
   short_name: grok-bot-second-brain
   diagram:
@@ -2983,6 +3419,20 @@ mkay00/grok-bot-second-brain:
         icon: brain
       - label: Grok Bot
         icon: bot
+mocasus/unprompted:
+  short_name: unprompted
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: unprompted
+        icon: palette
+      - label: WCAG styles
+        icon: swatch-book
+      - label: Anti-slop check
+        icon: scan-search
+      - label: MCP server
+        icon: plug
 modelscope/funclip:
   short_name: FunClip
   diagram:
@@ -3117,6 +3567,18 @@ multica-ai/andrej-karpathy-skills:
         icon: file-text
       - label: Fewer mistakes
         icon: shield-check
+mvanhorn/last30days-skill:
+  short_name: last30days
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Any topic
+        icon: search
+      - label: last30days
+        icon: scan-search
+      - label: What people say
+        icon: message-circle
 mwni/blender-animation-retargeting:
   short_name: Animation Retargeting
   diagram:
@@ -3291,6 +3753,18 @@ nigo-studio/ai-film-skills:
         icon: users
       - label: Action shorts
         icon: film
+nihui/h3-ncnn-vulkan:
+  short_name: h3-ncnn-vulkan
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Text / frames
+        icon: file-text
+      - label: h3-ncnn
+        icon: cpu
+      - label: Video + audio
+        icon: film
 nolly-studio/cult-ui:
   short_name: Cult UI
   diagram:
@@ -3423,6 +3897,18 @@ op7418/guizang-game-skill:
         icon: gamepad-2
       - label: Browser 3D game
         icon: globe
+openai/codex-plugin-cc:
+  short_name: codex-plugin-cc
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Claude Code
+        icon: terminal
+      - label: Codex plugin
+        icon: plug
+      - label: Review / task
+        icon: circle-check
 openai/codex-security:
   short_name: codex-security
   diagram:
@@ -3667,6 +4153,18 @@ petergyang/video-short:
         icon: clapperboard
       - label: Short video
         icon: film
+pingdotgg/t3code:
+  short_name: T3 Code
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Phone / PC
+        icon: smartphone
+      - label: T3 Code
+        icon: terminal
+      - label: Coding agents
+        icon: bot
 pixijs/pixijs:
   short_name: PixiJS
   diagram:
@@ -3813,6 +4311,18 @@ postoncehq/postonce-skills:
         icon: send
       - label: Social posts
         icon: share-2
+princeton-vl/infinigen:
+  short_name: Infinigen
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Scene settings
+        icon: sliders-horizontal
+      - label: Infinigen
+        icon: globe
+      - label: 3D world
+        icon: box
 profrino/blender-mcp-assembly-skill:
   short_name: Blender Assembly
   diagram:
@@ -3849,6 +4359,20 @@ quantumnous/new-api:
         icon: server
       - label: Many models
         icon: cpu
+quodsoler/unreal-engine-skills:
+  short_name: unreal-engine-skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: UE skills
+        icon: gamepad-2
+      - label: Gameplay
+        icon: puzzle
+      - label: Rendering
+        icon: layers
+      - label: Networking
+        icon: server
 qwenaudio/cosyvoice:
   short_name: CosyVoice
   diagram:
@@ -3861,6 +4385,18 @@ qwenaudio/cosyvoice:
         icon: mic
       - label: Speech
         icon: audio-lines
+ranjian0/building_tools:
+  short_name: building_tools
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Floor plan
+        icon: ruler
+      - label: building_tools
+        icon: building-2
+      - label: Blender building
+        icon: box
 ranxianglei/billion-context:
   short_name: billion-context
   diagram:
@@ -4047,6 +4583,18 @@ s87343472/backlink-pilot:
         icon: send
       - label: Directories
         icon: link
+samuelz12/research-sources:
+  short_name: research-sources
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: X + Reddit
+        icon: globe
+      - label: research-sources
+        icon: scan-search
+      - label: Your agent
+        icon: bot
 sanyuan0704/sanyuan-skills:
   short_name: sanyuan-skills
   diagram:
@@ -4195,6 +4743,20 @@ showheyohtaki/motion-prompt:
         icon: wand-sparkles
       - label: AI prompt
         icon: sparkles
+shubhamsaboo/awesome-llm-apps:
+  short_name: awesome-llm-apps
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: LLM apps
+        icon: layers
+      - label: AI agents
+        icon: bot
+      - label: RAG apps
+        icon: database
+      - label: Agent skills
+        icon: puzzle
 shuhangge/grokbot-queue:
   short_name: grokbot-queue
   diagram:
@@ -4243,6 +4805,20 @@ sirioberati/ai-filmmaking-camera-control-seedance-2-5:
         icon: clapperboard
       - label: Seedance video
         icon: video
+slayhorizon/godot-tiny-mmo:
+  short_name: godot-tiny-mmo
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Tiny MMO
+        icon: gamepad-2
+      - label: Godot 4
+        icon: box
+      - label: Multiplayer
+        icon: users
+      - label: Cross-platform
+        icon: monitor-smartphone
 sleepy-zone/ai-ref-library-cn:
   short_name: AI Ref Library CN
   diagram:
@@ -4733,6 +5309,32 @@ tugcantopaloglu/godot-mcp:
         icon: plug
       - label: Godot 4 game
         icon: gamepad-2
+tumourlove/monolith:
+  short_name: Monolith
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: AI assistant
+        icon: bot
+      - label: Monolith MCP
+        icon: plug
+      - label: UE5 Blueprints
+        icon: workflow
+twentyhq/twenty:
+  short_name: Twenty
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Twenty CRM
+        icon: users
+      - label: Contacts
+        icon: contact
+      - label: AI workflows
+        icon: workflow
+      - label: Self-hosted
+        icon: server
 ucupumar/ucupaint:
   short_name: Ucupaint
   diagram:
@@ -4957,6 +5559,18 @@ voltagent/awesome-openclaw-skills:
         icon: list-checks
       - label: By category
         icon: layers
+vuilabsai/luna-translator:
+  short_name: Luna Translator
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Live speech
+        icon: mic
+      - label: Luna
+        icon: languages
+      - label: Captions + audio
+        icon: captions
 walkinglabs/learn-harness-engineering:
   short_name: learn-harness-eng
   diagram:
@@ -5067,6 +5681,18 @@ wquguru/fable52-fps-repro:
         icon: message-square
       - label: Cost data
         icon: chart-line
+wrong-nebula/sculta:
+  short_name: sculta
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: AI agent
+        icon: bot
+      - label: sculta
+        icon: box
+      - label: 3D scene
+        icon: layers
 wy51ai/floorplan-3d:
   short_name: floorplan-3d
   diagram:
@@ -5091,6 +5717,30 @@ wyattblue/auto-editor:
         icon: scissors
       - label: Tight cut
         icon: clapperboard
+xai-org/x-algorithm:
+  short_name: x-algorithm
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: X posts
+        icon: message-square
+      - label: x-algorithm
+        icon: chart-line
+      - label: For You feed
+        icon: rss
+xerj-org/xerj:
+  short_name: xerj
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Code + docs
+        icon: file-code
+      - label: xerj
+        icon: scan-search
+      - label: Agent search
+        icon: bot
 xiangyu-cas/xiaohongshu-ops-skill:
   short_name: Xiaohongshu Ops
   diagram:
@@ -5349,6 +5999,18 @@ zhanghao123vip/ai-manju-skills:
         icon: clapperboard
       - label: Storyboards
         icon: layout-template
+zhouxiaoka/autoclip:
+  short_name: AutoClip
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Long video
+        icon: film
+      - label: AutoClip
+        icon: clapperboard
+      - label: Short clips
+        icon: captions
 zhuyansen/backlink-guard:
   short_name: backlink-guard
   diagram:
