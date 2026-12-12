@@ -205,7 +205,9 @@ main.page { flex: 1 0 auto; }
   min-height: 72px;
   border-bottom: 1px solid var(--rule);
 }
-.hero-window { display: none; }
+.hero-window { display: none; touch-action: none; }
+.hero.is-grab { cursor: grab; }
+.hero.is-dragging, .hero.is-dragging * { cursor: grabbing; -webkit-user-select: none; user-select: none; }
 .hero-copy { max-width: 720px; padding-top: var(--s-7); }
 .hero-eyebrow {           /* the one uppercase label on the page */
   margin: 0 0 var(--s-5);

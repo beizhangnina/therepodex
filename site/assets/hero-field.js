@@ -2,7 +2,9 @@
    Hundreds of ink dots (one per repo, size ~ stars) drift like scattered type.
    A lens follows the cursor (or wanders on its own on touch / narrow screens)
    and pulls nearby dots into an ordered, baseline-aligned grid with mono labels.
-   Hand-picked repos turn rust inside the lens. Canvas 2D, no libraries. */
+   Hand-picked repos turn rust inside the lens. Canvas 2D, no libraries.
+   Play: press on empty field and drag to carry the lens and stir the dots;
+   let go mid-move to fling it. Stirred dots spring back to their drift. */
 (function () {
   "use strict";
 
@@ -46,8 +48,9 @@
   var dots = [];
   var gridCanvas = document.createElement("canvas");
   var gctx = gridCanvas.getContext("2d");
-  var lens = { x: 0, y: 0 };
+  var lens = { x: 0, y: 0, vx: 0, vy: 0, fling: false, ret: 1, grip: 0 };
   var pointer = { active: false, x: 0, y: 0 };
+  var drag = { on: false, id: null, x: 0, y: 0, vx: 0, vy: 0, t: 0 };
   var slotOwner = new Map();
   var running = false, visible = true, raf = 0, last = 0, clock = 0;
 
@@ -96,6 +99,11 @@
     if (zone.x1 < zone.x0) zone.x1 = zone.x0 = (zone.x0 + zone.x1) / 2;
     if (zone.y1 < zone.y0) zone.y1 = zone.y0 = (zone.y0 + zone.y1) / 2;
     L.zone = zone;
+    // where a thrown lens can travel: the open field, not under the copy column
+    var m = L.R * 0.35;
+    L.box = mobile
+      ? { x0: m, x1: W - m, y0: m, y1: Math.max(m, zone.y1 + L.R * 0.5) }
+      : { x0: Math.min(zone.x0 - L.R * 0.4, W - m), x1: W - m, y0: m, y1: H - m };
 
     // label text, truncated to the cell once per layout
     ctx.font = L.font;
@@ -131,7 +139,8 @@
         vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp,
         ph: rand() * Math.PI * 2, wob: 1 + rand() * 2,
         r: r, a: 0.08 + clamp((r - 1.6) / 1.6, 0, 1) * 0.1,
-        t: 0, slot: null, sx: 0, sy: 0, ox: 0, oy: 0
+        t: 0, slot: null, sx: 0, sy: 0, ox: 0, oy: 0,
+        dx: 0, dy: 0, dvx: 0, dvy: 0 // stir offset, springs back to 0
       });
     }
   }
@@ -209,17 +218,40 @@
   /* ---------- simulation ---------- */
   function step(dt) {
     clock += dt;
-    var tx, ty;
-    if (pointer.active && !L.auto) { tx = pointer.x; ty = pointer.y; }
-    else {
-      var z = L.zone;
-      tx = (z.x0 + z.x1) / 2 + ((z.x1 - z.x0) / 2) * Math.sin(clock * 0.055);
-      ty = (z.y0 + z.y1) / 2 + ((z.y1 - z.y0) / 2) * Math.sin(clock * 0.085 + 1.2);
+    var tx, ty, k;
+    if (drag.on) {
+      // held: the lens sits under the finger, a touch behind
+      k = 1 - Math.exp(-dt * 20);
+      lens.x += (drag.x - lens.x) * k;
+      lens.y += (drag.y - lens.y) * k;
+      if (performance.now() - drag.t > 90) { drag.vx *= 0.8; drag.vy *= 0.8; } // held still
+    } else if (lens.fling) {
+      // thrown: coast with friction, bounce softly off the hero's edges
+      lens.x += lens.vx * dt; lens.y += lens.vy * dt;
+      var f = Math.exp(-dt * 1.5);
+      lens.vx *= f; lens.vy *= f;
+      var bx = L.box;
+      if (lens.x < bx.x0 && lens.vx < 0) lens.vx = -lens.vx * 0.55;
+      else if (lens.x > bx.x1 && lens.vx > 0) lens.vx = -lens.vx * 0.55;
+      if (lens.y < bx.y0 && lens.vy < 0) lens.vy = -lens.vy * 0.55;
+      else if (lens.y > bx.y1 && lens.vy > 0) lens.vy = -lens.vy * 0.55;
+      if (lens.vx * lens.vx + lens.vy * lens.vy < 900) { lens.fling = false; lens.ret = 0; }
+    } else {
+      if (pointer.active && !L.auto) { tx = pointer.x; ty = pointer.y; }
+      else {
+        var z = L.zone;
+        tx = (z.x0 + z.x1) / 2 + ((z.x1 - z.x0) / 2) * Math.sin(clock * 0.055);
+        ty = (z.y0 + z.y1) / 2 + ((z.y1 - z.y0) / 2) * Math.sin(clock * 0.085 + 1.2);
+      }
+      // after a throw, drift home slowly before following again
+      lens.ret = Math.min(1, lens.ret + dt / 1.6);
+      k = 1 - Math.exp(-dt * (pointer.active ? 3.5 : 1.5) * (0.12 + 0.88 * lens.ret * lens.ret));
+      lens.x += (tx - lens.x) * k;
+      lens.y += (ty - lens.y) * k;
     }
-    var k = 1 - Math.exp(-dt * (pointer.active ? 3.5 : 1.5));
-    lens.x += (tx - lens.x) * k;
-    lens.y += (ty - lens.y) * k;
 
+    var SR = L.mobile ? 72 : 104, SR2 = SR * SR;
+    var mix9 = Math.min(1, dt * 9);
     for (var i = 0; i < dots.length; i++) {
       var d = dots[i];
       d.x += d.vx * dt; d.y += d.vy * dt;
@@ -227,8 +259,27 @@
       if (d.y < -8) d.y += H + 16; else if (d.y > H + 8) d.y -= H + 16;
       d.ox = Math.sin(clock * 0.3 + d.ph) * d.wob;
       d.oy = Math.cos(clock * 0.25 + d.ph * 1.3) * d.wob * 0.6;
+
+      // stir: dots under a dragging finger get swept along and nudged aside
+      if (drag.on) {
+        var qx = d.x + d.ox + d.dx - drag.x, qy = d.y + d.oy + d.dy - drag.y, q2 = qx * qx + qy * qy;
+        if (q2 < SR2) {
+          var q = Math.sqrt(q2) || 1, w = 1 - q / SR;
+          d.dvx += (drag.vx * 0.7 - d.dvx) * w * mix9 + (qx / q) * w * 260 * dt;
+          d.dvy += (drag.vy * 0.7 - d.dvy) * w * mix9 + (qy / q) * w * 260 * dt;
+        }
+      }
+      // spring back (slightly under-damped, so they settle with a small wobble)
+      if (d.dx || d.dy || d.dvx || d.dvy) {
+        d.dvx += (-26 * d.dx - 4.2 * d.dvx) * dt;
+        d.dvy += (-26 * d.dy - 4.2 * d.dvy) * dt;
+        d.dx = clamp(d.dx + d.dvx * dt, -110, 110);
+        d.dy = clamp(d.dy + d.dvy * dt, -110, 110);
+        if (Math.abs(d.dx) + Math.abs(d.dy) < 0.05 && Math.abs(d.dvx) + Math.abs(d.dvy) < 0.5) { d.dx = d.dy = d.dvx = d.dvy = 0; }
+      }
     }
     assign();
+    lens.grip += ((drag.on ? 1 : 0) - lens.grip) * (1 - Math.exp(-dt * 10));
     var tk = 1 - Math.exp(-dt * 2.6);
     for (var n = 0; n < dots.length; n++) {
       var dd = dots[n];
@@ -270,7 +321,7 @@
     ctx.stroke();
     ctx.restore();
 
-    ctx.strokeStyle = rgba(INK, 0.08);
+    ctx.strokeStyle = rgba(INK, 0.08 + 0.1 * lens.grip);
     ctx.lineWidth = 1;
     ctx.beginPath(); ctx.arc(lx, ly, R, 0, Math.PI * 2); ctx.stroke();
 
@@ -280,7 +331,7 @@
       var d = dots[i];
       var bx = d.x + d.ox, by = d.y + d.oy;
       var e = ease(d.t);
-      var px = bx + (d.sx - bx) * e, py = by + (d.sy - by) * e;
+      var px = bx + (d.sx - bx) * e + d.dx, py = by + (d.sy - by) * e + d.dy;
       var a = d.a, col = INK;
       if (e > 0) {
         a = d.a + (0.5 - d.a) * e;
@@ -351,6 +402,50 @@
     pointer.active = true;
   });
   hero.addEventListener("pointerleave", function () { pointer.active = false; });
+
+  /* ---------- drag and fling ---------- */
+  // only the empty field is grabbable: text, links, search and tabs keep working as before
+  var NOGRAB = "a,button,input,textarea,select,label,summary,kbd,[contenteditable],h1,h2,h3,p,li,.hero-copy,.hero-bar,.index-section,.hero-results";
+  function grabbable(t) { return !reduceMQ.matches && t && t.closest && !t.closest(NOGRAB); }
+  function local(e) { var r = canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+
+  hero.addEventListener("pointerdown", function (e) {
+    if (drag.on || (e.pointerType === "mouse" && e.button !== 0) || !grabbable(e.target)) return;
+    var p = local(e);
+    drag.on = true; drag.id = e.pointerId;
+    drag.x = p.x; drag.y = p.y; drag.vx = drag.vy = 0; drag.t = performance.now();
+    lens.fling = false; lens.ret = 1;
+    try { hero.setPointerCapture(e.pointerId); } catch (_) {}
+    hero.classList.add("is-dragging");
+    e.preventDefault();
+    start();
+  });
+  hero.addEventListener("pointermove", function (e) {
+    if (!drag.on) {
+      if (e.pointerType === "mouse") hero.classList.toggle("is-grab", !!grabbable(e.target));
+      return;
+    }
+    if (e.pointerId !== drag.id) return;
+    var p = local(e), now = performance.now(), dt = Math.max(4, now - drag.t) / 1000;
+    drag.vx = drag.vx * 0.5 + ((p.x - drag.x) / dt) * 0.5;
+    drag.vy = drag.vy * 0.5 + ((p.y - drag.y) / dt) * 0.5;
+    drag.x = p.x; drag.y = p.y; drag.t = now;
+    pointer.x = p.x; pointer.y = p.y;
+  });
+  function release(e) {
+    if (!drag.on || e.pointerId !== drag.id) return;
+    drag.on = false;
+    hero.classList.remove("is-dragging");
+    var vx = drag.vx, vy = drag.vy;
+    if (performance.now() - drag.t > 90) vx = vy = 0; // held still before letting go
+    var sp = Math.sqrt(vx * vx + vy * vy), cap = 2600;
+    if (sp > cap) { vx *= cap / sp; vy *= cap / sp; sp = cap; }
+    if (sp > 120) { lens.vx = vx; lens.vy = vy; lens.fling = true; }
+    else { lens.ret = 0.4; }
+    if (e.pointerType !== "mouse") pointer.active = false;
+  }
+  hero.addEventListener("pointerup", release);
+  hero.addEventListener("pointercancel", release);
 
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (entries) {
