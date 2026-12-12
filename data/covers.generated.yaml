@@ -227,6 +227,18 @@ aiming-lab/autoharness:
         icon: shield-check
       - label: Governed run
         icon: layers
+aiplayerdayu/dayu-megalophobia-concept-designer:
+  short_name: Megalophobia Designer
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Giant idea
+        icon: lightbulb
+      - label: Concept skill
+        icon: sparkles
+      - label: Image prompt
+        icon: image
 albert-weasker/niubigeo:
   short_name: niubigeo
   diagram:
@@ -607,6 +619,18 @@ axtonliu/axton-obsidian-visual-skills:
         icon: sparkles
       - label: Diagrams
         icon: workflow
+azagaya/laigter:
+  short_name: Laigter
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: 2D sprite
+        icon: image
+      - label: Laigter
+        icon: layers
+      - label: Normal map
+        icon: box
 baidu/unlimited-svg:
   short_name: Unlimited-SVG
   diagram:
@@ -1673,6 +1697,18 @@ gamedev-skills/awesome-gamedev-agent-skills:
         icon: globe
       - label: Skill router
         icon: workflow
+gamezxz/pixel-art-studio:
+  short_name: Pixel Art Studio
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Draw by script
+        icon: terminal
+      - label: Pixel Art Studio
+        icon: pen-tool
+      - label: Grid snap
+        icon: grid-3x3
 garrytan/gbrain:
   short_name: gbrain
   diagram:
@@ -2227,6 +2263,18 @@ inspiaaa/unityhfsm:
         icon: workflow
       - label: State logic
         icon: git-branch
+irenerachel/celestial-architect-skill:
+  short_name: Celestial Architect
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Scene idea
+        icon: lightbulb
+      - label: Architect skill
+        icon: sparkles
+      - label: Palace prompt
+        icon: image
 itchio/butler:
   short_name: butler
   diagram:
@@ -2353,6 +2401,18 @@ jdhruv14/line-art-animation:
         icon: sun-moon
       - label: SVG scenes
         icon: image
+jenissimo/unfake.js:
+  short_name: unfake.js
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: AI pixel art
+        icon: image
+      - label: unfake.js
+        icon: wand-sparkles
+      - label: True pixel grid
+        icon: grid-3x3
 jeremybrasher/grokbot-skills:
   short_name: grokbot-skills
   diagram:
@@ -2523,6 +2583,18 @@ kajisho5/ffmpeg-skill:
         icon: film
       - label: Captioned cut
         icon: captions
+kennethjallen/proper-pixel-art:
+  short_name: Proper Pixel Art
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: AI pixel art
+        icon: image
+      - label: Proper Pixel
+        icon: scan-search
+      - label: Clean sprite
+        icon: grid-3x3
 kevinpbuckley/vibeue:
   short_name: VibeUE
   diagram:
@@ -3097,6 +3169,18 @@ manimcommunity/manim:
         icon: sigma
       - label: Math animation
         icon: film
+mankidev/codixel:
+  short_name: codixel
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Reference image
+        icon: image
+      - label: codixel
+        icon: sparkles
+      - label: Sprite sheet
+        icon: layout-grid
 matteotitta/genesys-skills:
   short_name: genesys-skills
   diagram:
@@ -4535,6 +4619,18 @@ renezander030/capcut-cli:
         icon: terminal
       - label: Edited video
         icon: scissors
+renmu2017/skypalace:
+  short_name: SkyPalace
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: One sentence
+        icon: message-square
+      - label: SkyPalace
+        icon: sparkles
+      - label: Palace video
+        icon: clapperboard
 ringhyacinth/star-office-ui:
   short_name: Star Office UI
   diagram:
@@ -4781,6 +4877,20 @@ signalsmith-audio/signalsmith-stretch:
         icon: code
       - label: Pitch / time
         icon: audio-waveform
+siilwyn/awesome-pixel-art:
+  short_name: awesome-pixel-art
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Pixel art list
+        icon: list
+      - label: Tools
+        icon: pen-tool
+      - label: Resources
+        icon: book-open
+      - label: References
+        icon: link
 simo255/multibot:
   short_name: multiBot
   diagram:
@@ -5631,6 +5741,18 @@ whitetowerai/ohmygame:
         icon: gamepad-2
       - label: Web game
         icon: globe
+with-pebbly/aseprite-ai-artist:
+  short_name: Aseprite AI Artist
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: Aseprite MCP
+        icon: plug
+      - label: Pixel art
+        icon: image
 womendefiningai/claudecode-writer:
   short_name: claudecode-writer
   diagram:
