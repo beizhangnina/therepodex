@@ -48,6 +48,7 @@ aronhy/marketing-skill-hub: Run overseas marketing with skills for ads, ad copy 
 artellblender/springbones: Add spring-like bouncy motion to bones in Blender
 artemnovitckii/claude-animation-skills: Make reel animations with 11 Claude Code skills and no footage
 ath-maas/pixelle-video: Generate short videos fully automatically with AI
+athemeroy/awesome-claude-5-5-videos: Browse 301 source-linked workflows for making videos with Claude 5.5 code
 auburn/fastnoise2: Generate procedural noise from a node graph using SIMD
 awesomeguy2323/future-city-walk: Generate a 3D city in Blender with pure Python code and no external models or textures
 axtonliu/axton-obsidian-visual-skills: Turn text into Obsidian Canvas, Excalidraw and Mermaid diagrams with Claude Code
@@ -214,6 +215,9 @@ jimliu/baoyu-skills: Make Xiaohongshu image-and-text cards with a set of agent s
 jimmyslagle/skill-builder: Build new skills for Claude Code and Codex
 jliljebl/flowblade: Edit video on Linux with a desktop video editor
 jo-inc/camofox-browser: Browse with an AI agent past Cloudflare and bot detection using a stealth headless browser
+joeseesun/opus-video-prompts: Copy ready-made prompts and 54 cases for making videos from code with Opus 5.5
+johnheibel/claudeanimationbase: Animate hand-painted cartoon characters with Claude, using 31 built-in emotions
+johnheibel/pdoomvideo: Study the source code of a Claude Opus 5.5 music video, as a second take on the song
 jonobr1/two.js: Draw 2D graphics on the web through one API across renderers
 jrouwe/joltphysics: Add rigid body physics and collision detection to games and VR apps
 jub0t/concat: Edit video locally with an open-source CapCut alternative that agents can drive over MCP
@@ -248,6 +252,7 @@ leohchen/leosnap: Capture a full webpage as a PNG or a PDF with selectable text
 leomoon-studios/leomoon-lightstudio: Set up lighting for characters and scenes in Blender
 leonxlnx/earshot: Make sound effects for coding agents by describing them in plain words, rendered in code
 leonxlnx/taste-skill: Give coding agents art direction and a browser check so pages look less generic
+lhlgithub/threejs-architecture-effects: Generate rotatable 3D buildings in Three.js that assemble themselves brick by brick
 libigl/libigl-python-bindings: Smooth and repair 3D meshes in Python, such as blending a cut area into the surrounding shape
 librechat-ai/librechat: Self-host one chat platform for many AI models, with agents, MCP and artifacts
 librosa/librosa: Analyze audio and music in Python
@@ -271,6 +276,7 @@ makecindy/cindy: Run an open-source AI agent that works out of the box
 mandarwagh9/botroster: Set up an open-source team of Grok Bot style agents as an alternative to Grok Bot
 manimcommunity/manim: Create mathematical animations with Python code
 mankidev/codixel: Turn a reference image into pixel art, animate it and export a sprite sheet
+martindelophy/awesome-gpt-6-astra: Browse games built with GPT-6 Astra, with source code, demos and prompts
 matteotitta/genesys-skills: Build marketing context and plan content with 24 Claude Code skills for B2B SaaS
 matteotitta/repo-structure-in-house: Set up a folder layout so Claude Code reads your company context when writing
 mattpocock/skills: Add AI agent skills from a working engineer, including one that grills your requirements first
@@ -286,6 +292,7 @@ mengto/towers: Animate a Japanese, Chinese or Thai tower building itself in one 
 mergisi/awesome-grokbot: Copy-paste Grok Bot personas and team templates, such as Social Queue and Viral Tweet Scout
 met4citizen/talkinghead: Drive real-time lip-sync on full-body 3D avatars in JavaScript
 meta/astryx: Build interfaces with a customizable design system that agents can use via CLI and MCP
+mexicat/pdoom-video: Render a lyric karaoke music video from code, locally at 4K60
 microsoft/markitdown: Convert files and office documents to Markdown with Python
 microsoft/playwright: Test and automate Chromium, Firefox and WebKit with one API
 microsoft/pyrit: Red team generative AI systems with automated scans and multi-turn attacks
@@ -345,7 +352,6 @@ openai/codex-security: Find, validate and fix security vulnerabilities in your c
 openai/openai-apps-sdk-examples: Start building an app on the Apps SDK from working examples
 openclaw/openclaw: Run an AI agent that gets things done on any OS and platform
 opendcai/gamefactory-3a: Turn game ideas into assets and engine code with a coding agent across UE5, Unity and Godot
-openfilm/openfilm: Turn any coding agent into a video agent, with timeline editors to tweak what it makes
 openframeworks/openframeworks: Build creative coding projects in C++ across platforms
 openmontageinc/openmontage: Turn your AI coding assistant into a video production studio with ready-made pipelines
 orama-interactive/pixelorama: Draw pixel art sprites, tiles and animations in a free editor on desktop or web
@@ -495,6 +501,7 @@ woyun520/gif-factory: Make styled GIFs like stickers, lenticular cards and anima
 wquguru/cine-director: Turn a video agent into a reliable creative director with reference-image and acting rules
 wquguru/fable52-fps-repro: Reproduce a one-prompt 3D FPS game with demos, prompts and cost data
 wrong-nebula/sculta: Let AI agents model 3D objects and export scenes with a tiny Rust CLI and MCP server
+wrong-nebula/skills: Give coding agents skills for the wrong.systems 3D creative stack
 wy51ai/floorplan-3d: Draw a floor plan in the browser, switch to 3D and place furniture without installing anything
 wyattblue/auto-editor: Cut silent and dull stretches out of a video automatically
 xai-org/x-algorithm: Study the ranking code behind X's For You feed to see which actions drive reach

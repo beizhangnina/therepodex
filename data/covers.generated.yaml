@@ -583,6 +583,18 @@ ath-maas/pixelle-video:
         icon: film
       - label: Short video
         icon: clapperboard
+athemeroy/awesome-claude-5-5-videos:
+  short_name: awesome-claude-5-5-videos
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Video idea
+        icon: lightbulb
+      - label: Workflow list
+        icon: list-checks
+      - label: Code video
+        icon: film
 auburn/fastnoise2:
   short_name: FastNoise2
   diagram:
@@ -2485,6 +2497,44 @@ jo-inc/camofox-browser:
         icon: shield-check
       - label: Page access
         icon: globe
+joeseesun/opus-video-prompts:
+  short_name: opus-video-prompts
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Video idea
+        icon: lightbulb
+      - label: Prompt library
+        icon: message-square
+      - label: Code video
+        icon: clapperboard
+johnheibel/claudeanimationbase:
+  short_name: ClaudeAnimationBase
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Animation base
+        icon: clapperboard
+      - label: p5.js brush
+        icon: brush
+      - label: Clawd
+        icon: bot
+      - label: 31 emotions
+        icon: smile
+johnheibel/pdoomvideo:
+  short_name: PDoomVideo
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Song
+        icon: music
+      - label: PDoomVideo
+        icon: code
+      - label: Music video
+        icon: film
 jonobr1/two.js:
   short_name: two.js
   diagram:
@@ -2893,6 +2943,18 @@ leonxlnx/earshot:
         icon: audio-waveform
       - label: Sound effect
         icon: volume-2
+lhlgithub/threejs-architecture-effects:
+  short_name: threejs-architecture-effects
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Build prompt
+        icon: message-square
+      - label: Arch skill
+        icon: building-2
+      - label: 3D building
+        icon: box
 libigl/libigl-python-bindings:
   short_name: libigl
   diagram:
@@ -3181,6 +3243,20 @@ mankidev/codixel:
         icon: sparkles
       - label: Sprite sheet
         icon: layout-grid
+martindelophy/awesome-gpt-6-astra:
+  short_name: awesome-gpt-6-astra
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Astra games
+        icon: gamepad-2
+      - label: Source code
+        icon: code
+      - label: Demos
+        icon: play
+      - label: Prompts
+        icon: message-square
 matteotitta/genesys-skills:
   short_name: genesys-skills
   diagram:
@@ -3359,6 +3435,18 @@ meta/astryx:
         icon: terminal
       - label: MCP
         icon: plug
+mexicat/pdoom-video:
+  short_name: pdoom-video
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Lyrics
+        icon: captions
+      - label: Code render
+        icon: code
+      - label: 4K60 video
+        icon: film
 microsoft/markitdown:
   short_name: markitdown
   diagram:
@@ -4031,18 +4119,6 @@ opendcai/gamefactory-3a:
         icon: code
       - label: UE5/Unity/Godot
         icon: layers
-openfilm/openfilm:
-  short_name: openfilm
-  diagram:
-    layout: pipeline
-    core: 1
-    nodes:
-      - label: Coding agent
-        icon: bot
-      - label: openfilm
-        icon: clapperboard
-      - label: Timeline editor
-        icon: film
 openframeworks/openframeworks:
   short_name: openFrameworks
   diagram:
@@ -5103,6 +5179,18 @@ tailwindlabs/tailwindcss:
         icon: wind
       - label: Styled UI
         icon: layout-template
+takwolf/fusion-pixel-font:
+  short_name: Fusion Pixel Font
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Latin + CJK text
+        icon: languages
+      - label: Pixel font
+        icon: type
+      - label: Pixel text
+        icon: grid-3x3
 tejashmakwana/motionmaxxing:
   short_name: motionmaxxing
   diagram:
@@ -5814,6 +5902,18 @@ wrong-nebula/sculta:
       - label: sculta
         icon: box
       - label: 3D scene
+        icon: layers
+wrong-nebula/skills:
+  short_name: wrong.systems skills
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: 3D skills
+        icon: box
+      - label: 3D creative
         icon: layers
 wy51ai/floorplan-3d:
   short_name: floorplan-3d

@@ -182,7 +182,6 @@ oil-oil/oil-motion: 给网页做跟着滚动和鼠标动的动画，用于 Claud
 oil-oil/oil-ui: 让 AI Agent 探索多个 UI 方向，并对照真实截图修改
 openai/codex-security: 发现、验证并修复代码里的安全漏洞
 openclaw/openclaw: 跨平台运行的 AI Agent / 助手框架
-openfilm/openfilm: 把每个镜头做成网页，让 AI 生成并拼成可剪辑的视频
 openmontageinc/openmontage: 把 AI 编程助手变成视频制作系统
 panniantong/agent-reach: 让 AI agent 用一个命令行搜索读取多个社交平台
 patch-gg/pixelfx: 用 244 种代码像素特效做游戏，附 Claude Code Skill

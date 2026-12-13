@@ -52,6 +52,7 @@ artellblender/springbones: Video
 artemnovitckii/claude-animation-skills: Video
 assistant-ui/tool-ui: Design
 ath-maas/pixelle-video: Video
+athemeroy/awesome-claude-5-5-videos: Video
 auburn/fastnoise2: Game
 awesomeguy2323/future-city-walk: Build
 axtonliu/axton-obsidian-visual-skills: Design
@@ -230,6 +231,9 @@ jimliu/baoyu-skills: GTM
 jimmyslagle/skill-builder: Build
 jliljebl/flowblade: Video
 jo-inc/camofox-browser: Build
+joeseesun/opus-video-prompts: Video
+johnheibel/claudeanimationbase: Video
+johnheibel/pdoomvideo: Video
 jonobr1/two.js: Design
 jrouwe/joltphysics: Game
 jub0t/concat: Video
@@ -265,6 +269,7 @@ leohchen/leosnap: Build
 leomoon-studios/leomoon-lightstudio: Design
 leonxlnx/earshot: Video
 leonxlnx/taste-skill: Design
+lhlgithub/threejs-architecture-effects: Design
 libigl/libigl-python-bindings: Design
 librechat-ai/librechat: Build
 librosa/librosa: Video
@@ -289,6 +294,7 @@ makkajai/principles: Build
 mandarwagh9/botroster: Build
 manimcommunity/manim: Video
 mankidev/codixel: Game
+martindelophy/awesome-gpt-6-astra: Game
 matteotitta/genesys-skills: GTM
 matteotitta/repo-structure-in-house: GTM
 mattpocock/skills: Build
@@ -305,6 +311,7 @@ mergisi/awesome-grokbot: GTM
 met4citizen/talkinghead: Video
 meta/astryx: Design
 metafizzy/zdog: Design
+mexicat/pdoom-video: Video
 microsoft/markitdown: Build
 microsoft/playwright: Build
 microsoft/pyrit: Build
@@ -366,7 +373,6 @@ openai/codex-security: Build
 openai/openai-apps-sdk-examples: Build
 openclaw/openclaw: Build
 opendcai/gamefactory-3a: Game
-openfilm/openfilm: Video
 openframeworks/openframeworks: Design
 openmontageinc/openmontage: Video
 opentalker/sadtalker: Video
@@ -530,6 +536,7 @@ woyun520/gif-factory: Design
 wquguru/cine-director: Video
 wquguru/fable52-fps-repro: Game
 wrong-nebula/sculta: Design
+wrong-nebula/skills: Design
 wy51ai/floorplan-3d: Design
 wyattblue/auto-editor: Video
 xai-org/x-algorithm: GTM
