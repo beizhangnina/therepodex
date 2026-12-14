@@ -57,6 +57,7 @@ auburn/fastnoise2: Game
 awesomeguy2323/future-city-walk: Build
 axtonliu/axton-obsidian-visual-skills: Design
 azagaya/laigter: Game
+babylonjs/babylon.js: Game
 baidu/unlimited-svg: Design
 ban-ge/hanfu-pose: Design
 beatapi/beatgeo: GTM
@@ -71,6 +72,7 @@ bobeff/open-source-games: Game
 bpy-dev/blender-mcp: Design
 breakthrough/pyscenedetect: Video
 cathrynlavery/diagram-design: Design
+cayden970207/nb3-pixel-character-craft: Game
 chainepic/gsc-bing-yandex-dashboard: GTM
 cheeaun/awesome-hacker-news: Build
 chenglou/pretext: Design
@@ -84,6 +86,7 @@ cnr-isti-vclab/pymeshlab: Design
 cobusgreyling/grok-bot-templates: Build
 cockroachdb/cockroach: Build
 cocopon/tweakpane: Build
+colyseus/colyseus: Game
 comet-ml/opik: Build
 comfy-org/comfyui: Design
 commonstackai/uncommonroute: Build
@@ -93,6 +96,7 @@ conardli/garden-skills: Design
 confettifx/the-forge: Game
 coplaydev/unity-mcp: Game
 coreyhaines31/marketingskills: GTM
+coworkinc/mailflare: GTM
 createjs/tweenjs: Design
 croffasia/itsaplan: Build
 cruzedevelopment/use-ui-libraries: Design
@@ -122,6 +126,7 @@ drost-ai/tinker-ai-skill: Build
 dylanebert/texel-splatting: Game
 earendil-works/pi: Build
 eatthefuture/camera_shakify: Video
+edbeeching/godot_rl_agents: Game
 effekseer/effekseer: Game
 egonex-ai/understand-anything: Build
 ektogamat/threejs-conference: Design
@@ -135,6 +140,7 @@ elvisun/newsjack: GTM
 emilkowalski/skills: Design
 epicgames/unreal-engine-skills-for-claude-code-plugin: Game
 eracle/openoutreach: GTM
+ericguo5513/momask-codes: Video
 every-app/open-seo: GTM
 every-app/seo-party-skills: GTM
 excalidraw/excalidraw: Design
@@ -196,16 +202,18 @@ hexgrad/kokoro: Video
 heydamir/unslop: Design
 heygen-com/hyperframes: Video
 hi-godot/godot-ai: Game
-hieunc229/mailflare: GTM
+higgsfield-ai/skills: Game
 hkchengrex/mmaudio: Video
 hkuds/clawwork: Build
 hkuds/vimax: Video
 htdt/godogen: Game
+huggingface/parler-tts: Video
 hugo-dz/spritefusion-pixel-snapper: Game
 hugo-dz/spritefusion-sprite-normals: Game
 hydra-synth/hydra: Design
 hypit-ai/hypit: Video
 hzwer/eccv2022-rife: Video
+iamnbutler/world-kit: Game
 ibelick/skills: Build
 igoraherne/spellcast3d: Game
 illyism/seo-skills: GTM
@@ -224,6 +232,7 @@ jamesdimachkie/make-the-film: Video
 jaredtrichard/grok-factory: Build
 jcodesmore/ai-website-cloner-template: Build
 jdhruv14/line-art-animation: Design
+jeffallan/claude-skills: Build
 jenissimo/unfake.js: Game
 jeremybrasher/grokbot-skills: Build
 jeremyckahn/shifty: Design
@@ -252,6 +261,7 @@ kevintngo/starglade: Game
 kevintngo/statechart-art: Design
 kevintngo/voidlight: Design
 khronosgroup/gltf-blender-io: Design
+killedbyapixel/zzfx: Video
 klingairesearch/liveportrait: Video
 konlu/story-studio: Video
 konvajs/konva: Design
@@ -269,18 +279,21 @@ leohchen/leosnap: Build
 leomoon-studios/leomoon-lightstudio: Design
 leonxlnx/earshot: Video
 leonxlnx/taste-skill: Design
+lhlgithub/frame-atlas: Video
 lhlgithub/threejs-architecture-effects: Design
 libigl/libigl-python-bindings: Design
 librechat-ai/librechat: Build
 librosa/librosa: Video
 lightningpixel/modly: Design
 lightricks/ltx-video: Video
+lostruins/koboldcpp: Build
 lottiefiles/motion-design-skill: Design
 louisedesadeleer/clipify: Video
 lroolle/awesome-grokbot-templates: GTM
 luca-blight/thin-grok-bot-deep-work-on-cli: Build
 lucas-martinic/polyfork-catalog: Game
 lucasjramos/spritekiln: Game
+luccacerfz/code-built-character-skill: Game
 lucide-icons/lucide: Design
 luminabench/lumina-sfx: Video
 lumizone/postsider: GTM
@@ -321,6 +334,7 @@ mifi/lossless-cut: Video
 mifsopo1/mifblender: Build
 mikedh/trimesh: Design
 milind-soni/openmausbot: Build
+minedojo/voyager: Build
 mitchstares/drawio-design: Design
 mjmirza/app-store-compliance: Build
 mkay00/grok-bot-second-brain: Build
@@ -367,10 +381,13 @@ obra/superpowers: Build
 obsproject/obs-studio: Video
 oil-oil/oil-motion: Design
 oil-oil/oil-ui: Design
+omer-metin/skills-for-antigravity: Design
 op7418/guizang-game-skill: Game
 openai/codex-plugin-cc: Build
 openai/codex-security: Build
 openai/openai-apps-sdk-examples: Build
+openai/plugins: Build
+openai/skills: Build
 openclaw/openclaw: Build
 opendcai/gamefactory-3a: Game
 openframeworks/openframeworks: Design
@@ -387,6 +404,7 @@ patrickjs/awesome-cursorrules: Build
 paveldogreat/webgl-fluid-simulation: Design
 pbakaus/impeccable: Design
 perezjoan/opengeoworld: Design
+petergpt/cpp-3d-styles: Video
 petergyang/behind-the-craft-transcripts: GTM
 petergyang/human-review: Build
 petergyang/no-ai-slop: GTM
@@ -397,10 +415,15 @@ pingdotgg/t3code: Build
 pixijs/pixijs: Design
 pkrime/expy-kit: Design
 plannotator/effective-html: Design
+playcanvas/engine: Game
+pluginagentmarketplace/custom-plugin-game-developer: Game
+pmndrs/drei: Design
 pmndrs/postprocessing: Design
 pmndrs/react-postprocessing: Design
 pmndrs/react-three-fiber: Design
 pmndrs/react-three-rapier: Design
+pmndrs/uikit: Design
+pmndrs/zustand: Build
 pobruno/mcp-blender-agent: Build
 pollen-robotics/microduck: Build
 polygonjs/polygonjs: Design
@@ -427,6 +450,7 @@ renezander030/capcut-cli: Video
 renmu2017/skypalace: Video
 rin-23/robustskinweightstransfercode: Design
 ringhyacinth/star-office-ui: Build
+rivet-dev/skills: Build
 rknall/claude-skills: Build
 rodzill4/material-maker: Design
 rough-stuff/rough: Design
@@ -473,6 +497,7 @@ tailwindlabs/tailwindcss: Design
 takwolf/fusion-pixel-font: Design
 tejashmakwana/motionmaxxing: Video
 tencent-hunyuan/hunyuan3d-2: Design
+tencentarc/instantmesh: Game
 theatre-js/theatre: Design
 thedotmack/claude-mem: Build
 thesysdev/openui: Design
@@ -488,6 +513,7 @@ tldraw/tldraw: Design
 tmelyralab/musetalk: Video
 tokisangames/terrain3d: Game
 tomyud1/godot-mcp: Game
+tonejs/tone.js: Video
 toyxyz/toyxyz_rgbmocap: Video
 traversaal-ai/agents-in-action: Build
 tripo-developer/tripo-mcp: Design

@@ -53,6 +53,7 @@ auburn/fastnoise2: Generate procedural noise from a node graph using SIMD
 awesomeguy2323/future-city-walk: Generate a 3D city in Blender with pure Python code and no external models or textures
 axtonliu/axton-obsidian-visual-skills: Turn text into Obsidian Canvas, Excalidraw and Mermaid diagrams with Claude Code
 azagaya/laigter: Generate normal maps from 2D sprites so flat-shaded lights can shade them
+babylonjs/babylon.js: Build 3D browser games with a full engine offering PBR materials and spatial audio
 baidu/unlimited-svg: Generate SVG graphics from images or prompts with an open model and code
 ban-ge/hanfu-pose: Browse Hanfu clothing, hairstyle and pose references to guide AI image generation
 beatapi/beatgeo: Track brand mentions in AI answers and check AI crawler access
@@ -66,6 +67,7 @@ bobeff/open-source-games: Browse classic open-source games by genre, each linked
 bpy-dev/blender-mcp: Edit .blend files headlessly and query the Blender API through an MCP server
 breakthrough/pyscenedetect: Detect scene cuts and transitions in video with Python and OpenCV
 cathrynlavery/diagram-design: Turn long text and complex flows into clean HTML and SVG diagrams
+cayden970207/nb3-pixel-character-craft: Turn Nano Banana 3 art into 8-direction pixel character sprite sheets for game engines
 chainepic/gsc-bing-yandex-dashboard: Track Google, Bing and Yandex search data in one self-hosted dashboard
 cheeaun/awesome-hacker-news: Find apps, libraries and resources built around Hacker News
 chenglou/pretext: Measure and lay out text quickly and accurately
@@ -78,6 +80,7 @@ cnr-isti-vclab/pymeshlab: 'Repair 3D meshes in Python: fill holes, clean bad fac
 cobusgreyling/grok-bot-templates: Paste ready-made team, skill and routine templates into Grok Bot
 cockroachdb/cockroach: Run a distributed SQL database built for high availability and easy scaling
 cocopon/tweakpane: Tune parameters and watch value changes in a compact on-page control panel
+colyseus/colyseus: Run multiplayer game room servers for browser games on Node.js
 comet-ml/opik: Trace, evaluate and monitor LLM apps, RAG systems and agent workflows
 comfy-org/comfyui: Run diffusion models locally through a node-graph interface to generate images and video
 commonstackai/uncommonroute: Route LLM requests to cheaper models through a drop-in OpenAI proxy
@@ -87,6 +90,7 @@ conardli/garden-skills: Add a set of Skills for web design, knowledge retrieval 
 confettifx/the-forge: Build a cross-platform graphics base for a custom engine across PC, consoles and mobile
 coplaydev/unity-mcp: Let an AI assistant manage assets, scenes and scripts in the Unity Editor
 coreyhaines31/marketingskills: Add Claude Code skills for CRO, copywriting, SEO, analytics and growth work
+coworkinc/mailflare: Self-host a custom-domain email inbox that works with Cloudflare, Resend or AWS SES
 croffasia/itsaplan: Self-host project management and issue tracking as a Linear or Plane alternative
 cruzedevelopment/use-ui-libraries: Make Claude reuse existing UI component libraries instead of writing components from scratch
 cursor/plugins: Extend Cursor with official plugins and the plugin spec, including the pstack workflow
@@ -113,6 +117,7 @@ drost-ai/tinker-ai-skill: Turn Claude Code sessions into fine-tuning data and tr
 dylanebert/texel-splatting: Render 3D scenes as pixel art that stays stable when the camera rotates
 earendil-works/pi: Build AI agents with a unified LLM API, agent loop, terminal UI and coding CLI
 eatthefuture/camera_shakify: Add handheld camera shake to Blender shots
+edbeeching/godot_rl_agents: Train Godot game enemies and NPCs with Python reinforcement learning
 effekseer/effekseer: Make particle effects for games, such as explosions, spells and combat
 egonex-ai/understand-anything: Turn any codebase into a knowledge graph you can explore, search and query
 ektogamat/threejs-conference: Study a WebGPU rainy cyberpunk alley 3D site built with Three.js
@@ -182,7 +187,7 @@ hesreallyhim/awesome-claude-code: Browse a curated list of Claude Code skills, a
 heydamir/unslop: Turn AI-looking vibecoded UI into a properly designed interface with a Claude skill
 heygen-com/hyperframes: Write HTML and render it to MP4 video, driven by Claude Code or Codex agents
 hi-godot/godot-ai: Control the Godot editor from an AI client through an MCP server with 46 tools
-hieunc229/mailflare: Self-host an inbox for your custom domain, with Cloudflare, Resend or AWS SES
+higgsfield-ai/skills: Generate web games with sprites, textures and sound effects through agent skills
 hkchengrex/mmaudio: Generate sound effects that match the action in a video
 hkuds/clawwork: Put OpenClaw to work as an AI coworker that completes paid tasks
 hkuds/vimax: Generate a video end to end with agents acting as screenwriter, director and producer
@@ -191,6 +196,7 @@ hugo-dz/spritefusion-pixel-snapper: Snap messy AI-generated pixel art to a clean
 hugo-dz/spritefusion-sprite-normals: Generate normal maps for sprites and animated sprite sheets so pixel art takes light
 hydra-synth/hydra: Livecode networked visuals in the browser, reacting to the beat
 hypit-ai/hypit: Clone a viral video with AI agents and ship 100 variants in one command
+iamnbutler/world-kit: Build top-down pixel-art towns from 1,143 modular 3D parts and a town generator
 ibelick/skills: Extract a site's palette and type, and film or photograph your software, via agent skills
 igoraherne/spellcast3d: Generate game-ready 3D assets with PBR textures from prompts or images on a local GPU
 illyism/seo-skills: Run technical SEO audits, SERP workflows and GEO from Claude Code and other agents
@@ -208,6 +214,7 @@ jamesdimachkie/make-the-film: Make short films and motion pieces with synced pic
 jaredtrichard/grok-factory: Run a team of Grok Bots that split software, research and general tasks
 jcodesmore/ai-website-cloner-template: Clone a website with one command using an AI coding agent
 jdhruv14/line-art-animation: Animate hand-drawn line-art SVG characters and scenes with a day/night cycle
+jeffallan/claude-skills: Add full-stack developer skills to Claude Code, including game performance tuning
 jenissimo/unfake.js: Fix AI-generated pixel art in the browser by snapping it to a true pixel grid
 jeremybrasher/grokbot-skills: Add a collection of ready-made skills to a Grok Bot, adapted from awesome-claude-skills
 jeremyckahn/shifty: Animate web elements and tween values with a fast TypeScript engine
@@ -236,6 +243,7 @@ kevintngo/starglade: Play and study a sci-fi pixel-art 1v1 MOBA that runs in the
 kevintngo/statechart-art: See four hand-drawn statecharts of a boba shop, drawn in code
 kevintngo/voidlight: Study a souls-like built by turning AI images into 3D models with Tripo
 khronosgroup/gltf-blender-io: Import and export glTF 2.0 files in Blender for web and game engines
+killedbyapixel/zzfx: Generate tiny code-only game sound effects like lasers, jumps and explosions
 klingairesearch/liveportrait: Animate a still portrait photo for AI video character motion
 konlu/story-studio: Turn a topic into a short video draft for Jianying, with script, voiceover and images
 konvajs/konva: Build interactive canvas graphics, whiteboards and design editors with drag, transforms and export
@@ -252,18 +260,21 @@ leohchen/leosnap: Capture a full webpage as a PNG or a PDF with selectable text
 leomoon-studios/leomoon-lightstudio: Set up lighting for characters and scenes in Blender
 leonxlnx/earshot: Make sound effects for coding agents by describing them in plain words, rendered in code
 leonxlnx/taste-skill: Give coding agents art direction and a browser check so pages look less generic
+lhlgithub/frame-atlas: Browse 32 AI video art styles with reference images and copy-ready prompts
 lhlgithub/threejs-architecture-effects: Generate rotatable 3D buildings in Three.js that assemble themselves brick by brick
 libigl/libigl-python-bindings: Smooth and repair 3D meshes in Python, such as blending a cut area into the surrounding shape
 librechat-ai/librechat: Self-host one chat platform for many AI models, with agents, MCP and artifacts
 librosa/librosa: Analyze audio and music in Python
 lightningpixel/modly: Generate 3D models from images or prompts with local AI on your own GPU
 lightricks/ltx-video: Generate AI video footage, the picture-generation step of an AI video pipeline
+lostruins/koboldcpp: Run local LLMs from a single file to power NPC dialogue in games
 lottiefiles/motion-design-skill: Teach agents timing, easing and Disney principles for UI motion design
 louisedesadeleer/clipify: Cut long videos into 9:16 social clips with face-tracking and burned-in captions
 lroolle/awesome-grokbot-templates: Browse ready-made Grok Bot templates for content, marketing, research and sales
 luca-blight/thin-grok-bot-deep-work-on-cli: Keep a Grok Bot thin and hand deep work to Cursor CLI or grok CLI
 lucas-martinic/polyfork-catalog: Find free low-poly GLB 3D models and themed kits for three.js and web games
 lucasjramos/spritekiln: Make 8-direction or side-view pixel-art animations from YAML 3D models for game engines
+luccacerfz/code-built-character-skill: Build a rigged, animated 3D game character entirely in code for Blender, three.js or Unity
 lucide-icons/lucide: Add a consistent open-source SVG icon set to your projects
 luminabench/lumina-sfx: Design and layer sound effects offline, then export WAVs for games, apps and videos
 lumizone/postsider: Schedule social posts across 30+ platforms via an open-source API, SDK and MCP server
@@ -346,10 +357,13 @@ obra/superpowers: Give coding agents a skills framework and development methodol
 obsproject/obs-studio: Stream live and record your screen with free open-source software
 oil-oil/oil-motion: Build web animations that react to scroll and mouse movement in Claude Code and Codex
 oil-oil/oil-ui: Explore several UI directions, compare them side by side, and refine against real screenshots
+omer-metin/skills-for-antigravity: Add agent skills for coding assistants, including game UI layout for health bars and HUDs
 op7418/guizang-game-skill: Have an AI agent build a playable 3D action game that runs in the browser
 openai/codex-plugin-cc: Run Codex code reviews or hand off tasks to Codex from inside Claude Code
 openai/codex-security: Find, validate and fix security vulnerabilities in your code from a CLI or TypeScript SDK
 openai/openai-apps-sdk-examples: Start building an app on the Apps SDK from working examples
+openai/plugins: Add Codex plugins, including a Game Studio flow for building 2D and 3D web games
+openai/skills: Browse a catalog of Codex skills, including web game testing with Playwright
 openclaw/openclaw: Run an AI agent that gets things done on any OS and platform
 opendcai/gamefactory-3a: Turn game ideas into assets and engine code with a coding agent across UE5, Unity and Godot
 openframeworks/openframeworks: Build creative coding projects in C++ across platforms
@@ -364,6 +378,7 @@ patriciogonzalezvivo/lygia: Reuse a granular shader library across GLSL, HLSL, M
 patrickjs/awesome-cursorrules: Drop ready-made rules into Cursor to guide AI coding for your stack
 pbakaus/impeccable: Steer a coding agent's UI work with design commands and catch AI-looking output before it ships
 perezjoan/opengeoworld: Turn any place on Earth into a walkable 3D city in the browser, with GLB export
+petergpt/cpp-3d-styles: Browse 630 C++ 3D animation styles and adapt one into a short film
 petergyang/behind-the-craft-transcripts: Read full transcripts of practical AI tutorials and interviews to feed into an AI app
 petergyang/human-review: Edit HTML and Markdown, comment like a Google Doc, and send feedback to your AI agent
 petergyang/no-ai-slop: Strip 20+ AI-slop patterns from any piece of writing
@@ -374,10 +389,15 @@ pingdotgg/t3code: Control Claude Code, Codex and other coding agents from any co
 pixijs/pixijs: Render fast GPU-accelerated 2D graphics and animations in the browser with WebGL
 pkrime/expy-kit: Blend and convert character rigs in Blender, such as Rigify to game-ready skeletons
 plannotator/effective-html: Generate usable HTML wireframes, interactive prototypes, plans and diagrams with agent skills
+playcanvas/engine: Build 3D browser games and apps on a WebGL2 and WebGPU engine
+pluginagentmarketplace/custom-plugin-game-developer: Get game-dev skills for design theory, engine patterns and optimization
+pmndrs/drei: Add ready-made cameras, skyboxes, shadows and controls to react-three-fiber scenes
 pmndrs/postprocessing: Add post-processing effects like bloom and depth of field to three.js scenes
 pmndrs/react-postprocessing: Add post-processing effects like bloom and depth of field to react-three-fiber scenes
 pmndrs/react-three-fiber: Build 3D three.js scenes out of React components
 pmndrs/react-three-rapier: Add realistic physics to react-three-fiber 3D scenes
+pmndrs/uikit: Build 3D HUDs, menus and health bars inside react-three-fiber scenes
+pmndrs/zustand: Keep scores, inventory and game state in a small React store
 pobruno/mcp-blender-agent: Let AI agents control Blender for modeling, rigging, animation, materials and export
 pollen-robotics/microduck: Build a tiny biped duck robot
 polygonjs/polygonjs: Build WebGL scenes in a node-based design tool
@@ -403,7 +423,9 @@ remotion-dev/skills: Give coding agents Remotion skills for making videos
 renezander030/capcut-cli: 'Edit CapCut and JianYing projects from the command line: subtitles, speed, volume, cuts'
 renmu2017/skypalace: Generate a 30-second, 6-shot Chinese celestial palace video from a single sentence
 ringhyacinth/star-office-ui: Show OpenClaw work states as pixel office characters with daily notes
+rivet-dev/skills: Add Rivet's multiplayer matchmaking and state sync patterns to an AI coding agent
 rodzill4/material-maker: Author procedural textures with nodes and paint directly on 3D models in Godot
+rough-stuff/rough: Draw hand-drawn, sketchy-style graphics for animations and web pages
 rsamaium/rpg-js: Build an RPG or MMORPG in the browser with TypeScript
 s87343472/backlink-pilot: Submit your product to directories and awesome lists at a paced rate for backlinks
 samuelz12/research-sources: Let AI agents read X, Reddit and other sources that web search misses
@@ -457,6 +479,7 @@ tldraw/tldraw: Embed an infinite canvas with drawing tools in a React app
 tmelyralab/musetalk: Sync a character's lip movements to audio in real time for talking videos
 tokisangames/terrain3d: Sculpt, paint and edit large terrains with vegetation LOD in Godot 4
 tomyud1/godot-mcp: Let an AI agent build and edit Godot games through an MCP server and editor plugin
+tonejs/tone.js: Generate interactive music and synth soundtracks in the browser with Web Audio
 toyxyz/toyxyz_rgbmocap: Turn ordinary video into 3D humanoid animation and export FBX, BVH or VMD on Windows
 traversaal-ai/agents-in-action: Build an agent that searches Airbnb listings from one plain-language request
 tripo-developer/tripo-python-sdk: Generate 3D models from Python code using the official Tripo SDK

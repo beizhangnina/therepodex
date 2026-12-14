@@ -643,6 +643,18 @@ azagaya/laigter:
         icon: layers
       - label: Normal map
         icon: box
+babylonjs/babylon.js:
+  short_name: Babylon.js
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Scene code
+        icon: code
+      - label: Babylon.js
+        icon: box
+      - label: 3D web game
+        icon: gamepad-2
 baidu/unlimited-svg:
   short_name: Unlimited-SVG
   diagram:
@@ -807,6 +819,18 @@ cathrynlavery/diagram-design:
         icon: pen-tool
       - label: HTML + SVG
         icon: shapes
+cayden970207/nb3-pixel-character-craft:
+  short_name: nb3-pixel-craft
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Character art
+        icon: image
+      - label: Pixel craft
+        icon: wand-sparkles
+      - label: Sprite sheet
+        icon: layout-grid
 chainepic/gsc-bing-yandex-dashboard:
   short_name: GSC Bing Yandex
   diagram:
@@ -957,6 +981,18 @@ cocopon/tweakpane:
         icon: layout-panel-left
       - label: Live values
         icon: activity
+colyseus/colyseus:
+  short_name: Colyseus
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Game clients
+        icon: gamepad-2
+      - label: Colyseus
+        icon: server
+      - label: Game rooms
+        icon: users
 comet-ml/opik:
   short_name: Opik
   diagram:
@@ -1031,6 +1067,18 @@ confettifx/the-forge:
         icon: layers
       - label: PC / console
         icon: monitor-smartphone
+coworkinc/mailflare:
+  short_name: mailflare
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Custom domain
+        icon: globe
+      - label: mailflare
+        icon: mail
+      - label: Your inbox
+        icon: inbox
 croffasia/itsaplan:
   short_name: itsaplan
   diagram:
@@ -1325,6 +1373,18 @@ eatthefuture/camera_shakify:
         icon: camera
       - label: Handheld shot
         icon: clapperboard
+edbeeching/godot_rl_agents:
+  short_name: Godot RL Agents
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Godot game
+        icon: gamepad-2
+      - label: RL training
+        icon: brain
+      - label: Smart NPCs
+        icon: bot
 effekseer/effekseer:
   short_name: Effekseer
   diagram:
@@ -2089,18 +2149,18 @@ hi-godot/godot-ai:
         icon: plug
       - label: Godot editor
         icon: gamepad-2
-hieunc229/mailflare:
-  short_name: mailflare
+higgsfield-ai/skills:
+  short_name: Higgsfield skills
   diagram:
     layout: io
     core: 1
     nodes:
-      - label: Custom domain
-        icon: globe
-      - label: mailflare
-        icon: mail
-      - label: Team inbox
-        icon: inbox
+      - label: Game idea
+        icon: lightbulb
+      - label: Agent skills
+        icon: sparkles
+      - label: Web game
+        icon: gamepad-2
 hkchengrex/mmaudio:
   short_name: MMAudio
   diagram:
@@ -2197,6 +2257,18 @@ hypit-ai/hypit:
         icon: copy
       - label: 100 variants
         icon: layers
+iamnbutler/world-kit:
+  short_name: world-kit
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: 3D parts
+        icon: box
+      - label: Town generator
+        icon: building-2
+      - label: Pixel town
+        icon: map
 ibelick/skills:
   short_name: ibelick skills
   diagram:
@@ -2413,6 +2485,20 @@ jdhruv14/line-art-animation:
         icon: sun-moon
       - label: SVG scenes
         icon: image
+jeffallan/claude-skills:
+  short_name: claude-skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: claude-skills
+        icon: sparkles
+      - label: Full-stack
+        icon: layers
+      - label: Code pairing
+        icon: code
+      - label: Game perf
+        icon: gauge
 jenissimo/unfake.js:
   short_name: unfake.js
   diagram:
@@ -2759,6 +2845,18 @@ khronosgroup/gltf-blender-io:
         icon: plug
       - label: glTF 2.0 file
         icon: file-code
+killedbyapixel/zzfx:
+  short_name: ZzFX
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Sound params
+        icon: sliders-horizontal
+      - label: ZzFX
+        icon: audio-waveform
+      - label: Game SFX
+        icon: volume-2
 klingairesearch/liveportrait:
   short_name: LivePortrait
   diagram:
@@ -2943,6 +3041,18 @@ leonxlnx/earshot:
         icon: audio-waveform
       - label: Sound effect
         icon: volume-2
+lhlgithub/frame-atlas:
+  short_name: Frame Atlas
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Art styles
+        icon: palette
+      - label: Reference
+        icon: image
+      - label: Copy prompt
+        icon: clipboard-copy
 lhlgithub/threejs-architecture-effects:
   short_name: threejs-architecture-effects
   diagram:
@@ -3017,6 +3127,18 @@ lightricks/ltx-video:
         icon: film
       - label: Video clip
         icon: clapperboard
+lostruins/koboldcpp:
+  short_name: KoboldCpp
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: GGUF model
+        icon: cpu
+      - label: KoboldCpp
+        icon: server
+      - label: NPC dialogue
+        icon: message-circle
 lottiefiles/motion-design-skill:
   short_name: motion-design
   diagram:
@@ -3091,6 +3213,18 @@ lucasjramos/spritekiln:
         icon: box
       - label: Pixel sprites
         icon: gamepad-2
+luccacerfz/code-built-character-skill:
+  short_name: code-built-character
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Character brief
+        icon: file-text
+      - label: Character skill
+        icon: sparkles
+      - label: Rigged 3D model
+        icon: person-standing
 lucide-icons/lucide:
   short_name: Lucide
   diagram:
@@ -4057,6 +4191,20 @@ oil-oil/oil-ui:
         icon: layers
       - label: Refined UI
         icon: palette
+omer-metin/skills-for-antigravity:
+  short_name: Antigravity skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Antigravity
+        icon: sparkles
+      - label: Agent skills
+        icon: puzzle
+      - label: Game UI
+        icon: layout-template
+      - label: HUD layout
+        icon: heart-pulse
 op7418/guizang-game-skill:
   short_name: guizang-game-skill
   diagram:
@@ -4105,6 +4253,34 @@ openai/openai-apps-sdk-examples:
         icon: code
       - label: Working app
         icon: app-window
+openai/plugins:
+  short_name: OpenAI plugins
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Plugins
+        icon: plug
+      - label: Codex add-ons
+        icon: puzzle
+      - label: Game Studio
+        icon: gamepad-2
+      - label: 2D / 3D web
+        icon: box
+openai/skills:
+  short_name: OpenAI skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Skills
+        icon: sparkles
+      - label: Codex catalog
+        icon: book-open
+      - label: Game testing
+        icon: gamepad-2
+      - label: Playwright
+        icon: scan-search
 opendcai/gamefactory-3a:
   short_name: GameFactory-3A
   diagram:
@@ -4253,6 +4429,18 @@ perezjoan/opengeoworld:
         icon: globe
       - label: 3D city
         icon: building-2
+petergpt/cpp-3d-styles:
+  short_name: cpp-3d-styles
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: 630 styles
+        icon: layers
+      - label: Study a shot
+        icon: scan-search
+      - label: Short film
+        icon: film
 petergyang/behind-the-craft-transcripts:
   short_name: Behind the Craft
   diagram:
@@ -4361,6 +4549,46 @@ plannotator/effective-html:
         icon: file-code
       - label: Prototype
         icon: layout-template
+playcanvas/engine:
+  short_name: PlayCanvas
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Scene + code
+        icon: code
+      - label: PlayCanvas
+        icon: box
+      - label: Browser game
+        icon: gamepad-2
+pluginagentmarketplace/custom-plugin-game-developer:
+  short_name: Game Developer
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Game dev
+        icon: gamepad-2
+      - label: Design theory
+        icon: lightbulb
+      - label: Engine patterns
+        icon: puzzle
+      - label: Optimization
+        icon: gauge
+pmndrs/drei:
+  short_name: drei
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: drei
+        icon: box
+      - label: Cameras
+        icon: camera
+      - label: Skyboxes
+        icon: sun
+      - label: Controls
+        icon: mouse-pointer-2
 pmndrs/postprocessing:
   short_name: postprocessing
   diagram:
@@ -4409,6 +4637,30 @@ pmndrs/react-three-rapier:
         icon: atom
       - label: Physics
         icon: orbit
+pmndrs/uikit:
+  short_name: uikit
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: R3F scene
+        icon: box
+      - label: uikit
+        icon: layout-template
+      - label: 3D HUD
+        icon: gauge
+pmndrs/zustand:
+  short_name: zustand
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Game events
+        icon: gamepad-2
+      - label: zustand
+        icon: database
+      - label: React UI
+        icon: layout-dashboard
 pobruno/mcp-blender-agent:
   short_name: mcp-blender-agent
   diagram:
@@ -4719,6 +4971,18 @@ ringhyacinth/star-office-ui:
         icon: building-2
       - label: Pixel office
         icon: gamepad-2
+rivet-dev/skills:
+  short_name: Rivet skills
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: Rivet skills
+        icon: sparkles
+      - label: Multiplayer
+        icon: users
 rodzill4/material-maker:
   short_name: Material Maker
   diagram:
@@ -4731,6 +4995,18 @@ rodzill4/material-maker:
         icon: palette
       - label: Painted 3D model
         icon: box
+rough-stuff/rough:
+  short_name: Rough.js
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Shapes
+        icon: shapes
+      - label: Rough
+        icon: pen-tool
+      - label: Sketchy art
+        icon: image
 rsamaium/rpg-js:
   short_name: RPG-JS
   diagram:
@@ -5373,6 +5649,18 @@ tomyud1/godot-mcp:
         icon: plug
       - label: Godot game
         icon: gamepad-2
+tonejs/tone.js:
+  short_name: Tone.js
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Synth
+        icon: audio-waveform
+      - label: Tone.js
+        icon: music
+      - label: Browser audio
+        icon: volume-2
 toyxyz/toyxyz_rgbmocap:
   short_name: RGBMocap
   diagram:
