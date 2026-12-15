@@ -57,7 +57,6 @@ drost-ai/tinker-ai-skill: 把 Claude Code 会话变成微调数据，训练 LoRA
 earendil-works/pi: 搭建 AI agent：统一 LLM 接口、agent 循环、终端界面和编码 CLI
 eatthefuture/camera_shakify: 给 Blender 镜头加手持抖动效果
 effekseer/effekseer: 为游戏做爆炸、法术、战斗等粒子特效
-egonex-ai/understand-anything: 把任意代码库变成可探索、可搜索、可提问的知识图谱
 ektogamat/threejs-conference: 参考一个 WebGPU 赛博朋克雨巷 3D 网站的做法
 el4cteo/blender-skills: 用 28 个 Blender skill 完成建模、UV、PBR、绑骨到导出
 el4cteo/fast-anything: 只把最慢的 5% 热点函数改写成 Rust，并验证行为一致

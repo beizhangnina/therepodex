@@ -119,7 +119,6 @@ earendil-works/pi: Build AI agents with a unified LLM API, agent loop, terminal 
 eatthefuture/camera_shakify: Add handheld camera shake to Blender shots
 edbeeching/godot_rl_agents: Train Godot game enemies and NPCs with Python reinforcement learning
 effekseer/effekseer: Make particle effects for games, such as explosions, spells and combat
-egonex-ai/understand-anything: Turn any codebase into a knowledge graph you can explore, search and query
 ektogamat/threejs-conference: Study a WebGPU rainy cyberpunk alley 3D site built with Three.js
 el4cteo/blender-skills: 28 Blender skills for modeling, UV, PBR, baking, rigging, animation, export and QA
 el4cteo/fast-anything: Port only your slowest 5% of code to a faster language, with behavior checks and rollback
@@ -245,6 +244,7 @@ kevintngo/voidlight: Study a souls-like built by turning AI images into 3D model
 khronosgroup/gltf-blender-io: Import and export glTF 2.0 files in Blender for web and game engines
 killedbyapixel/zzfx: Generate tiny code-only game sound effects like lasers, jumps and explosions
 klingairesearch/liveportrait: Animate a still portrait photo for AI video character motion
+knowifylab/understand-anything: Turn any codebase into an interactive knowledge graph you can explore and ask questions about
 konlu/story-studio: Turn a topic into a short video draft for Jianying, with script, voiceover and images
 konvajs/konva: Build interactive canvas graphics, whiteboards and design editors with drag, transforms and export
 krillinai/opencreator: Dub and translate videos into 120+ languages, and make videos, images and audio with agents
@@ -275,6 +275,7 @@ luca-blight/thin-grok-bot-deep-work-on-cli: Keep a Grok Bot thin and hand deep w
 lucas-martinic/polyfork-catalog: Find free low-poly GLB 3D models and themed kits for three.js and web games
 lucasjramos/spritekiln: Make 8-direction or side-view pixel-art animations from YAML 3D models for game engines
 luccacerfz/code-built-character-skill: Build a rigged, animated 3D game character entirely in code for Blender, three.js or Unity
+lucemia/game-dna: Hand your coding agent browser-game elements like hit-stop, screen shake and card systems
 lucide-icons/lucide: Add a consistent open-source SVG icon set to your projects
 luminabench/lumina-sfx: Design and layer sound effects offline, then export WAVs for games, apps and videos
 lumizone/postsider: Schedule social posts across 30+ platforms via an open-source API, SDK and MCP server
@@ -320,6 +321,7 @@ mocasus/unprompted: Give coding agents a web design engine with WCAG-checked sty
 modelscope/funclip: Transcribe videos locally, generate subtitles and clip with LLM help
 moh4696/inkworks-skill: Give an agent a skill for interactive 3D how-it-works pages styled like engineering sheets
 moh4696/open-3d-skills: Give agents skills for three.js scenes, scroll films, exploded views and 3D websites
+monid-ai/monid: Call many data and AI tools for agents through one key, paying per run
 morluto/rea: Reverse engineer software, from app behavior down to native binaries
 motion-canvas/motion-canvas: Write animations in code to visualize ideas
 motiondivision/ai-kit: Add spring motion and motion checks to a Cursor workflow
@@ -366,6 +368,7 @@ openai/plugins: Add Codex plugins, including a Game Studio flow for building 2D 
 openai/skills: Browse a catalog of Codex skills, including web game testing with Playwright
 openclaw/openclaw: Run an AI agent that gets things done on any OS and platform
 opendcai/gamefactory-3a: Turn game ideas into assets and engine code with a coding agent across UE5, Unity and Godot
+openfilm/openfilm: Turn a coding agent into a video agent with a timeline editor to tweak shots
 openframeworks/openframeworks: Build creative coding projects in C++ across platforms
 openmontageinc/openmontage: Turn your AI coding assistant into a video production studio with ready-made pipelines
 orama-interactive/pixelorama: Draw pixel art sprites, tiles and animations in a free editor on desktop or web

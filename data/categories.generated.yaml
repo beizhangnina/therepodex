@@ -128,7 +128,6 @@ earendil-works/pi: Build
 eatthefuture/camera_shakify: Video
 edbeeching/godot_rl_agents: Game
 effekseer/effekseer: Game
-egonex-ai/understand-anything: Build
 ektogamat/threejs-conference: Design
 el4cteo/blender-skills: Design
 el4cteo/fast-anything: Build
@@ -263,6 +262,7 @@ kevintngo/voidlight: Design
 khronosgroup/gltf-blender-io: Design
 killedbyapixel/zzfx: Video
 klingairesearch/liveportrait: Video
+knowifylab/understand-anything: Build
 konlu/story-studio: Video
 konvajs/konva: Design
 krillinai/opencreator: Video
@@ -294,6 +294,7 @@ luca-blight/thin-grok-bot-deep-work-on-cli: Build
 lucas-martinic/polyfork-catalog: Game
 lucasjramos/spritekiln: Game
 luccacerfz/code-built-character-skill: Game
+lucemia/game-dna: Game
 lucide-icons/lucide: Design
 luminabench/lumina-sfx: Video
 lumizone/postsider: GTM
@@ -342,6 +343,7 @@ mocasus/unprompted: Design
 modelscope/funclip: Video
 moh4696/inkworks-skill: Design
 moh4696/open-3d-skills: Design
+monid-ai/monid: Build
 moostrik/ofxflowtools: Design
 morluto/rea: Build
 motion-canvas/motion-canvas: Video
@@ -390,6 +392,7 @@ openai/plugins: Build
 openai/skills: Build
 openclaw/openclaw: Build
 opendcai/gamefactory-3a: Game
+openfilm/openfilm: Video
 openframeworks/openframeworks: Design
 openmontageinc/openmontage: Video
 opentalker/sadtalker: Video

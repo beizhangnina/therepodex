@@ -1397,18 +1397,6 @@ effekseer/effekseer:
         icon: sparkles
       - label: Game effects
         icon: gamepad-2
-egonex-ai/understand-anything:
-  short_name: Understand-Anything
-  diagram:
-    layout: io
-    core: 1
-    nodes:
-      - label: Codebase
-        icon: file-code
-      - label: Understand
-        icon: scan-search
-      - label: Knowledge graph
-        icon: network
 ektogamat/threejs-conference:
   short_name: threejs-conference
   diagram:
@@ -2869,6 +2857,18 @@ klingairesearch/liveportrait:
         icon: sparkles
       - label: Moving face
         icon: film
+knowifylab/understand-anything:
+  short_name: Understand-Anything
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Any codebase
+        icon: file-code
+      - label: Understand
+        icon: network
+      - label: Knowledge graph
+        icon: share-2
 konlu/story-studio:
   short_name: story-studio
   diagram:
@@ -3225,6 +3225,20 @@ luccacerfz/code-built-character-skill:
         icon: sparkles
       - label: Rigged 3D model
         icon: person-standing
+lucemia/game-dna:
+  short_name: game-dna
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: game-dna
+        icon: gamepad-2
+      - label: Hit-stop
+        icon: zap
+      - label: Screen shake
+        icon: vibrate
+      - label: Card system
+        icon: layers
 lucide-icons/lucide:
   short_name: Lucide
   diagram:
@@ -3777,6 +3791,18 @@ moh4696/open-3d-skills:
         icon: clapperboard
       - label: Exploded views
         icon: layers
+monid-ai/monid:
+  short_name: monid
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: One key
+        icon: key-round
+      - label: Data + AI tools
+        icon: plug
 motion-canvas/motion-canvas:
   short_name: Motion Canvas
   diagram:
@@ -4295,6 +4321,18 @@ opendcai/gamefactory-3a:
         icon: code
       - label: UE5/Unity/Godot
         icon: layers
+openfilm/openfilm:
+  short_name: openfilm
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Coding agent
+        icon: bot
+      - label: openfilm
+        icon: clapperboard
+      - label: Timeline edit
+        icon: film
 openframeworks/openframeworks:
   short_name: openFrameworks
   diagram:
