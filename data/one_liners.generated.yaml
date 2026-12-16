@@ -254,7 +254,6 @@ kylonai/self-driving-growth: Run marketing and growth workflows with agent-draft
 kylonai/self-driving-seo: 'Run an agent-driven SEO loop: find topics, draft, you publish, then watch results'
 kyy-logs/code-review-gate-skill: Run auditable code reviews with four independent probes and a JSON-based merge gate
 langchain-ai/open-swe: Run an open-source asynchronous coding agent on software engineering tasks
-langchain-ai/social-media-agent: Turn links into X and LinkedIn post drafts, then review and schedule them
 larashero3-dotcom/lieflat-less-ai-tone: Detect and remove AI-sounding tone in Chinese text, with a report before any rewrite
 leohchen/leosnap: Capture a full webpage as a PNG or a PDF with selectable text
 leomoon-studios/leomoon-lightstudio: Set up lighting for characters and scenes in Blender

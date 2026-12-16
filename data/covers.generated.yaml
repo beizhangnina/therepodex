@@ -2981,18 +2981,6 @@ langchain-ai/open-swe:
         icon: bot
       - label: Code changes
         icon: file-code
-langchain-ai/social-media-agent:
-  short_name: Social Media Agent
-  diagram:
-    layout: pipeline
-    core: 1
-    nodes:
-      - label: Links
-        icon: link
-      - label: Post drafts
-        icon: file-text
-      - label: Schedule
-        icon: calendar-clock
 larashero3-dotcom/lieflat-less-ai-tone:
   short_name: less-ai-tone
   diagram:
