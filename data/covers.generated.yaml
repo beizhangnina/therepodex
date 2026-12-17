@@ -2895,6 +2895,18 @@ konvajs/konva:
         icon: shapes
       - label: Export
         icon: download
+krillinai/krillinai:
+  short_name: KrillinAI
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Source video
+        icon: film
+      - label: KrillinAI
+        icon: captions
+      - label: Dubbed video
+        icon: mic
 krillinai/opencreator:
   short_name: OpenCreator
   diagram:
@@ -4551,18 +4563,6 @@ pixijs/pixijs:
         icon: cpu
       - label: Browser canvas
         icon: monitor
-pkrime/expy-kit:
-  short_name: Expy-Kit
-  diagram:
-    layout: pipeline
-    core: 1
-    nodes:
-      - label: Rigify rig
-        icon: bone
-      - label: Expy-Kit
-        icon: blend
-      - label: Game skeleton
-        icon: person-standing
 plannotator/effective-html:
   short_name: effective-html
   diagram:

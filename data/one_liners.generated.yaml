@@ -247,6 +247,7 @@ klingairesearch/liveportrait: Animate a still portrait photo for AI video charac
 knowifylab/understand-anything: Turn any codebase into an interactive knowledge graph you can explore and ask questions about
 konlu/story-studio: Turn a topic into a short video draft for Jianying, with script, voiceover and images
 konvajs/konva: Build interactive canvas graphics, whiteboards and design editors with drag, transforms and export
+krillinai/krillinai: Translate and dub videos into multiple languages
 krillinai/opencreator: Dub and translate videos into 120+ languages, and make videos, images and audio with agents
 kubai087/kubai-icons: Draw animated icons in one consistent style, with 2,600+ ready icons for React, Vue and SVG
 kunchenguid/lavish-axi: Edit and review HTML artifacts in a dedicated editor
@@ -389,7 +390,6 @@ petergyang/video-short: Turn a raw recording into a short video with B-roll, cap
 phaserjs/phaser: Build 2D HTML5 games for desktop and mobile browsers with Canvas or WebGL
 pingdotgg/t3code: Control Claude Code, Codex and other coding agents from any computer or phone
 pixijs/pixijs: Render fast GPU-accelerated 2D graphics and animations in the browser with WebGL
-pkrime/expy-kit: Blend and convert character rigs in Blender, such as Rigify to game-ready skeletons
 plannotator/effective-html: Generate usable HTML wireframes, interactive prototypes, plans and diagrams with agent skills
 playcanvas/engine: Build 3D browser games and apps on a WebGL2 and WebGPU engine
 pluginagentmarketplace/custom-plugin-game-developer: Get game-dev skills for design theory, engine patterns and optimization
