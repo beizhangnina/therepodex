@@ -98,7 +98,7 @@ d3voz/openjutsu: Swap characters, outfits or backgrounds in a video locally with
 d4vinci/scrapling: Scrape the web, from a single request to a full crawl
 danielboxer/uvgami: Unwrap UVs automatically inside Blender
 danielgatis/rembg: Remove the background from an image with one line of code
-danielwh2/sprite-stacking: Turn four pixel art views into a spinnable fake-3D sprite with an agent skill
+danielwh2/ply2d: Build 2.5D pixel-art games and scenes without WebGL, using model importers and React components
 darklightgames/io_scene_psk_psa: Import and export Unreal PSK and PSA files in Blender
 debpalash/voicestudio: Clone or design voices, dub videos, dictate and make audiobooks locally in 646 languages
 deeplethe/solid-glass: Give an AI app a tactile, material-style interface with a ready-made design system

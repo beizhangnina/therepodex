@@ -1165,18 +1165,20 @@ danielgatis/rembg:
         icon: wand-sparkles
       - label: No background
         icon: layers
-danielwh2/sprite-stacking:
-  short_name: sprite-stacking
+danielwh2/ply2d:
+  short_name: ply2d
   diagram:
-    layout: pipeline
-    core: 1
+    layout: hub
+    core: 0
     nodes:
-      - label: 4 pixel views
-        icon: image
+      - label: ply2d
+        icon: gamepad-2
+      - label: Model import
+        icon: box
+      - label: React parts
+        icon: layers
       - label: Agent skill
         icon: bot
-      - label: Spinning sprite
-        icon: box
 darklightgames/io_scene_psk_psa:
   short_name: io_scene_psk_psa
   diagram:
