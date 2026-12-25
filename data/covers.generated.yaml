@@ -4347,6 +4347,18 @@ openframeworks/openframeworks:
         icon: palette
       - label: Creative app
         icon: app-window
+opentalker/sadtalker:
+  short_name: SadTalker
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Photo + audio
+        icon: image
+      - label: SadTalker
+        icon: mic
+      - label: Talking video
+        icon: clapperboard
 orama-interactive/pixelorama:
   short_name: Pixelorama
   diagram:
