@@ -67,7 +67,7 @@ bobeff/open-source-games: Browse classic open-source games by genre, each linked
 bpy-dev/blender-mcp: Edit .blend files headlessly and query the Blender API through an MCP server
 breakthrough/pyscenedetect: Detect scene cuts and transitions in video with Python and OpenCV
 cathrynlavery/diagram-design: Turn long text and complex flows into clean HTML and SVG diagrams
-cayden970207/nb3-pixel-character-craft: Turn Nano Banana 3 art into 8-direction pixel character sprite sheets for game engines
+cayden970207/nb3-pixel-craft: Make true-pixel 2D game character sprite sheets with an agent skill, no drawing needed
 chainepic/gsc-bing-yandex-dashboard: Track Google, Bing and Yandex search data in one self-hosted dashboard
 cheeaun/awesome-hacker-news: Find apps, libraries and resources built around Hacker News
 chenglou/pretext: Measure and lay out text quickly and accurately
@@ -333,7 +333,6 @@ mromidev/claude-animated-shorts: Make animated story shorts with three.js and Re
 multica-ai/andrej-karpathy-skills: Keep Claude Code on track with one CLAUDE.md built on Karpathy's LLM coding pitfalls
 mvanhorn/last30days-skill: Research any topic across Reddit, X, YouTube, TikTok and HN to see what people discuss now
 mwni/blender-animation-retargeting: Transfer animations and poses from one Blender armature to another
-mykemueller1-ctrl/grok-bot-restaurant-scout: Find trending food creators, draft shoppable videos and feed a TikTok Shop catalog
 mysteropodes/nemo: Make motion design and frame-by-frame 2D animation in one open-source app
 n8python/n8ao: Add SSAO ambient occlusion to 3D scenes with stable frames and artist controls
 naelstrof/blender-jiggle-physics: Add real-time jiggle and cloth-style physics to Blender bones in the viewport

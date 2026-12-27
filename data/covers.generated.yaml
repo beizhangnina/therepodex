@@ -819,18 +819,18 @@ cathrynlavery/diagram-design:
         icon: pen-tool
       - label: HTML + SVG
         icon: shapes
-cayden970207/nb3-pixel-character-craft:
+cayden970207/nb3-pixel-craft:
   short_name: nb3-pixel-craft
   diagram:
-    layout: pipeline
+    layout: io
     core: 1
     nodes:
-      - label: Character art
-        icon: image
-      - label: Pixel craft
+      - label: Character idea
+        icon: lightbulb
+      - label: Pixel Craft
         icon: wand-sparkles
       - label: Sprite sheet
-        icon: layout-grid
+        icon: grid-3x3
 chainepic/gsc-bing-yandex-dashboard:
   short_name: GSC Bing Yandex
   diagram:
@@ -3925,18 +3925,6 @@ mwni/blender-animation-retargeting:
         icon: repeat
       - label: Target armature
         icon: person-standing
-mykemueller1-ctrl/grok-bot-restaurant-scout:
-  short_name: Restaurant Scout
-  diagram:
-    layout: pipeline
-    core: 1
-    nodes:
-      - label: Food creators
-        icon: users
-      - label: Scout agent
-        icon: bot
-      - label: TikTok Shop
-        icon: shopping-bag
 mysteropodes/nemo:
   short_name: Nemo
   diagram:

@@ -161,7 +161,6 @@ mrbekox/root-agent-skill-framework: 按需求估算团队规模，创建 Grok Bo
 mrdoob/three.js: 用 JavaScript 在网页里做 3D 场景
 mromidev/claude-animated-shorts: 用 three.js + Remotion 做动画故事短视频，省下 AI 视频生成费
 multica-ai/andrej-karpathy-skills: 用一份 CLAUDE.md 约束 Claude Code，避开 Karpathy 总结的 LLM 编码坑
-mykemueller1-ctrl/grok-bot-restaurant-scout: 找热门美食创作者、起草带货视频并同步 TikTok Shop 商品库
 nagacash/character-continuity-skill: 检查 AI 短剧镜头间角色是否一致，找出穿帮并修正
 nextlevelbuilder/ui-ux-pro-max-skill: 给 AI 加上设计知识，做出专业的多平台 UI/UX
 nexu-io/open-design: 在本地协作工作区里和 AI agent 一起做原型、网站、演示文稿和视频
