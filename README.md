@@ -72,7 +72,7 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 <!-- catalog:start -->
 
-565 repos, updated 2026-12-27. Browse and search at https://therepodex.com.
+565 repos, updated 2026-12-28. Browse and search at https://therepodex.com.
 
 [GTM](#gtm) (72) · [Design](#design) (151) · [Build](#build) (142) · [Video](#video) (112) · [Game](#game) (88)
 
@@ -80,53 +80,53 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ·&nbsp;Featured | Add Claude Code skills for CRO, copywriting, SEO, analytics and growth work | 68,781 |
-| [every-app/open-seo](https://github.com/every-app/open-seo) ·&nbsp;Featured | Self-host keyword research, rank tracking, site audits and backlink analysis | 31,547 |
-| [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) ·&nbsp;Featured | Audit a website for AI search visibility and SEO inside Claude Code | 12,535 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ·&nbsp;Featured | Add Claude Code skills for CRO, copywriting, SEO, analytics and growth work | 68,979 |
+| [every-app/open-seo](https://github.com/every-app/open-seo) ·&nbsp;Featured | Self-host keyword research, rank tracking, site audits and backlink analysis | 31,632 |
+| [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) ·&nbsp;Featured | Audit a website for AI search visibility and SEO inside Claude Code | 12,560 |
 | [beizhangnina/creator-finder](https://github.com/beizhangnina/creator-finder) ·&nbsp;Featured | Find creators worth pitching for a launch, scored and tiered, with LinkedIn and X lookup | 0 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Research any topic across Reddit, X, YouTube, TikTok and HN to see what people discuss now | 88,037 |
-| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | Monitor trending topics and RSS feeds, with AI briefs pushed to your phone | 64,855 |
-| [twentyhq/twenty](https://github.com/twentyhq/twenty) | Run a self-hosted, open-source CRM as a Salesforce alternative built for AI workflows | 62,810 |
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Schedule and publish social media posts, with agent support | 44,610 |
-| [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | Study the ranking code behind X's For You feed to see which actions drive reach | 35,009 |
-| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automate making money online with scripted workflows | 32,783 |
-| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | Use AI to produce content and turn it into income | 31,272 |
-| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | Make Xiaohongshu image-and-text cards with a set of agent skills | 28,766 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Pull Hacker News, RSS, Reddit, Telegram and X into a daily English and Chinese news briefing | 20,584 |
-| [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | Auto-upload videos to Douyin, Xiaohongshu, Channels, TikTok, YouTube and Bilibili | 17,861 |
-| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Run an Instagram account with Claude skills for Reel hooks, captions and weekly plans | 14,569 |
-| [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Strip 20+ AI-slop patterns from any piece of writing | 14,428 |
-| [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Audit and manage paid ads across 12 platforms from Claude Code | 12,103 |
-| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | Detect and remove AI-sounding tone in Chinese text, with a report before any rewrite | 11,449 |
-| [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) | Self-host GEO research on how AI describes your domain and competitors | 11,421 |
-| [coworkinc/mailflare](https://github.com/coworkinc/mailflare) | Self-host a custom-domain email inbox that works with Cloudflare, Resend or AWS SES | 9,536 |
-| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Run a self-hosted WhatsApp CRM with shared inbox, contacts and sales pipeline | 5,238 |
-| [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | Produce GEO content and publish it across multiple sites with AI quality checks | 4,382 |
-| [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | Describe your product, find matching B2B leads and email them from your own mailbox | 4,143 |
-| [yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts) | Pick from a bilingual prompt library for work, learning, content and marketing | 3,018 |
-| [Xiangyu-CAS/xiaohongshu-ops-skill](https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill) | Run Xiaohongshu operations with an agent: topic research, viral breakdowns, creation, review | 2,734 |
-| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | Run technical SEO audits, SERP workflows and GEO from Claude Code and other agents | 2,711 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Research any topic across Reddit, X, YouTube, TikTok and HN to see what people discuss now | 88,346 |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | Monitor trending topics and RSS feeds, with AI briefs pushed to your phone | 64,902 |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | Run a self-hosted, open-source CRM as a Salesforce alternative built for AI workflows | 62,869 |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Schedule and publish social media posts, with agent support | 44,705 |
+| [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | Study the ranking code behind X's For You feed to see which actions drive reach | 35,017 |
+| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automate making money online with scripted workflows | 32,786 |
+| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | Use AI to produce content and turn it into income | 31,334 |
+| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | Make Xiaohongshu image-and-text cards with a set of agent skills | 28,795 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Pull Hacker News, RSS, Reddit, Telegram and X into a daily English and Chinese news briefing | 22,299 |
+| [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | Auto-upload videos to Douyin, Xiaohongshu, Channels, TikTok, YouTube and Bilibili | 17,890 |
+| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Run an Instagram account with Claude skills for Reel hooks, captions and weekly plans | 14,690 |
+| [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Strip 20+ AI-slop patterns from any piece of writing | 14,445 |
+| [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Audit and manage paid ads across 12 platforms from Claude Code | 12,133 |
+| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | Detect and remove AI-sounding tone in Chinese text, with a report before any rewrite | 11,514 |
+| [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) | Self-host GEO research on how AI describes your domain and competitors | 11,468 |
+| [coworkinc/mailflare](https://github.com/coworkinc/mailflare) | Self-host a custom-domain email inbox that works with Cloudflare, Resend or AWS SES | 9,605 |
+| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Run a self-hosted WhatsApp CRM with shared inbox, contacts and sales pipeline | 5,262 |
+| [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | Produce GEO content and publish it across multiple sites with AI quality checks | 4,390 |
+| [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | Describe your product, find matching B2B leads and email them from your own mailbox | 4,155 |
+| [yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts) | Pick from a bilingual prompt library for work, learning, content and marketing | 3,019 |
+| [Xiangyu-CAS/xiaohongshu-ops-skill](https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill) | Run Xiaohongshu operations with an agent: topic research, viral breakdowns, creation, review | 2,741 |
+| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | Run technical SEO audits, SERP workflows and GEO from Claude Code and other agents | 2,721 |
 | [elvisun/newsjack](https://github.com/elvisun/newsjack) | Turn your agent into a PR team with skills for angles, headlines, fact-checks and crisis response | 1,767 |
-| [trypostit/trypost](https://github.com/trypostit/trypost) | Schedule and publish social posts to every network through MCP, REST API or a team composer | 1,759 |
-| [ziguishian/xhs-visual-director-skill](https://github.com/ziguishian/xhs-visual-director-skill) | Plan Xiaohongshu image posts: pick a visual style, per-page layouts, image prompts and copy | 1,690 |
-| [gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills) | Run ads, social, content, lead gen, SEO and scraping from Claude Code or Codex skills | 1,431 |
-| [getopenpost/openpost](https://github.com/getopenpost/openpost) | Create, adapt, schedule and track social posts, hosted or self-hosted, with MCP | 1,294 |
+| [trypostit/trypost](https://github.com/trypostit/trypost) | Schedule and publish social posts to every network through MCP, REST API or a team composer | 1,767 |
+| [ziguishian/xhs-visual-director-skill](https://github.com/ziguishian/xhs-visual-director-skill) | Plan Xiaohongshu image posts: pick a visual style, per-page layouts, image prompts and copy | 1,695 |
+| [gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills) | Run ads, social, content, lead gen, SEO and scraping from Claude Code or Codex skills | 1,433 |
+| [getopenpost/openpost](https://github.com/getopenpost/openpost) | Create, adapt, schedule and track social posts, hosted or self-hosted, with MCP | 1,309 |
 | [orbit-love/orbit-model](https://github.com/orbit-love/orbit-model) | Model and measure how a community grows, and segment members to engage them | 1,016 |
 | [flaqai/backlink_skills](https://github.com/flaqai/backlink_skills) | Submit your product to 743 directories to earn backlinks, filtering for quality first | 978 |
 | [yaojingang/yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) | Add reusable skills for GEO content and workflows to your agent | 967 |
-| [SamuelZ12/research-sources](https://github.com/SamuelZ12/research-sources) | Let AI agents read X, Reddit and other sources that web search misses | 816 |
-| [threerocks/article2media](https://github.com/threerocks/article2media) | Turn an article or video into Xiaohongshu posts, long images, and narrated short videos | 750 |
-| [gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent) | Connect Claude or other agents to schedule social media posts from the command line | 632 |
-| [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | Browse agent skills for writing, cover images and scheduled posting across social platforms | 482 |
+| [SamuelZ12/research-sources](https://github.com/SamuelZ12/research-sources) | Let AI agents read X, Reddit and other sources that web search misses | 818 |
+| [threerocks/article2media](https://github.com/threerocks/article2media) | Turn an article or video into Xiaohongshu posts, long images, and narrated short videos | 753 |
+| [gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent) | Connect Claude or other agents to schedule social media posts from the command line | 634 |
+| [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | Browse agent skills for writing, cover images and scheduled posting across social platforms | 487 |
 | [s87343472/backlink-pilot](https://github.com/s87343472/backlink-pilot) | Submit your product to directories and awesome lists at a paced rate for backlinks | 460 |
 | [shawnpang/startup-founder-skills](https://github.com/shawnpang/startup-founder-skills) | Give your AI agent skills for fundraising, sales, hiring, legal and growth | 414 |
 | [aronhy/marketing-skill-hub](https://github.com/aronhy/marketing-skill-hub) | Run overseas marketing with skills for ads, ad copy and cold email | 296 |
 | [aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | Run SEO and GEO tasks with a set of Claude agent skills | 270 |
 | [WomenDefiningAI/claudecode-writer](https://github.com/WomenDefiningAI/claudecode-writer) | Turn an idea into research, a long-form article and platform-specific versions | 228 |
 | [Affitor/open-affiliate](https://github.com/Affitor/open-affiliate) | Look up affiliate programs in an open registry built for developers and AI agents | 141 |
-| [every-app/seo-party-skills](https://github.com/every-app/seo-party-skills) | Reverse-engineer how any site wins Google traffic and AI answers, using OpenSEO | 136 |
+| [every-app/seo-party-skills](https://github.com/every-app/seo-party-skills) | Reverse-engineer how any site wins Google traffic and AI answers, using OpenSEO | 138 |
 | [real-simple-labs/parker-brain](https://github.com/real-simple-labs/parker-brain) | Get the skills, swipe files and prompt system behind the Parker creative strategy course | 116 |
-| [KylonAI/self-driving-seo](https://github.com/KylonAI/self-driving-seo) | Run an agent-driven SEO loop: find topics, draft, you publish, then watch results | 104 |
+| [KylonAI/self-driving-seo](https://github.com/KylonAI/self-driving-seo) | Run an agent-driven SEO loop: find topics, draft, you publish, then watch results | 105 |
 | [chuwu57/Chuwu-PR-OS](https://github.com/chuwu57/Chuwu-PR-OS) | Run 14 PR and research skills that produce evidence-based judgments from real material | 104 |
 | [YannisKiefer/grokbot-x](https://github.com/YannisKiefer/grokbot-x) | Run a Grok Bot growth agent on X that drafts posts for your approval | 97 |
 | [chainepic/gsc-bing-yandex-dashboard](https://github.com/chainepic/gsc-bing-yandex-dashboard) | Track Google, Bing and Yandex search data in one self-hosted dashboard | 92 |
@@ -138,8 +138,8 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 | [real-simple-labs/ai-creative-strategist-blueprint-ii](https://github.com/real-simple-labs/ai-creative-strategist-blueprint-ii) | Browse transcripts, recordings, slides and resources from an AI creative strategy course | 70 |
 | [matteotitta/genesys-skills](https://github.com/matteotitta/genesys-skills) | Build marketing context and plan content with 24 Claude Code skills for B2B SaaS | 59 |
 | [petergyang/behind-the-craft-transcripts](https://github.com/petergyang/behind-the-craft-transcripts) | Read full transcripts of practical AI tutorials and interviews to feed into an AI app | 48 |
+| [lroolle/awesome-grokbot-templates](https://github.com/lroolle/awesome-grokbot-templates) | Browse ready-made Grok Bot templates for content, marketing, research and sales | 46 |
 | [mergisi/awesome-grokbot](https://github.com/mergisi/awesome-grokbot) | Copy-paste Grok Bot personas and team templates, such as Social Queue and Viral Tweet Scout | 46 |
-| [lroolle/awesome-grokbot-templates](https://github.com/lroolle/awesome-grokbot-templates) | Browse ready-made Grok Bot templates for content, marketing, research and sales | 45 |
 | [lumizone/postsider](https://github.com/lumizone/postsider) | Schedule social posts across 30+ platforms via an open-source API, SDK and MCP server | 42 |
 | [AdityaUmale/rea-brand](https://github.com/AdityaUmale/rea-brand) | Break down any creator's personal brand growth and get 10 plays to copy | 34 |
 | [KylonAI/self-driving-growth](https://github.com/KylonAI/self-driving-growth) | Run marketing and growth workflows with agent-drafted work that a human approves | 30 |
@@ -157,148 +157,148 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ·&nbsp;Featured | Give your AI agent design knowledge to build professional UI/UX across platforms | 173,650 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ·&nbsp;Featured | Give coding agents art direction and a browser check so pages look less generic | 134,109 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) ·&nbsp;Featured | Steer a coding agent's UI work with design commands and catch AI-looking output before it ships | 131,555 |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Run diffusion models locally through a node-graph interface to generate images and video | 153,369 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Browse brand DESIGN.md files so coding agents can generate matching UI | 147,118 |
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Sketch hand-drawn style diagrams on a virtual whiteboard for an agent to follow | 138,177 |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | Build 3D scenes in the browser with JavaScript | 122,949 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn an idea, plan or codebase into an interactive diagram or one-page answer | 114,570 |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | Make prototypes, websites, decks and videos with AI agents in a local-first team workspace | 113,713 |
-| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Style interfaces quickly with utility classes in a CSS framework | 99,281 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Turn long text and complex flows into clean HTML and SVG diagrams | 84,302 |
-| [juliangarnier/anime](https://github.com/juliangarnier/anime) | Animate DOM elements, SVG and CSS properties with a lightweight JavaScript engine | 76,582 |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Strip the generic AI look from interfaces in Claude Code, Cursor and Codex | 73,070 |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Polish interface interactions and motion details, for designers and engineers | 68,623 |
-| [tldraw/tldraw](https://github.com/tldraw/tldraw) | Embed an infinite canvas with drawing tools in a React app | 51,972 |
-| [chenglou/pretext](https://github.com/chenglou/pretext) | Measure and lay out text quickly and accurately | 51,246 |
-| [pixijs/pixijs](https://github.com/pixijs/pixijs) | Render fast GPU-accelerated 2D graphics and animations in the browser with WebGL | 49,360 |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Control Blender 3D from any LLM of your choice | 41,826 |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Let AI agents model 3D objects and export scenes with a tiny Rust CLI and MCP server | 40,104 |
-| [meta/astryx](https://github.com/meta/astryx) | Build interfaces with a customizable design system that agents can use via CLI and MCP | 38,027 |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | Add animations to React and JavaScript web apps | 37,506 |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Build web-based slide decks with a coding agent's frontend skills | 35,181 |
-| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | Build 3D three.js scenes out of React components | 34,720 |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | Turn AI-looking vibecoded UI into a properly designed interface with a Claude skill | 34,255 |
-| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | Turn machines and complex systems into interactive isometric SVG illustrations | 33,256 |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | Animate anything JavaScript can touch with a free, high-performance animation library | 33,150 |
-| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | Describe your brand's visual identity to coding agents in a structured format | 30,289 |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | Let models stream generated interfaces rendered with your own components in React, Vue or Svelte | 27,226 |
-| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | Add a consistent open-source SVG icon set to your projects | 26,797 |
-| [danielgatis/rembg](https://github.com/danielgatis/rembg) | Remove the background from an image with one line of code | 26,430 |
-| [magicuidesign/magicui](https://github.com/magicuidesign/magicui) | Copy and paste animated UI components and effects into your app | 24,596 |
-| [blender/blender](https://github.com/blender/blender) | Model, animate and render in the open-source 3D creation suite | 24,442 |
-| [rough-stuff/rough](https://github.com/rough-stuff/rough) | Draw hand-drawn, sketchy-style graphics for animations and web pages | 21,697 |
-| [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | Turn any GitHub repo into a clickable architecture diagram and a 1-minute explainer video | 20,720 |
-| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Teach AI coding agents to write GSAP animations, easing and timelines correctly | 20,554 |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Generate UI pages from prompts with agent skills built for the Stitch MCP server | 19,074 |
-| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | Give Claude Code and Cursor a landing page design skill, from structure to copy | 17,983 |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | Add a set of Skills for web design, knowledge retrieval and image generation | 17,199 |
-| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | Feed Figma layout data to a coding agent so it can build the interface | 16,498 |
-| [konvajs/konva](https://github.com/konvajs/konva) | Build interactive canvas graphics, whiteboards and design editors with drag, transforms and export | 15,548 |
-| [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | Generate 3D models from images on a local GPU | 14,715 |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | Add agent skills for design and building with Codex, Claude and Cursor | 14,313 |
-| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models with full lighting and materials from a single image | 14,068 |
-| [oso95/scroll-world](https://github.com/oso95/scroll-world) | Turn a brand landing page into a scrollable 3D world | 12,032 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ·&nbsp;Featured | Give your AI agent design knowledge to build professional UI/UX across platforms | 174,464 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ·&nbsp;Featured | Give coding agents art direction and a browser check so pages look less generic | 134,488 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) ·&nbsp;Featured | Steer a coding agent's UI work with design commands and catch AI-looking output before it ships | 132,042 |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Run diffusion models locally through a node-graph interface to generate images and video | 153,574 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Browse brand DESIGN.md files so coding agents can generate matching UI | 147,663 |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Sketch hand-drawn style diagrams on a virtual whiteboard for an agent to follow | 138,244 |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | Build 3D scenes in the browser with JavaScript | 123,183 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn an idea, plan or codebase into an interactive diagram or one-page answer | 114,912 |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | Make prototypes, websites, decks and videos with AI agents in a local-first team workspace | 113,817 |
+| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Style interfaces quickly with utility classes in a CSS framework | 99,316 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Turn long text and complex flows into clean HTML and SVG diagrams | 84,444 |
+| [juliangarnier/anime](https://github.com/juliangarnier/anime) | Animate DOM elements, SVG and CSS properties with a lightweight JavaScript engine | 76,641 |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Strip the generic AI look from interfaces in Claude Code, Cursor and Codex | 73,353 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Polish interface interactions and motion details, for designers and engineers | 68,916 |
+| [tldraw/tldraw](https://github.com/tldraw/tldraw) | Embed an infinite canvas with drawing tools in a React app | 51,982 |
+| [chenglou/pretext](https://github.com/chenglou/pretext) | Measure and lay out text quickly and accurately | 51,248 |
+| [pixijs/pixijs](https://github.com/pixijs/pixijs) | Render fast GPU-accelerated 2D graphics and animations in the browser with WebGL | 49,383 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Control Blender 3D from any LLM of your choice | 42,115 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Let AI agents model 3D objects and export scenes with a tiny Rust CLI and MCP server | 41,015 |
+| [meta/astryx](https://github.com/meta/astryx) | Build interfaces with a customizable design system that agents can use via CLI and MCP | 38,126 |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | Add animations to React and JavaScript web apps | 37,582 |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Build web-based slide decks with a coding agent's frontend skills | 35,230 |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | Build 3D three.js scenes out of React components | 34,739 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | Turn AI-looking vibecoded UI into a properly designed interface with a Claude skill | 34,737 |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | Turn machines and complex systems into interactive isometric SVG illustrations | 33,348 |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | Animate anything JavaScript can touch with a free, high-performance animation library | 33,250 |
+| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | Describe your brand's visual identity to coding agents in a structured format | 30,316 |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | Let models stream generated interfaces rendered with your own components in React, Vue or Svelte | 27,931 |
+| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | Add a consistent open-source SVG icon set to your projects | 26,818 |
+| [danielgatis/rembg](https://github.com/danielgatis/rembg) | Remove the background from an image with one line of code | 26,448 |
+| [magicuidesign/magicui](https://github.com/magicuidesign/magicui) | Copy and paste animated UI components and effects into your app | 24,618 |
+| [blender/blender](https://github.com/blender/blender) | Model, animate and render in the open-source 3D creation suite | 24,512 |
+| [rough-stuff/rough](https://github.com/rough-stuff/rough) | Draw hand-drawn, sketchy-style graphics for animations and web pages | 21,700 |
+| [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | Turn any GitHub repo into a clickable architecture diagram and a 1-minute explainer video | 20,779 |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Teach AI coding agents to write GSAP animations, easing and timelines correctly | 20,585 |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Generate UI pages from prompts with agent skills built for the Stitch MCP server | 19,119 |
+| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | Give Claude Code and Cursor a landing page design skill, from structure to copy | 18,017 |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | Add a set of Skills for web design, knowledge retrieval and image generation | 17,234 |
+| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | Feed Figma layout data to a coding agent so it can build the interface | 16,508 |
+| [konvajs/konva](https://github.com/konvajs/konva) | Build interactive canvas graphics, whiteboards and design editors with drag, transforms and export | 15,574 |
+| [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | Generate 3D models from images on a local GPU | 14,733 |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | Add agent skills for design and building with Codex, Claude and Cursor | 14,454 |
+| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models with full lighting and materials from a single image | 14,121 |
+| [oso95/scroll-world](https://github.com/oso95/scroll-world) | Turn a brand landing page into a scrollable 3D world | 12,041 |
 | [openframeworks/openFrameworks](https://github.com/openframeworks/openFrameworks) | Build creative coding projects in C++ across platforms | 10,484 |
-| [pmndrs/drei](https://github.com/pmndrs/drei) | Add ready-made cameras, skyboxes, shadows and controls to react-three-fiber scenes | 10,366 |
-| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Optimize, simplify and compress 3D meshes so they render faster | 9,719 |
-| [lightningpixel/modly](https://github.com/lightningpixel/modly) | Generate 3D models from images or prompts with local AI on your own GPU | 9,243 |
-| [jonobr1/two.js](https://github.com/jonobr1/two.js) | Draw 2D graphics on the web through one API across renderers | 9,206 |
-| [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles) | Add particle effects, confetti and fireworks as animated website backgrounds | 9,199 |
-| [yang0/handraw-style](https://github.com/yang0/handraw-style) | Pick a hand-drawn style from a numbered gallery and generate images with bilingual prompts | 9,055 |
-| [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) | Add 150+ animated React components to a shadcn/ui and Tailwind project | 8,258 |
-| [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) | Add glass-style React buttons, switches and sliders with real WebGL refraction | 8,228 |
-| [MengTo/threeui](https://github.com/MengTo/threeui) | Browse a catalog of live interactive UI components with full source | 7,932 |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 28 Blender skills for modeling, UV, PBR, baking, rigging, animation, export and QA | 7,802 |
-| [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | Generate UI mockups, components and wireframes from plain language inside your IDE | 7,750 |
-| [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen) | Generate photorealistic 3D worlds procedurally, from nature scenes to indoor rooms and objects | 7,743 |
-| [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | Author procedural textures with nodes and paint directly on 3D models in Godot | 6,781 |
-| [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) | Pick shader effects for landing pages, with prompts for Claude and Codex | 6,294 |
-| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Generate SVG graphics from images or prompts with an open model and code | 6,227 |
-| [scenario-labs/skills](https://github.com/scenario-labs/skills) | Give AI agents image, video, audio and 3D generation plus expert skills for Blender, Unity and more | 6,139 |
-| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | Teach agents timing, easing and Disney principles for UI motion design | 5,160 |
-| [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | Explore several UI directions, compare them side by side, and refine against real screenshots | 4,902 |
-| [benjitaylor/skills](https://github.com/benjitaylor/skills) | Make agents produce restrained faux UI stills, motion and bento grids | 4,826 |
-| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | Polish interface details and interactions so AI-built web pages feel better to use | 4,726 |
-| [plannotator/effective-html](https://github.com/plannotator/effective-html) | Generate usable HTML wireframes, interactive prototypes, plans and diagrams with agent skills | 4,495 |
-| [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | Rebuild any animation frame by frame and check that the copy moves the same | 4,397 |
-| [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d) | Draw a floor plan in the browser, switch to 3D and place furniture without installing anything | 4,303 |
-| [DLR-RM/BlenderProc](https://github.com/DLR-RM/BlenderProc) | Script photorealistic image generation in Blender from a Python pipeline | 3,888 |
-| [mikedh/trimesh](https://github.com/mikedh/trimesh) | Load, inspect, repair and measure triangular 3D meshes in Python | 3,802 |
-| [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | Turn text into Obsidian Canvas, Excalidraw and Mermaid diagrams with Claude Code | 3,707 |
-| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | Reuse a granular shader library across GLSL, HLSL, Metal, WGSL and CUDA | 3,693 |
-| [TakWolf/fusion-pixel-font](https://github.com/TakWolf/fusion-pixel-font) | Use an open-source pixel font covering Latin and Chinese, Japanese and Korean text | 3,643 |
-| [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) | Build web animations that react to scroll and mouse movement in Claude Code and Codex | 3,435 |
+| [pmndrs/drei](https://github.com/pmndrs/drei) | Add ready-made cameras, skyboxes, shadows and controls to react-three-fiber scenes | 10,370 |
+| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Optimize, simplify and compress 3D meshes so they render faster | 9,741 |
+| [lightningpixel/modly](https://github.com/lightningpixel/modly) | Generate 3D models from images or prompts with local AI on your own GPU | 9,255 |
+| [jonobr1/two.js](https://github.com/jonobr1/two.js) | Draw 2D graphics on the web through one API across renderers | 9,234 |
+| [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles) | Add particle effects, confetti and fireworks as animated website backgrounds | 9,201 |
+| [yang0/handraw-style](https://github.com/yang0/handraw-style) | Pick a hand-drawn style from a numbered gallery and generate images with bilingual prompts | 9,080 |
+| [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) | Add glass-style React buttons, switches and sliders with real WebGL refraction | 8,307 |
+| [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) | Add 150+ animated React components to a shadcn/ui and Tailwind project | 8,270 |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 28 Blender skills for modeling, UV, PBR, baking, rigging, animation, export and QA | 7,974 |
+| [MengTo/threeui](https://github.com/MengTo/threeui) | Browse a catalog of live interactive UI components with full source | 7,946 |
+| [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen) | Generate photorealistic 3D worlds procedurally, from nature scenes to indoor rooms and objects | 7,800 |
+| [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) | Generate UI mockups, components and wireframes from plain language inside your IDE | 7,752 |
+| [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | Author procedural textures with nodes and paint directly on 3D models in Godot | 6,825 |
+| [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) | Pick shader effects for landing pages, with prompts for Claude and Codex | 6,300 |
+| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Generate SVG graphics from images or prompts with an open model and code | 6,268 |
+| [scenario-labs/skills](https://github.com/scenario-labs/skills) | Give AI agents image, video, audio and 3D generation plus expert skills for Blender, Unity and more | 6,164 |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | Teach agents timing, easing and Disney principles for UI motion design | 5,225 |
+| [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | Explore several UI directions, compare them side by side, and refine against real screenshots | 4,935 |
+| [benjitaylor/skills](https://github.com/benjitaylor/skills) | Make agents produce restrained faux UI stills, motion and bento grids | 4,845 |
+| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | Polish interface details and interactions so AI-built web pages feel better to use | 4,728 |
+| [plannotator/effective-html](https://github.com/plannotator/effective-html) | Generate usable HTML wireframes, interactive prototypes, plans and diagrams with agent skills | 4,513 |
+| [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | Rebuild any animation frame by frame and check that the copy moves the same | 4,439 |
+| [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d) | Draw a floor plan in the browser, switch to 3D and place furniture without installing anything | 4,321 |
+| [DLR-RM/BlenderProc](https://github.com/DLR-RM/BlenderProc) | Script photorealistic image generation in Blender from a Python pipeline | 3,892 |
+| [mikedh/trimesh](https://github.com/mikedh/trimesh) | Load, inspect, repair and measure triangular 3D meshes in Python | 3,806 |
+| [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | Turn text into Obsidian Canvas, Excalidraw and Mermaid diagrams with Claude Code | 3,710 |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | Reuse a granular shader library across GLSL, HLSL, Metal, WGSL and CUDA | 3,699 |
+| [TakWolf/fusion-pixel-font](https://github.com/TakWolf/fusion-pixel-font) | Use an open-source pixel font covering Latin and Chinese, Japanese and Korean text | 3,648 |
+| [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) | Build web animations that react to scroll and mouse movement in Claude Code and Codex | 3,444 |
 | [pmndrs/uikit](https://github.com/pmndrs/uikit) | Build 3D HUDs, menus and health bars inside react-three-fiber scenes | 3,286 |
-| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | Add post-processing effects like bloom and depth of field to three.js scenes | 3,207 |
-| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | Turn a one-line request into an interactive, voiced step-through explainer with practice questions | 3,173 |
-| [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) | Browse 168 motion effects, each with a live preview and an AI prompt | 3,100 |
-| [achimala/dream-loop](https://github.com/achimala/dream-loop) | Make 3D visuals for demos with Blender, image generation and a critic agent | 2,905 |
+| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | Turn a one-line request into an interactive, voiced step-through explainer with practice questions | 3,273 |
+| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | Add post-processing effects like bloom and depth of field to three.js scenes | 3,226 |
+| [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) | Browse 168 motion effects, each with a live preview and an AI prompt | 3,114 |
+| [achimala/dream-loop](https://github.com/achimala/dream-loop) | Make 3D visuals for demos with Blender, image generation and a critic agent | 2,925 |
+| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | Turn photos into covers with 99 GPT Image styles for portraits, pets, travel and food | 2,875 |
 | [hydra-synth/hydra](https://github.com/hydra-synth/hydra) | Livecode networked visuals in the browser, reacting to the beat | 2,808 |
-| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | Turn photos into covers with 99 GPT Image styles for portraits, pets, travel and food | 2,748 |
-| [nortikin/sverchok](https://github.com/nortikin/sverchok) | Build parametric 3D models in Blender with node-based visual programming | 2,623 |
-| [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | Add realistic physics to react-three-fiber 3D scenes | 2,520 |
-| [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Draw animated icons in one consistent style, with 2,600+ ready icons for React, Vue and SVG | 2,398 |
-| [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint) | Manage texture layers for Eevee and Cycles renders inside Blender | 2,388 |
-| [franciscop/ola](https://github.com/franciscop/ola) | Animate number changes smoothly with an interpolation library | 2,312 |
-| [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory) | Make styled GIFs like stickers, lenticular cards and animated posters with Codex | 2,264 |
-| [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) | Render three.js scenes with path tracing for motion and video work | 2,237 |
-| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | Read, edit and optimize glTF 2.0 files with a JavaScript and TypeScript SDK | 2,231 |
-| [adobe/leonardo](https://github.com/adobe/leonardo) | Generate color palettes that meet a target contrast ratio | 2,230 |
-| [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | Generate AI images, video, 3D and PBR materials inside the Blender viewport | 2,100 |
-| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Build scroll-driven sites with scroll films, layered parallax and self-drawing paths | 2,071 |
+| [nortikin/sverchok](https://github.com/nortikin/sverchok) | Build parametric 3D models in Blender with node-based visual programming | 2,625 |
+| [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | Add realistic physics to react-three-fiber 3D scenes | 2,546 |
+| [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Draw animated icons in one consistent style, with 2,600+ ready icons for React, Vue and SVG | 2,433 |
+| [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint) | Manage texture layers for Eevee and Cycles renders inside Blender | 2,390 |
+| [franciscop/ola](https://github.com/franciscop/ola) | Animate number changes smoothly with an interpolation library | 2,321 |
+| [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory) | Make styled GIFs like stickers, lenticular cards and animated posters with Codex | 2,266 |
+| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | Read, edit and optimize glTF 2.0 files with a JavaScript and TypeScript SDK | 2,242 |
+| [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) | Render three.js scenes with path tracing for motion and video work | 2,241 |
+| [adobe/leonardo](https://github.com/adobe/leonardo) | Generate color palettes that meet a target contrast ratio | 2,229 |
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Build scroll-driven sites with scroll films, layered parallax and self-drawing paths | 2,160 |
+| [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | Generate AI images, video, 3D and PBR materials inside the Blender viewport | 2,158 |
 | [fogleman/sdf](https://github.com/fogleman/sdf) | Generate 3D meshes from a few lines of Python using math-based SDFs | 2,034 |
-| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | Add post-processing effects like bloom and depth of field to react-three-fiber scenes | 2,020 |
-| [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) | Animate web elements and tween values with a fast TypeScript engine | 1,983 |
-| [thorvg/thorvg](https://github.com/thorvg/thorvg) | Render SVG and Lottie vector graphics in C++ apps, with WebGPU and other backends | 1,974 |
+| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | Add post-processing effects like bloom and depth of field to react-three-fiber scenes | 2,026 |
+| [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) | Animate web elements and tween values with a fast TypeScript engine | 1,990 |
+| [thorvg/thorvg](https://github.com/thorvg/thorvg) | Render SVG and Lottie vector graphics in C++ apps, with WebGPU and other backends | 1,975 |
 | [MengTo/kage](https://github.com/MengTo/kage) | See a live Three.js night walk through a Kyoto mountain temple as a build example | 1,830 |
-| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | Animate hand-drawn line-art SVG characters and scenes with a day/night cycle | 1,783 |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Drive Blender from an AI agent with 26 fast tools for modeling, materials and screenshots | 1,780 |
-| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | Add anime-style smoke and impact effects to ordinary UI controls with one click | 1,742 |
-| [KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Import and export glTF 2.0 files in Blender for web and game engines | 1,726 |
-| [LunarXuan/image-prompt-reverse](https://github.com/LunarXuan/image-prompt-reverse) | Reverse a reference image into English and Chinese image-generation prompts with negative terms | 1,607 |
-| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | Add particle effects and VFX to three.js scenes | 1,587 |
-| [ranjian0/building_tools](https://github.com/ranjian0/building_tools) | Generate buildings in Blender with parametric floors, doors and windows | 1,571 |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Drive Blender from an AI agent with 26 fast tools for modeling, materials and screenshots | 1,804 |
+| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | Animate hand-drawn line-art SVG characters and scenes with a day/night cycle | 1,804 |
+| [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) | Add anime-style smoke and impact effects to ordinary UI controls with one click | 1,751 |
+| [KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Import and export glTF 2.0 files in Blender for web and game engines | 1,729 |
+| [LunarXuan/image-prompt-reverse](https://github.com/LunarXuan/image-prompt-reverse) | Reverse a reference image into English and Chinese image-generation prompts with negative terms | 1,615 |
+| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | Add particle effects and VFX to three.js scenes | 1,601 |
+| [ranjian0/building_tools](https://github.com/ranjian0/building_tools) | Generate buildings in Blender with parametric floors, doors and windows | 1,572 |
 | [deeplethe/solid-glass](https://github.com/deeplethe/solid-glass) | Give an AI app a tactile, material-style interface with a ready-made design system | 1,558 |
-| [ZWD11/house-plan-designer](https://github.com/ZWD11/house-plan-designer) | Turn a floor plan and one sentence into an offline 2D/3D home design web page | 1,348 |
+| [ZWD11/house-plan-designer](https://github.com/ZWD11/house-plan-designer) | Turn a floor plan and one sentence into an offline 2D/3D home design web page | 1,359 |
 | [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) | Turn a single image into 3D Gaussians with an inference SDK and demo | 1,322 |
-| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | Give an agent a skill for interactive 3D how-it-works pages styled like engineering sheets | 1,212 |
+| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | Give an agent a skill for interactive 3D how-it-works pages styled like engineering sheets | 1,226 |
 | [alessandro-zomparelli/tissue](https://github.com/alessandro-zomparelli/tissue) | Model procedural and computational designs in Blender with an add-on | 1,110 |
 | [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) | Repair 3D meshes in Python: fill holes, clean bad faces and smooth out bumps | 1,028 |
-| [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | Drop in 123 hand-drawn, accessible React components as a shadcn registry | 903 |
+| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | Give agents skills for three.js scenes, scroll films, exploded views and 3D websites | 921 |
+| [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | Drop in 123 hand-drawn, accessible React components as a shadcn registry | 904 |
 | [lhlGitHub/threejs-architecture-effects](https://github.com/lhlGitHub/threejs-architecture-effects) | Generate rotatable 3D buildings in Three.js that assemble themselves brick by brick | 896 |
-| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | Give agents skills for three.js scenes, scroll films, exploded views and 3D websites | 896 |
-| [sleepy-zone/ai-ref-library-cn](https://github.com/sleepy-zone/ai-ref-library-cn) | Search AI image reference material by face, pose and clothing in a Chinese interface | 854 |
-| [polygonjs/polygonjs](https://github.com/polygonjs/polygonjs) | Build WebGL scenes in a node-based design tool | 834 |
+| [sleepy-zone/ai-ref-library-cn](https://github.com/sleepy-zone/ai-ref-library-cn) | Search AI image reference material by face, pose and clothing in a Chinese interface | 855 |
+| [polygonjs/polygonjs](https://github.com/polygonjs/polygonjs) | Build WebGL scenes in a node-based design tool | 835 |
 | [Mwni/blender-animation-retargeting](https://github.com/Mwni/blender-animation-retargeting) | Transfer animations and poses from one Blender armature to another | 764 |
-| [mocasus/unprompted](https://github.com/mocasus/unprompted) | Give coding agents a web design engine with WCAG-checked styles and an anti-slop check | 748 |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) | Give coding agents a web design engine with WCAG-checked styles and an anti-slop check | 750 |
 | [elayadesign/redesign-skill](https://github.com/elayadesign/redesign-skill) | Upgrade an existing site by spotting generic template patterns and fixing them | 602 |
-| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | Turn a hand sketch or floor plan into a 3D house built as code in Blender | 571 |
+| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | Turn a hand sketch or floor plan into a 3D house built as code in Blender | 574 |
 | [imraywang/ray-sticker-shop](https://github.com/imraywang/ray-sticker-shop) | Turn one photo or character image into a consistent animated sticker set for WeChat | 564 |
-| [sentfromspacevr/robust-weight-transfer](https://github.com/sentfromspacevr/robust-weight-transfer) | Transfer skin weights between 3D meshes when rigging characters in Blender | 549 |
-| [N8python/n8ao](https://github.com/N8python/n8ao) | Add SSAO ambient occlusion to 3D scenes with stable frames and artist controls | 542 |
-| [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste) | Give a coding agent art direction, real references and browser checks for Three.js 3D worlds | 496 |
+| [sentfromspacevr/robust-weight-transfer](https://github.com/sentfromspacevr/robust-weight-transfer) | Transfer skin weights between 3D meshes when rigging characters in Blender | 551 |
+| [N8python/n8ao](https://github.com/N8python/n8ao) | Add SSAO ambient occlusion to 3D scenes with stable frames and artist controls | 544 |
+| [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste) | Give a coding agent art direction, real references and browser checks for Three.js 3D worlds | 498 |
 | [leomoon-studios/leomoon-lightstudio](https://github.com/leomoon-studios/leomoon-lightstudio) | Set up lighting for characters and scenes in Blender | 436 |
-| [sleepy-zone/char-db-cn](https://github.com/sleepy-zone/char-db-cn) | Search anime character hairstyles, outfits and poses in Chinese and assemble outfit changes | 392 |
+| [sleepy-zone/char-db-cn](https://github.com/sleepy-zone/char-db-cn) | Search anime character hairstyles, outfits and poses in Chinese and assemble outfit changes | 394 |
 | [libigl/libigl-python-bindings](https://github.com/libigl/libigl-python-bindings) | Smooth and repair 3D meshes in Python, such as blending a cut area into the surrounding shape | 375 |
 | [danielboxer/UVgami](https://github.com/danielboxer/UVgami) | Unwrap UVs automatically inside Blender | 331 |
-| [omer-metin/skills-for-antigravity](https://github.com/omer-metin/skills-for-antigravity) | Add agent skills for coding assistants, including game UI layout for health bars and HUDs | 299 |
+| [omer-metin/skills-for-antigravity](https://github.com/omer-metin/skills-for-antigravity) | Add agent skills for coding assistants, including game UI layout for health bars and HUDs | 300 |
 | [MitchStares/drawio-design](https://github.com/MitchStares/drawio-design) | Have a coding agent draw editable draw.io diagrams in 52 types with brand profiles | 294 |
-| [kevintngo/statechart-art](https://github.com/kevintngo/statechart-art) | See four hand-drawn statecharts of a boba shop, drawn in code | 279 |
+| [kevintngo/statechart-art](https://github.com/kevintngo/statechart-art) | See four hand-drawn statecharts of a boba shop, drawn in code | 280 |
 | [neonwatty/logo-designer-skill](https://github.com/neonwatty/logo-designer-skill) | Create and refine SVG logos through guided exploration and iteration with an agent | 236 |
-| [ban-ge/hanfu-pose](https://github.com/ban-ge/hanfu-pose) | Browse Hanfu clothing, hairstyle and pose references to guide AI image generation | 209 |
+| [ban-ge/hanfu-pose](https://github.com/ban-ge/hanfu-pose) | Browse Hanfu clothing, hairstyle and pose references to guide AI image generation | 218 |
 | [ektogamat/threejs-conference](https://github.com/ektogamat/threejs-conference) | Study a WebGPU rainy cyberpunk alley 3D site built with Three.js | 206 |
 | [albertirgi/replica](https://github.com/albertirgi/replica) | Rebuild a UI from a site, screenshot or recording and score the clone | 195 |
-| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) | Add spring motion and motion checks to a Cursor workflow | 182 |
-| [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | Let AI agents model, sculpt and prepare 3D prints in Blender through MCP | 169 |
+| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) | Add spring motion and motion checks to a Cursor workflow | 185 |
+| [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | Let AI agents model, sculpt and prepare 3D prints in Blender through MCP | 170 |
 | [MengTo/towers](https://github.com/MengTo/towers) | Animate a Japanese, Chinese or Thai tower building itself in one HTML file | 150 |
 | [naelstrof/blender-jiggle-physics](https://github.com/naelstrof/blender-jiggle-physics) | Add real-time jiggle and cloth-style physics to Blender bones in the viewport | 133 |
 | [perezjoan/opengeoworld](https://github.com/perezjoan/opengeoworld) | Turn any place on Earth into a walkable 3D city in the browser, with GLB export | 129 |
 | [ProfRino/Blender-MCP-Assembly-Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) | Assemble 3D models in Blender via MCP with checks on scale, rotation and overlaps | 123 |
 | [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp) | Edit .blend files headlessly and query the Blender API through an MCP server | 107 |
-| [Tripo-Developer/Tripo-Studio-MCP](https://github.com/Tripo-Developer/Tripo-Studio-MCP) | Generate, edit, rig and export 3D models from any MCP-compatible AI agent using Tripo | 97 |
+| [Tripo-Developer/Tripo-Studio-MCP](https://github.com/Tripo-Developer/Tripo-Studio-MCP) | Generate, edit, rig and export 3D models from any MCP-compatible AI agent using Tripo | 99 |
 | [irenerachel/celestial-architect-skill](https://github.com/irenerachel/celestial-architect-skill) | Write prompts for Chinese-style megastructures, jade palaces in the clouds and xianxia scenes | 96 |
 | [Tripo-Developer/tripo-python-sdk](https://github.com/Tripo-Developer/tripo-python-sdk) | Generate 3D models from Python code using the official Tripo SDK | 76 |
 | [MengTo/sublevel-studio](https://github.com/MengTo/sublevel-studio) | Build a single-file Three.js studio site with an interactive Kyoto-style lobby | 72 |
@@ -313,120 +313,120 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [garrytan/gstack](https://github.com/garrytan/gstack) ·&nbsp;Featured | Ship agent-written code with review, QA and checks so you can merge with confidence | 146,020 |
-| [supabase/supabase](https://github.com/supabase/supabase) ·&nbsp;Featured | Get a dedicated Postgres database for web, mobile and AI apps | 116,489 |
-| [usestrix/strix](https://github.com/usestrix/strix) ·&nbsp;Featured | Attack a running app with an AI pentester to find vulnerabilities with reproducible exploits | 82,602 |
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer software, from app behavior down to native binaries | 512,375 |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Run an AI agent that gets things done on any OS and platform | 396,914 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Add AI agent skills from a working engineer, including one that grills your requirements first | 358,408 |
-| [obra/superpowers](https://github.com/obra/superpowers) | Give coding agents a skills framework and development methodology | 344,396 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Tune AI coding agents with skills, memory and security checks for Claude Code, Codex and Cursor | 330,183 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Run an open-source AI agent that grows with you over time | 276,602 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Keep Claude Code on track with one CLAUDE.md built on Karpathy's LLM coding pitfalls | 243,421 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Crawl and scrape any site into clean, LLM-ready data via API or MCP | 224,508 |
-| [stablyai/orca](https://github.com/stablyai/orca) | Run a fleet of coding bots on your own Claude Code, Codex or Grok subscription | 216,558 |
-| [anthropics/skills](https://github.com/anthropics/skills) | Install ready-made Agent Skills from Anthropic's official repository | 212,725 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Convert files and office documents to Markdown with Python | 204,770 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Manage Claude Code, Codex and other coding tools from one desktop app | 164,413 |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Run an agentic coding assistant in your terminal for code tasks and git workflows | 160,646 |
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Browse 100+ free AI agent, skill and RAG app examples, plus a PR demo video plugin | 149,593 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | Build AI agents with a unified LLM API, agent loop, terminal UI and coding CLI | 129,953 |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Give AI coding agents a set of production-grade engineering skills | 126,965 |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Let your AI agent search and read Twitter, Reddit, YouTube, Bilibili and Xiaohongshu from one CLI | 126,128 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Capture and compress agent session activity, then inject relevant context into future sessions | 124,303 |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | Control Claude Code, Codex and other coding agents from any computer or phone | 113,883 |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scrape the web, from a single request to a full crawl | 110,735 |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | Test and automate Chromium, Firefox and WebKit with one API | 103,588 |
-| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Turn any codebase into an interactive knowledge graph you can explore and ask questions about | 97,879 |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Audit code for vulnerabilities with multiple agents and independently verify each finding | 90,508 |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Find Claude skills to plug into a code review or other Claude workflow | 82,319 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Drive AI coding assistants with spec-driven development | 77,918 |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Browse a curated list of Claude Code skills, agents, status lines and plugins | 60,878 |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | Run auth, databases, storage, functions and hosting from one self-hostable backend | 59,490 |
-| [pmndrs/zustand](https://github.com/pmndrs/zustand) | Keep scores, inventory and game state in a small React store | 59,172 |
-| [JustVugg/colibri](https://github.com/JustVugg/colibri) | Run frontier MoE models locally, splitting experts across GPU, RAM and NVMe | 57,793 |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Let AI agents drive a browser from the command line | 56,903 |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | Run coding agents in a dedicated runtime environment | 56,603 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Black-box a website, app or small game, then rebuild it from scratch and diff against the original | 56,340 |
-| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | Browse 5,400+ OpenClaw skills sorted by category from the official registry | 54,487 |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | Self-host an LLM gateway with one API for many models, routing and usage billing | 54,274 |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Browse Anthropic-managed Claude Code plugins | 50,735 |
-| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Generate an interactive classroom taught by multiple AI agents from one prompt | 49,417 |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | Self-host one chat platform for many AI models, with agents, MCP and artifacts | 48,651 |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Learn Claude Code through visual examples and copy-paste templates | 48,160 |
-| [vercel-labs/skills](https://github.com/vercel-labs/skills) | Install and manage agent skills from the command line with npx | 45,329 |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Manage agent memory, knowledge and skills in one context database | 44,151 |
-| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Clone a website with one command using an AI coding agent | 41,571 |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Scan containers, Kubernetes and Terraform for vulnerable dependencies and misconfigurations | 41,429 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) ·&nbsp;Featured | Ship agent-written code with review, QA and checks so you can merge with confidence | 146,172 |
+| [supabase/supabase](https://github.com/supabase/supabase) ·&nbsp;Featured | Get a dedicated Postgres database for web, mobile and AI apps | 116,551 |
+| [usestrix/strix](https://github.com/usestrix/strix) ·&nbsp;Featured | Attack a running app with an AI pentester to find vulnerabilities with reproducible exploits | 82,926 |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer software, from app behavior down to native binaries | 513,685 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Run an AI agent that gets things done on any OS and platform | 396,967 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Add AI agent skills from a working engineer, including one that grills your requirements first | 359,145 |
+| [obra/superpowers](https://github.com/obra/superpowers) | Give coding agents a skills framework and development methodology | 344,873 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Tune AI coding agents with skills, memory and security checks for Claude Code, Codex and Cursor | 330,815 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Run an open-source AI agent that grows with you over time | 276,875 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Keep Claude Code on track with one CLAUDE.md built on Karpathy's LLM coding pitfalls | 243,591 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Crawl and scrape any site into clean, LLM-ready data via API or MCP | 224,881 |
+| [stablyai/orca](https://github.com/stablyai/orca) | Run a fleet of coding bots on your own Claude Code, Codex or Grok subscription | 219,395 |
+| [anthropics/skills](https://github.com/anthropics/skills) | Install ready-made Agent Skills from Anthropic's official repository | 213,034 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Convert files and office documents to Markdown with Python | 205,041 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Manage Claude Code, Codex and other coding tools from one desktop app | 164,671 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Run an agentic coding assistant in your terminal for code tasks and git workflows | 160,783 |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Browse 100+ free AI agent, skill and RAG app examples, plus a PR demo video plugin | 149,766 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | Build AI agents with a unified LLM API, agent loop, terminal UI and coding CLI | 130,175 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Let your AI agent search and read Twitter, Reddit, YouTube, Bilibili and Xiaohongshu from one CLI | 128,162 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Give AI coding agents a set of production-grade engineering skills | 127,133 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Capture and compress agent session activity, then inject relevant context into future sessions | 124,403 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | Control Claude Code, Codex and other coding agents from any computer or phone | 115,103 |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scrape the web, from a single request to a full crawl | 110,853 |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Test and automate Chromium, Firefox and WebKit with one API | 103,698 |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Turn any codebase into an interactive knowledge graph you can explore and ask questions about | 98,040 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Audit code for vulnerabilities with multiple agents and independently verify each finding | 90,755 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Find Claude skills to plug into a code review or other Claude workflow | 82,397 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Drive AI coding assistants with spec-driven development | 77,979 |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Browse a curated list of Claude Code skills, agents, status lines and plugins | 60,956 |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | Run auth, databases, storage, functions and hosting from one self-hostable backend | 59,529 |
+| [pmndrs/zustand](https://github.com/pmndrs/zustand) | Keep scores, inventory and game state in a small React store | 59,176 |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | Run frontier MoE models locally, splitting experts across GPU, RAM and NVMe | 57,869 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Let AI agents drive a browser from the command line | 56,968 |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | Run coding agents in a dedicated runtime environment | 56,728 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Black-box a website, app or small game, then rebuild it from scratch and diff against the original | 56,620 |
+| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | Browse 5,400+ OpenClaw skills sorted by category from the official registry | 54,494 |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | Self-host an LLM gateway with one API for many models, routing and usage billing | 54,330 |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Browse Anthropic-managed Claude Code plugins | 50,813 |
+| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Generate an interactive classroom taught by multiple AI agents from one prompt | 49,564 |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | Self-host one chat platform for many AI models, with agents, MCP and artifacts | 48,686 |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Learn Claude Code through visual examples and copy-paste templates | 48,172 |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | Install and manage agent skills from the command line with npx | 45,479 |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Manage agent memory, knowledge and skills in one context database | 44,190 |
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Clone a website with one command using an AI coding agent | 41,596 |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Scan containers, Kubernetes and Terraform for vulnerable dependencies and misconfigurations | 41,455 |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | Drop ready-made rules into Cursor to guide AI coding for your stack | 41,281 |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn technical book PDFs into on-demand agent skills | 41,090 |
-| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Add plugins for knowledge work in Claude Cowork | 38,692 |
-| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Give agents Vercel's official skills, including a UI review checklist | 36,424 |
-| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | Run Codex code reviews or hand off tasks to Codex from inside Claude Code | 36,229 |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | Give an agent a persistent knowledge-management brain it can keep using | 34,859 |
-| [Infisical/infisical](https://github.com/Infisical/infisical) | Manage API keys, secrets and certificates on an open-source platform | 34,518 |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Scan live apps, APIs and servers for known vulnerabilities with YAML templates | 34,056 |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Run local Claude or Codex from a chat interface, with a virtual machine bots can use | 33,413 |
-| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | Run a distributed SQL database built for high availability and easy scaling | 32,752 |
-| [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent current on modern web platform best practices | 31,873 |
-| [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | Give agents 1000+ tool integrations with authentication handled for real SaaS apps | 31,769 |
-| [openai/skills](https://github.com/openai/skills) | Browse a catalog of Codex skills, including web game testing with Playwright | 30,840 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scan AI agent skills for prompt injection and data exfiltration before installing them | 30,825 |
-| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Scan git history for leaked credentials and check which ones still work | 30,379 |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Let AI agents read and operate desktop apps through the accessibility tree | 29,644 |
-| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | Clone any website and recreate it as a modern React app | 29,124 |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Keep AI coding agent plans in markdown files that survive /clear and crashes | 28,822 |
-| [cursor/plugins](https://github.com/cursor/plugins) | Extend Cursor with official plugins and the plugin spec, including the pstack workflow | 28,040 |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | Index code, docs and logs into one searchable engine and MCP server for agents | 28,026 |
-| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | Learn harness engineering for AI coding agents, from environment to verification | 27,608 |
-| [andrewyng/openworker](https://github.com/andrewyng/openworker) | Run a desktop AI coworker locally for research, docs and code review across GitHub, Slack and email | 24,238 |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | Trace, evaluate and monitor LLM apps, RAG systems and agent workflows | 23,731 |
-| [semgrep/semgrep](https://github.com/semgrep/semgrep) | Find insecure code patterns with rules that look like source code | 18,541 |
-| [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Sample code and notebooks for building generative AI apps with Gemini on Google Cloud | 18,181 |
-| [openai/codex-security](https://github.com/openai/codex-security) | Find, validate and fix security vulnerabilities in your code from a CLI or TypeScript SDK | 14,908 |
-| [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | Build a tiny biped duck robot | 14,725 |
-| [openai/plugins](https://github.com/openai/plugins) | Add Codex plugins, including a Game Studio flow for building 2D and 3D web games | 13,323 |
-| [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) | Browse with an AI agent past Cloudflare and bot detection using a stealth headless browser | 12,855 |
-| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Add full-stack developer skills to Claude Code, including game performance tuning | 12,817 |
-| [LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) | Run local LLMs from a single file to power NPC dialogue in games | 12,639 |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Check an app against known App Store and Google Play rejection patterns before you submit | 12,353 |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | Run an open-source AI agent that works out of the box | 11,653 |
-| [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) | Run an open-source asynchronous coding agent on software engineering tasks | 11,362 |
-| [superdesigndev/treg](https://github.com/superdesigndev/treg) | Call Seedance, Veo, Kling and other video models with one token and pay per finished clip | 11,324 |
-| [maximhq/bifrost](https://github.com/maximhq/bifrost) | Route one OpenAI-compatible API to many LLM providers, with failover, budgets and an MCP gateway | 10,701 |
-| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | Compress context so one session can run for months or fit small context windows | 9,758 |
-| [HKUDS/ClawWork](https://github.com/HKUDS/ClawWork) | Put OpenClaw to work as an AI coworker that completes paid tasks | 8,569 |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Port only your slowest 5% of code to a faster language, with behavior checks and rollback | 8,345 |
-| [ringhyacinth/Star-Office-UI](https://github.com/ringhyacinth/Star-Office-UI) | Show OpenClaw work states as pixel office characters with daily notes | 7,634 |
-| [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | Review every pull request for security vulnerabilities with Claude in GitHub Actions | 7,512 |
-| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | Run a chat page that thinks and searches the web, no code or server needed | 5,872 |
-| [monid-ai/monid](https://github.com/monid-ai/monid) | Call many data and AI tools for agents through one key, paying per run | 5,531 |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Red team generative AI systems with automated scans and multi-turn attacks | 5,460 |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Test AI agent skills for quality, security and real effect on agent behavior in CI | 5,173 |
-| [VectifyAI/OpenKB](https://github.com/VectifyAI/OpenKB) | Compile raw documents into a structured wiki searched by reasoning instead of a vector store | 5,100 |
-| [cocopon/tweakpane](https://github.com/cocopon/tweakpane) | Tune parameters and watch value changes in a compact on-page control panel | 4,897 |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn technical book PDFs into on-demand agent skills | 41,173 |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Add plugins for knowledge work in Claude Cowork | 38,735 |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Give agents Vercel's official skills, including a UI review checklist | 36,472 |
+| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | Run Codex code reviews or hand off tasks to Codex from inside Claude Code | 36,260 |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | Give an agent a persistent knowledge-management brain it can keep using | 34,935 |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | Manage API keys, secrets and certificates on an open-source platform | 34,543 |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Scan live apps, APIs and servers for known vulnerabilities with YAML templates | 34,077 |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Run local Claude or Codex from a chat interface, with a virtual machine bots can use | 33,464 |
+| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | Run a distributed SQL database built for high availability and easy scaling | 32,756 |
+| [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent current on modern web platform best practices | 31,964 |
+| [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | Give agents 1000+ tool integrations with authentication handled for real SaaS apps | 31,789 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scan AI agent skills for prompt injection and data exfiltration before installing them | 30,938 |
+| [openai/skills](https://github.com/openai/skills) | Browse a catalog of Codex skills, including web game testing with Playwright | 30,865 |
+| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Scan git history for leaked credentials and check which ones still work | 30,397 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Let AI agents read and operate desktop apps through the accessibility tree | 29,676 |
+| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | Clone any website and recreate it as a modern React app | 29,119 |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Keep AI coding agent plans in markdown files that survive /clear and crashes | 28,849 |
+| [cursor/plugins](https://github.com/cursor/plugins) | Extend Cursor with official plugins and the plugin spec, including the pstack workflow | 28,320 |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | Index code, docs and logs into one searchable engine and MCP server for agents | 28,040 |
+| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | Learn harness engineering for AI coding agents, from environment to verification | 27,640 |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | Run a desktop AI coworker locally for research, docs and code review across GitHub, Slack and email | 24,265 |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | Trace, evaluate and monitor LLM apps, RAG systems and agent workflows | 23,738 |
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | Find insecure code patterns with rules that look like source code | 18,566 |
+| [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Sample code and notebooks for building generative AI apps with Gemini on Google Cloud | 18,188 |
+| [openai/codex-security](https://github.com/openai/codex-security) | Find, validate and fix security vulnerabilities in your code from a CLI or TypeScript SDK | 14,919 |
+| [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | Build a tiny biped duck robot | 14,749 |
+| [openai/plugins](https://github.com/openai/plugins) | Add Codex plugins, including a Game Studio flow for building 2D and 3D web games | 13,407 |
+| [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) | Browse with an AI agent past Cloudflare and bot detection using a stealth headless browser | 12,883 |
+| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Add full-stack developer skills to Claude Code, including game performance tuning | 12,829 |
+| [LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) | Run local LLMs from a single file to power NPC dialogue in games | 12,648 |
+| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Check an app against known App Store and Google Play rejection patterns before you submit | 12,371 |
+| [makecindy/cindy](https://github.com/makecindy/cindy) | Run an open-source AI agent that works out of the box | 11,718 |
+| [superdesigndev/treg](https://github.com/superdesigndev/treg) | Call Seedance, Veo, Kling and other video models with one token and pay per finished clip | 11,454 |
+| [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) | Run an open-source asynchronous coding agent on software engineering tasks | 11,367 |
+| [maximhq/bifrost](https://github.com/maximhq/bifrost) | Route one OpenAI-compatible API to many LLM providers, with failover, budgets and an MCP gateway | 10,720 |
+| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | Compress context so one session can run for months or fit small context windows | 9,798 |
+| [HKUDS/ClawWork](https://github.com/HKUDS/ClawWork) | Put OpenClaw to work as an AI coworker that completes paid tasks | 8,567 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Port only your slowest 5% of code to a faster language, with behavior checks and rollback | 8,396 |
+| [ringhyacinth/Star-Office-UI](https://github.com/ringhyacinth/Star-Office-UI) | Show OpenClaw work states as pixel office characters with daily notes | 7,635 |
+| [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | Review every pull request for security vulnerabilities with Claude in GitHub Actions | 7,529 |
+| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | Run a chat page that thinks and searches the web, no code or server needed | 5,875 |
+| [monid-ai/monid](https://github.com/monid-ai/monid) | Call many data and AI tools for agents through one key, paying per run | 5,564 |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Red team generative AI systems with automated scans and multi-turn attacks | 5,469 |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Test AI agent skills for quality, security and real effect on agent behavior in CI | 5,187 |
+| [VectifyAI/OpenKB](https://github.com/VectifyAI/OpenKB) | Compile raw documents into a structured wiki searched by reasoning instead of a vector store | 5,102 |
+| [cocopon/tweakpane](https://github.com/cocopon/tweakpane) | Tune parameters and watch value changes in a compact on-page control panel | 4,899 |
 | [kunchenguid/lavish-axi](https://github.com/kunchenguid/lavish-axi) | Edit and review HTML artifacts in a dedicated editor | 4,799 |
 | [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | Review code for SOLID, security, performance and error-handling issues with a Claude skill | 4,017 |
-| [ibelick/skills](https://github.com/ibelick/skills) | Extract a site's palette and type, and film or photograph your software, via agent skills | 3,850 |
-| [cloudflare/skills](https://github.com/cloudflare/skills) | Teach coding agents how to build and deploy apps on Cloudflare | 3,796 |
-| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | Self-host project management and issue tracking as a Linear or Plane alternative | 3,507 |
-| [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) | Run agent browsing on Cloudflare Workers without Chromium, via the Chrome DevTools protocol | 2,995 |
-| [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) | Build, evaluate and govern reusable agent skills so they port across tools | 2,748 |
+| [ibelick/skills](https://github.com/ibelick/skills) | Extract a site's palette and type, and film or photograph your software, via agent skills | 3,867 |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | Teach coding agents how to build and deploy apps on Cloudflare | 3,804 |
+| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | Self-host project management and issue tracking as a Linear or Plane alternative | 3,527 |
+| [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) | Run agent browsing on Cloudflare Workers without Chromium, via the Chrome DevTools protocol | 3,003 |
+| [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) | Build, evaluate and govern reusable agent skills so they port across tools | 2,747 |
 | [openai/openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) | Start building an app on the Apps SDK from working examples | 2,441 |
-| [aattaran/deepclaude](https://github.com/aattaran/deepclaude) | Run Claude Code's agent loop on DeepSeek V4 Pro, OpenRouter or other compatible backends | 2,298 |
-| [trycompai/comp](https://github.com/trycompai/comp) | Prepare a company for compliance audits, as an open alternative to Vanta and Drata | 2,242 |
-| [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills) | Build product-specific AI evals with a coding agent, from error discovery to judge prompts | 1,987 |
+| [aattaran/deepclaude](https://github.com/aattaran/deepclaude) | Run Claude Code's agent loop on DeepSeek V4 Pro, OpenRouter or other compatible backends | 2,297 |
+| [trycompai/comp](https://github.com/trycompai/comp) | Prepare a company for compliance audits, as an open alternative to Vanta and Drata | 2,244 |
+| [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills) | Build product-specific AI evals with a coding agent, from error discovery to judge prompts | 1,992 |
 | [petergyang/human-review](https://github.com/petergyang/human-review) | Edit HTML and Markdown, comment like a Google Doc, and send feedback to your AI agent | 1,517 |
 | [cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news) | Find apps, libraries and resources built around Hacker News | 1,454 |
 | [yaojingang/yao-open-skills](https://github.com/yaojingang/yao-open-skills) | Add reusable skills for business analysis, research and document generation | 1,343 |
-| [A-EVO-Lab/a-evolve](https://github.com/A-EVO-Lab/a-evolve) | Study agentic evolution as a route to LLMs that keep improving themselves | 885 |
-| [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes) | Drop in agent rules, playbooks and bot roles from a 72-hour live build | 752 |
+| [A-EVO-Lab/a-evolve](https://github.com/A-EVO-Lab/a-evolve) | Study agentic evolution as a route to LLMs that keep improving themselves | 887 |
+| [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes) | Drop in agent rules, playbooks and bot roles from a 72-hour live build | 754 |
 | [CommonstackAI/UncommonRoute](https://github.com/CommonstackAI/UncommonRoute) | Route LLM requests to cheaper models through a drop-in OpenAI proxy | 705 |
-| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | Turn CLAUDE.md, AGENTS.md and SKILL.md guardrails into deterministic checks | 617 |
-| [amanaiproduct/personal-os](https://github.com/amanaiproduct/personal-os) | Run local agent-powered task management | 600 |
+| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | Turn CLAUDE.md, AGENTS.md and SKILL.md guardrails into deterministic checks | 618 |
+| [amanaiproduct/personal-os](https://github.com/amanaiproduct/personal-os) | Run local agent-powered task management | 601 |
 | [kyy-logs/code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill) | Run auditable code reviews with four independent probes and a JSON-based merge gate | 530 |
 | [aiming-lab/AutoHarness](https://github.com/aiming-lab/AutoHarness) | Automate harness engineering for AI agents | 476 |
-| [mifsopo1/MifBlender](https://github.com/mifsopo1/MifBlender) | Let AI assistants model, rig, animate and render in a running Blender through typed tools | 419 |
+| [mifsopo1/MifBlender](https://github.com/mifsopo1/MifBlender) | Let AI assistants model, rig, animate and render in a running Blender through typed tools | 428 |
 | [drost-ai/tinker-ai-skill](https://github.com/drost-ai/tinker-ai-skill) | Turn Claude Code sessions into fine-tuning data and train a LoRA or export GGUF | 342 |
 | [traversaal-ai/agents-in-action](https://github.com/traversaal-ai/agents-in-action) | Build an agent that searches Airbnb listings from one plain-language request | 318 |
 | [yaojingang/TokHub](https://github.com/yaojingang/TokHub) | Monitor AI API relay stations and self-host an OpenAI-compatible gateway with health scoring | 212 |
@@ -438,7 +438,7 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 | [HAEGONG/grok-bot-profiles](https://github.com/HAEGONG/grok-bot-profiles) | Set up Grok Bot teams with separate specification, implementation and verification roles | 73 |
 | [simo255/multiBot](https://github.com/simo255/multiBot) | Spawn CLI-delegated Grok Bot teammates (Cursor or grok-build) to form a team of bots | 73 |
 | [Archive228/foreman](https://github.com/Archive228/foreman) | Run a Grok Bot crew under a harness that forbids guessing | 72 |
-| [tiagovilasboas/grok-bot-architecture](https://github.com/tiagovilasboas/grok-bot-architecture) | Design a multi-agent bot team with desktop agents and human approval gates | 71 |
+| [tiagovilasboas/grok-bot-architecture](https://github.com/tiagovilasboas/grok-bot-architecture) | Design a multi-agent bot team with desktop agents and human approval gates | 72 |
 | [rivet-dev/skills](https://github.com/rivet-dev/skills) | Add Rivet's multiplayer matchmaking and state sync patterns to an AI coding agent | 59 |
 | [MrBekoX/root-agent-skill-framework](https://github.com/MrBekoX/root-agent-skill-framework) | Size the team a request needs, create Grok Bots and hand day-to-day work to Leads | 57 |
 | [mandarwagh9/botroster](https://github.com/mandarwagh9/botroster) | Set up an open-source team of Grok Bot style agents as an alternative to Grok Bot | 54 |
@@ -460,114 +460,114 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ·&nbsp;Featured | Write HTML and render it to MP4 video, driven by Claude Code or Codex agents | 114,805 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ·&nbsp;Featured | Make videos programmatically with React | 81,861 |
-| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) ·&nbsp;Featured | Turn text into natural-sounding speech with an open-source TTS model | 34,378 |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download audio and video from the command line, e.g. to pull B-roll | 218,800 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate an HD short video from a topic or keyword in one step | 151,032 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Clone or design voices, dub videos, dictate and make audiobooks locally in 646 languages | 136,412 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Turn your AI coding assistant into a video production studio with ready-made pipelines | 91,373 |
-| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | Stream live and record your screen with free open-source software | 81,823 |
-| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | Convert, edit and process audio and video files from the command line | 70,754 |
-| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | Cut video and audio files quickly without re-encoding | 47,663 |
-| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Create mathematical animations with Python code | 45,036 |
-| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Clone a viral video with AI agents and ship 100 variants in one command | 33,648 |
-| [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Generate short videos fully automatically with AI | 31,131 |
-| [jub0t/Concat](https://github.com/jub0t/Concat) | Edit video locally with an open-source CapCut alternative that agents can drive over MCP | 29,952 |
-| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Make editable cinematic product promo videos with shot recipes, beat sync and sound | 29,362 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Transcribe speech to text faster using Whisper on CTranslate2, e.g. for subtitles | 27,862 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Transcribe speech with word-level timestamps and speaker labels | 27,209 |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Cut long videos into short clips with captions and covers, locally and for free | 25,390 |
-| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Make AI short dramas and motion comics from scripts, storyboards and an infinite canvas | 25,367 |
-| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | Generate multilingual speech, with inference, training and deployment support | 25,001 |
-| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Break down a video shot by shot to tell if it was filmed, AI-made or coded, and how to remake it | 22,220 |
-| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | Write animations in code to visualize ideas | 21,717 |
-| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Turn a reference video into editable motion graphics and export MP4s for social platforms | 21,148 |
-| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Generate video frames with an open large-scale video generation model | 20,999 |
-| [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Animate a still portrait photo for AI video character motion | 19,939 |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Let coding agents cut, caption, reframe and export video locally with FFmpeg tools | 18,908 |
-| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Browse viral Claude Opus 5.5 videos alongside the prompts behind them | 18,211 |
-| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Generate music locally with AI on under 4GB of VRAM, including on Mac | 16,766 |
-| [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | Run offline speech recognition for subtitles on mobile, Raspberry Pi and servers | 15,342 |
-| [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | Dub and translate videos into 120+ languages, and make videos, images and audio with agents | 15,200 |
-| [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) | Generate interactive music and synth soundtracks in the browser with Web Audio | 15,184 |
-| [OpenTalker/SadTalker](https://github.com/OpenTalker/SadTalker) | Animate a single portrait photo into a talking-head video driven by audio | 14,276 |
-| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Generate a video end to end with agents acting as screenwriter, director and producer | 13,743 |
-| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | Generate AI video footage, the picture-generation step of an AI video pipeline | 11,858 |
-| [openfilm/openfilm](https://github.com/openfilm/openfilm) | Turn a coding agent into a video agent with a timeline editor to tweak shots | 11,415 |
-| [freemocap/freemocap](https://github.com/freemocap/freemocap) | Capture motion from video for character animation without mocap hardware | 11,187 |
-| [librosa/librosa](https://github.com/librosa/librosa) | Analyze audio and music in Python | 10,537 |
-| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Give coding agents Remotion skills for making videos | 10,394 |
-| [storytold/effectcraft](https://github.com/storytold/effectcraft) | Build motion graphics and compositing effects with an open-source tool written in pure Rust | 10,226 |
-| [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) | Record your screen and turn it into a polished product demo, free with no watermark | 10,053 |
-| [VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | Run self-hosted real-time speech translation with live bilingual captions and audio | 8,374 |
-| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Make sound effects for coding agents by describing them in plain words, rendered in code | 7,966 |
-| [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | Render programmatic video fast with a Rust-based framework | 7,906 |
-| [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | Make animated story shorts with three.js and Remotion using a Claude skill | 7,863 |
-| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | Sync a character's lip movements to audio in real time for talking videos | 7,374 |
-| [Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | Cut long YouTube videos into vertical 9:16 shorts with auto highlights and captions | 6,892 |
-| [modelscope/FunClip](https://github.com/modelscope/FunClip) | Transcribe videos locally, generate subtitles and clip with LLM help | 6,738 |
-| [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | Cut silent and dull stretches out of a video automatically | 6,631 |
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Have AI make videos, motion graphics, 3D and games in React and TypeScript on your GPU | 6,583 |
-| [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | Batch-generate marketing and general short videos from prompts and footage in a desktop app | 6,558 |
-| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | Turn ordinary video into 3D humanoid animation and export FBX, BVH or VMD on Windows | 6,048 |
-| [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | Detect scene cuts and transitions in video with Python and OpenCV | 5,906 |
-| [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | Generate and export Jianying video drafts from Python to automate video editing pipelines | 5,397 |
-| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | Make one-continuous-shot product launch films and feature demos with a coding agent | 5,379 |
-| [ACE-Music/ACE-Step](https://github.com/ACE-Music/ACE-Step) | Generate music from a foundation model, the predecessor to ACE-Step 1.5 | 5,335 |
-| [tixl3d/tixl](https://github.com/tixl3d/tixl) | Create realtime motion graphics with an open source editor | 5,288 |
-| [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Browse 15 motion design styles with their prompts and full source to copy | 5,120 |
-| [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Turn any topic into a narrated motion-graphics explainer video with subtitles | 4,327 |
-| [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) | Render a lyric karaoke music video from code, locally at 4K60 | 4,238 |
-| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | Make reel animations with 11 Claude Code skills and no footage | 4,129 |
-| [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | Make cinematic product launch films with automatic music from a coding agent | 3,897 |
-| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Edit videos, reels and Shorts with Codex or Claude Code using transcript-driven cuts | 3,841 |
-| [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | Animate hand-painted cartoon characters with Claude, using 31 built-in emotions | 3,836 |
-| [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | Draw illustrations, loops and short films as code that renders identically every time | 3,425 |
-| [academa-labs/manimgx](https://github.com/academa-labs/manimgx) | Render Manim math animations and 3D videos on the GPU | 3,168 |
-| [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | Study the source code of a Claude Opus 5.5 music video, as a second take on the song | 3,134 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ·&nbsp;Featured | Write HTML and render it to MP4 video, driven by Claude Code or Codex agents | 115,464 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) ·&nbsp;Featured | Make videos programmatically with React | 82,065 |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) ·&nbsp;Featured | Turn text into natural-sounding speech with an open-source TTS model | 34,397 |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download audio and video from the command line, e.g. to pull B-roll | 219,081 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate an HD short video from a topic or keyword in one step | 151,147 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Clone or design voices, dub videos, dictate and make audiobooks locally in 646 languages | 136,983 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Turn your AI coding assistant into a video production studio with ready-made pipelines | 91,581 |
+| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | Stream live and record your screen with free open-source software | 81,893 |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | Convert, edit and process audio and video files from the command line | 70,911 |
+| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | Cut video and audio files quickly without re-encoding | 47,715 |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Create mathematical animations with Python code | 45,110 |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Clone a viral video with AI agents and ship 100 variants in one command | 33,723 |
+| [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Generate short videos fully automatically with AI | 31,150 |
+| [jub0t/Concat](https://github.com/jub0t/Concat) | Edit video locally with an open-source CapCut alternative that agents can drive over MCP | 30,112 |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Make editable cinematic product promo videos with shot recipes, beat sync and sound | 29,570 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Transcribe speech to text faster using Whisper on CTranslate2, e.g. for subtitles | 27,906 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Transcribe speech with word-level timestamps and speaker labels | 27,237 |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Make AI short dramas and motion comics from scripts, storyboards and an infinite canvas | 25,611 |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Cut long videos into short clips with captions and covers, locally and for free | 25,498 |
+| [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | Generate multilingual speech, with inference, training and deployment support | 25,033 |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Break down a video shot by shot to tell if it was filmed, AI-made or coded, and how to remake it | 22,482 |
+| [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | Write animations in code to visualize ideas | 21,774 |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Turn a reference video into editable motion graphics and export MP4s for social platforms | 21,247 |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Generate video frames with an open large-scale video generation model | 21,210 |
+| [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Animate a still portrait photo for AI video character motion | 19,952 |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Let coding agents cut, caption, reframe and export video locally with FFmpeg tools | 19,000 |
+| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Browse viral Claude Opus 5.5 videos alongside the prompts behind them | 18,246 |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Generate music locally with AI on under 4GB of VRAM, including on Mac | 16,843 |
+| [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | Run offline speech recognition for subtitles on mobile, Raspberry Pi and servers | 15,344 |
+| [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | Dub and translate videos into 120+ languages, and make videos, images and audio with agents | 15,212 |
+| [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) | Generate interactive music and synth soundtracks in the browser with Web Audio | 15,194 |
+| [OpenTalker/SadTalker](https://github.com/OpenTalker/SadTalker) | Animate a single portrait photo into a talking-head video driven by audio | 14,278 |
+| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Generate a video end to end with agents acting as screenwriter, director and producer | 13,780 |
+| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | Generate AI video footage, the picture-generation step of an AI video pipeline | 11,881 |
+| [openfilm/openfilm](https://github.com/openfilm/openfilm) | Turn a coding agent into a video agent with a timeline editor to tweak shots | 11,513 |
+| [freemocap/freemocap](https://github.com/freemocap/freemocap) | Capture motion from video for character animation without mocap hardware | 11,207 |
+| [librosa/librosa](https://github.com/librosa/librosa) | Analyze audio and music in Python | 10,591 |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Give coding agents Remotion skills for making videos | 10,478 |
+| [storytold/effectcraft](https://github.com/storytold/effectcraft) | Build motion graphics and compositing effects with an open-source tool written in pure Rust | 10,249 |
+| [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) | Record your screen and turn it into a polished product demo, free with no watermark | 10,124 |
+| [VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | Run self-hosted real-time speech translation with live bilingual captions and audio | 8,661 |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Make sound effects for coding agents by describing them in plain words, rendered in code | 8,042 |
+| [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | Render programmatic video fast with a Rust-based framework | 7,963 |
+| [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | Make animated story shorts with three.js and Remotion using a Claude skill | 7,950 |
+| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | Sync a character's lip movements to audio in real time for talking videos | 7,390 |
+| [Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | Cut long YouTube videos into vertical 9:16 shorts with auto highlights and captions | 6,901 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Have AI make videos, motion graphics, 3D and games in React and TypeScript on your GPU | 6,842 |
+| [modelscope/FunClip](https://github.com/modelscope/FunClip) | Transcribe videos locally, generate subtitles and clip with LLM help | 6,742 |
+| [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | Cut silent and dull stretches out of a video automatically | 6,654 |
+| [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | Batch-generate marketing and general short videos from prompts and footage in a desktop app | 6,564 |
+| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | Turn ordinary video into 3D humanoid animation and export FBX, BVH or VMD on Windows | 6,117 |
+| [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | Detect scene cuts and transitions in video with Python and OpenCV | 5,922 |
+| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | Make one-continuous-shot product launch films and feature demos with a coding agent | 5,410 |
+| [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | Generate and export Jianying video drafts from Python to automate video editing pipelines | 5,406 |
+| [ACE-Music/ACE-Step](https://github.com/ACE-Music/ACE-Step) | Generate music from a foundation model, the predecessor to ACE-Step 1.5 | 5,344 |
+| [tixl3d/tixl](https://github.com/tixl3d/tixl) | Create realtime motion graphics with an open source editor | 5,289 |
+| [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Browse 15 motion design styles with their prompts and full source to copy | 5,185 |
+| [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Turn any topic into a narrated motion-graphics explainer video with subtitles | 4,345 |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | Make reel animations with 11 Claude Code skills and no footage | 4,272 |
+| [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) | Render a lyric karaoke music video from code, locally at 4K60 | 4,239 |
+| [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | Make cinematic product launch films with automatic music from a coding agent | 3,920 |
+| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Edit videos, reels and Shorts with Codex or Claude Code using transcript-driven cuts | 3,864 |
+| [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | Animate hand-painted cartoon characters with Claude, using 31 built-in emotions | 3,848 |
+| [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | Draw illustrations, loops and short films as code that renders identically every time | 3,442 |
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Browse 630 C++ 3D animation styles and adapt one into a short film | 3,185 |
+| [academa-labs/manimgx](https://github.com/academa-labs/manimgx) | Render Manim math animations and 3D videos on the GPU | 3,176 |
+| [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | Study the source code of a Claude Opus 5.5 music video, as a second take on the song | 3,135 |
 | [jliljebl/flowblade](https://github.com/jliljebl/flowblade) | Edit video on Linux with a desktop video editor | 3,123 |
-| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Browse 630 C++ 3D animation styles and adapt one into a short film | 3,116 |
-| [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) | Generate video with stereo audio from text or keyframes, locally with ncnn and Vulkan | 3,027 |
-| [D3voz/openjutsu](https://github.com/D3voz/openjutsu) | Swap characters, outfits or backgrounds in a video locally with ComfyUI | 2,996 |
-| [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) | Build voiceover-synced explainer videos with motion recipes and camera moves in Remotion | 2,995 |
-| [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) | Generate sound effects that match the action in a video | 2,490 |
-| [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Make AI-generated videos move like they were made by a professional motion designer | 2,450 |
-| [zju3dv/GVHMR](https://github.com/zju3dv/GVHMR) | Recover world-grounded 3D human motion from video for motion capture | 2,437 |
-| [konlu/story-studio](https://github.com/konlu/story-studio) | Turn a topic into a short video draft for Jianying, with script, voiceover and images | 1,908 |
-| [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead) | Drive real-time lip-sync on full-body 3D avatars in JavaScript | 1,774 |
-| [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | Copy ready-made prompts and 54 cases for making videos from code with Opus 5.5 | 1,476 |
-| [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) | Edit CapCut and JianYing projects from the command line: subtitles, speed, volume, cuts | 1,435 |
-| [EatTheFuture/camera_shakify](https://github.com/EatTheFuture/camera_shakify) | Add handheld camera shake to Blender shots | 1,343 |
-| [blotato/contentskills](https://github.com/blotato/contentskills) | Create and edit videos, add effects and post to social media with agent skills | 1,213 |
-| [zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) | Turn a one-line idea into an AI comic-drama plan, scripts, storyboards and video prompts | 1,209 |
+| [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) | Generate video with stereo audio from text or keyframes, locally with ncnn and Vulkan | 3,057 |
+| [D3voz/openjutsu](https://github.com/D3voz/openjutsu) | Swap characters, outfits or backgrounds in a video locally with ComfyUI | 3,002 |
+| [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) | Build voiceover-synced explainer videos with motion recipes and camera moves in Remotion | 3,002 |
+| [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) | Generate sound effects that match the action in a video | 2,506 |
+| [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Make AI-generated videos move like they were made by a professional motion designer | 2,502 |
+| [zju3dv/GVHMR](https://github.com/zju3dv/GVHMR) | Recover world-grounded 3D human motion from video for motion capture | 2,439 |
+| [konlu/story-studio](https://github.com/konlu/story-studio) | Turn a topic into a short video draft for Jianying, with script, voiceover and images | 1,921 |
+| [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead) | Drive real-time lip-sync on full-body 3D avatars in JavaScript | 1,780 |
+| [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | Copy ready-made prompts and 54 cases for making videos from code with Opus 5.5 | 1,483 |
+| [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) | Edit CapCut and JianYing projects from the command line: subtitles, speed, volume, cuts | 1,439 |
+| [EatTheFuture/camera_shakify](https://github.com/EatTheFuture/camera_shakify) | Add handheld camera shake to Blender shots | 1,360 |
+| [blotato/contentskills](https://github.com/blotato/contentskills) | Create and edit videos, add effects and post to social media with agent skills | 1,270 |
+| [zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) | Turn a one-line idea into an AI comic-drama plan, scripts, storyboards and video prompts | 1,220 |
 | [athemeroy/awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | Browse 301 source-linked workflows for making videos with Claude 5.5 code | 1,144 |
-| [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | Make short films and motion pieces with synced picture and sound from an open brief | 1,057 |
-| [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | Turn a topic, doc, codebase or URL into a 1-minute narrated explainer video | 988 |
-| [KilledByAPixel/ZzFX](https://github.com/KilledByAPixel/ZzFX) | Generate tiny code-only game sound effects like lasers, jumps and explosions | 862 |
-| [sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Direct Seedance 2.5 camera moves from a three.js reference clip, with 137 templates | 860 |
-| [artellblender/springbones](https://github.com/artellblender/springbones) | Add spring-like bouncy motion to bones in Blender | 846 |
-| [louisedesadeleer/clipify](https://github.com/louisedesadeleer/clipify) | Cut long videos into 9:16 social clips with face-tracking and burned-in captions | 754 |
+| [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | Make short films and motion pieces with synced picture and sound from an open brief | 1,075 |
+| [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | Turn a topic, doc, codebase or URL into a 1-minute narrated explainer video | 1,018 |
+| [KilledByAPixel/ZzFX](https://github.com/KilledByAPixel/ZzFX) | Generate tiny code-only game sound effects like lasers, jumps and explosions | 865 |
+| [sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | Direct Seedance 2.5 camera moves from a three.js reference clip, with 137 templates | 864 |
+| [artellblender/springbones](https://github.com/artellblender/springbones) | Add spring-like bouncy motion to bones in Blender | 847 |
+| [louisedesadeleer/clipify](https://github.com/louisedesadeleer/clipify) | Cut long videos into 9:16 social clips with face-tracking and burned-in captions | 756 |
+| [givemotion/givemotion](https://github.com/givemotion/givemotion) | Let an agent write HTML/CSS and render it to an MP4 video | 628 |
 | [Signalsmith-Audio/signalsmith-stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) | Shift pitch and stretch time in audio from C++ | 626 |
-| [givemotion/givemotion](https://github.com/givemotion/givemotion) | Let an agent write HTML/CSS and render it to an MP4 video | 624 |
 | [elemaudio/elementary](https://github.com/elemaudio/elementary) | Write digital audio signal processing in JavaScript | 527 |
-| [squall01337/mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | Turn a fixed-camera video into Mixamo-rig character animation in Blender, run end to end by an agent | 509 |
+| [squall01337/mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | Turn a fixed-camera video into Mixamo-rig character animation in Blender, run end to end by an agent | 510 |
 | [geekjourneyx/hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) | Turn an article, product or website into a Chinese motion promo video | 491 |
-| [tkarabela/pysubs2](https://github.com/tkarabela/pysubs2) | Edit, shift and convert subtitle files from Python | 472 |
-| [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | Design and layer sound effects offline, then export WAVs for games, apps and videos | 388 |
-| [NatronGitHub/openfx-misc](https://github.com/NatronGitHub/openfx-misc) | Add miscellaneous OpenFX effect plugins to compositing and video apps | 352 |
-| [lhlGitHub/frame-atlas](https://github.com/lhlGitHub/frame-atlas) | Browse 32 AI video art styles with reference images and copy-ready prompts | 305 |
+| [tkarabela/pysubs2](https://github.com/tkarabela/pysubs2) | Edit, shift and convert subtitle files from Python | 474 |
+| [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | Design and layer sound effects offline, then export WAVs for games, apps and videos | 389 |
+| [lhlGitHub/frame-atlas](https://github.com/lhlGitHub/frame-atlas) | Browse 32 AI video art styles with reference images and copy-ready prompts | 355 |
+| [NatronGitHub/openfx-misc](https://github.com/NatronGitHub/openfx-misc) | Add miscellaneous OpenFX effect plugins to compositing and video apps | 353 |
+| [petergyang/video-short](https://github.com/petergyang/video-short) | Turn a raw recording into a short video with B-roll, captions and music | 283 |
+| [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill) | Direct and animate short 3D films in Blender with Python agents, no hand keyframing | 283 |
 | [YeJe-cpu/easy-jianying](https://github.com/YeJe-cpu/easy-jianying) | Have AI build editable JianYing drafts on macOS, then keep editing in JianYing | 280 |
-| [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill) | Direct and animate short 3D films in Blender with Python agents, no hand keyframing | 269 |
-| [petergyang/video-short](https://github.com/petergyang/video-short) | Turn a raw recording into a short video with B-roll, captions and music | 264 |
 | [wenshui330/jy-draftc](https://github.com/wenshui330/jy-draftc) | Batch-process Jianying drafts: encrypt, decrypt, convert versions and export headless | 215 |
 | [maximilianfeix/plinkfx](https://github.com/maximilianfeix/plinkfx) | Add game sound effects as code with CC0 presets, a tiny Web Audio player and a CLI | 181 |
 | [zmskill/zmcutskill](https://github.com/zmskill/zmcutskill) | Make beat-synced promo videos from a product and a song, or auto-match visuals to voiceover | 153 |
 | [Arminando/ActionPoser](https://github.com/Arminando/ActionPoser) | Simplify action-based pose setups when rigging in Blender | 139 |
-| [dichenxiang/muse-video-prompt](https://github.com/dichenxiang/muse-video-prompt) | Plan shots, action continuity and video prompts for AI short dramas | 83 |
+| [dichenxiang/video-prompt-director](https://github.com/dichenxiang/video-prompt-director) | Turn an idea into video prompts, with shot breakdowns and per-shot revisions | 83 |
 | [wquguru/cine-director](https://github.com/wquguru/cine-director) | Turn a video agent into a reliable creative director with reference-image and acting rules | 52 |
 | [nigo-studio/ai-film-skills](https://github.com/nigo-studio/ai-film-skills) | Keep characters consistent and write video prompts for AI action short films | 40 |
-| [mysteropodes/nemo](https://github.com/mysteropodes/nemo) | Make motion design and frame-by-frame 2D animation in one open-source app | 31 |
+| [mysteropodes/nemo](https://github.com/mysteropodes/nemo) | Make motion design and frame-by-frame 2D animation in one open-source app | 32 |
 | [hechucaixuanzhi/character-anchor-skill](https://github.com/hechucaixuanzhi/character-anchor-skill) | Build character reference galleries to keep characters consistent in AI image and video | 22 |
 | [renmu2017/SkyPalace](https://github.com/renmu2017/SkyPalace) | Generate a 30-second, 6-shot Chinese celestial palace video from a single sentence | 22 |
 | [Nagacash/character-continuity-skill](https://github.com/Nagacash/character-continuity-skill) | Check that a character looks the same across every shot of an AI short film and fix the drift | 8 |
@@ -577,85 +577,85 @@ This list is generated from the catalog every day. One-liners are in English (Ch
 
 | Repo | What it helps you do | Stars |
 |---|---|---:|
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) ·&nbsp;Featured | Run game dev in Claude Code with 49 agents and 75 workflow skills | 44,704 |
-| [htdt/godogen](https://github.com/htdt/godogen) ·&nbsp;Featured | Build games with Claude Code or Codex using engine skills and screenshot-based checks | 7,939 |
-| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) ·&nbsp;Featured | Make web games from a one-line idea, with AI handling design, assets and code | 6,938 |
-| [godotengine/godot](https://github.com/godotengine/godot) | Build 2D and 3D games with an engine whose scenes and scripts are plain text | 122,983 |
-| [phaserjs/phaser](https://github.com/phaserjs/phaser) | Build 2D HTML5 games for desktop and mobile browsers with Canvas or WebGL | 41,201 |
-| [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) | Build 3D browser games with a full engine offering PBR materials and spatial audio | 26,829 |
-| [bobeff/open-source-games](https://github.com/bobeff/open-source-games) | Browse classic open-source games by genre, each linked to source code for studying game architecture | 19,207 |
-| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Make games with an AI coding agent using skills for Godot, Unity, three.js and more | 18,554 |
-| [playcanvas/engine](https://github.com/playcanvas/engine) | Build 3D browser games and apps on a WebGL2 and WebGPU engine | 17,625 |
-| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | Let an AI assistant manage assets, scenes and scripts in the Unity Editor | 17,061 |
-| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | Add 244 code-driven pixel art effects to a game, plus a Claude Code skill to make your own | 14,298 |
-| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | Add rigid body physics and collision detection to games and VR apps | 13,711 |
-| [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Draw pixel art sprites, tiles and animations in a free editor on desktop or web | 11,601 |
-| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | Mod almost any PC game you own with Claude Code, from recon to showcase video | 10,375 |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | Use 94 Blender skills to go from blockout to engine export | 9,877 |
-| [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | Generate navigation meshes for game NPC pathfinding and crowd avoidance | 8,995 |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Turn one concept image into pixel sprite frames exported for Godot, Aseprite, Tiled and LDtk | 8,674 |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | Turn a local coding agent into a game studio and publish to WeChat, Douyin and TikTok | 7,841 |
-| [colyseus/colyseus](https://github.com/colyseus/colyseus) | Run multiplayer game room servers for browser games on Node.js | 7,732 |
-| [dimforge/rapier](https://github.com/dimforge/rapier) | Run 2D and 3D physics in Rust, with support for web, Godot and Bevy | 6,579 |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) ·&nbsp;Featured | Run game dev in Claude Code with 49 agents and 75 workflow skills | 44,858 |
+| [htdt/godogen](https://github.com/htdt/godogen) ·&nbsp;Featured | Build games with Claude Code or Codex using engine skills and screenshot-based checks | 7,956 |
+| [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) ·&nbsp;Featured | Make web games from a one-line idea, with AI handling design, assets and code | 6,983 |
+| [godotengine/godot](https://github.com/godotengine/godot) | Build 2D and 3D games with an engine whose scenes and scripts are plain text | 123,068 |
+| [phaserjs/phaser](https://github.com/phaserjs/phaser) | Build 2D HTML5 games for desktop and mobile browsers with Canvas or WebGL | 41,211 |
+| [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) | Build 3D browser games with a full engine offering PBR materials and spatial audio | 26,848 |
+| [bobeff/open-source-games](https://github.com/bobeff/open-source-games) | Browse classic open-source games by genre, each linked to source code for studying game architecture | 19,225 |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Make games with an AI coding agent using skills for Godot, Unity, three.js and more | 18,851 |
+| [playcanvas/engine](https://github.com/playcanvas/engine) | Build 3D browser games and apps on a WebGL2 and WebGPU engine | 17,637 |
+| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | Let an AI assistant manage assets, scenes and scripts in the Unity Editor | 17,112 |
+| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | Add 244 code-driven pixel art effects to a game, plus a Claude Code skill to make your own | 14,395 |
+| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | Add rigid body physics and collision detection to games and VR apps | 13,789 |
+| [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Draw pixel art sprites, tiles and animations in a free editor on desktop or web | 11,618 |
+| [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | Mod almost any PC game you own with Claude Code, from recon to showcase video | 10,390 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Turn one concept image into pixel sprite frames exported for Godot, Aseprite, Tiled and LDtk | 10,254 |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | Use 94 Blender skills to go from blockout to engine export | 10,057 |
+| [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | Generate navigation meshes for game NPC pathfinding and crowd avoidance | 9,023 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | Turn a local coding agent into a game studio and publish to WeChat, Douyin and TikTok | 7,942 |
+| [colyseus/colyseus](https://github.com/colyseus/colyseus) | Run multiplayer game room servers for browser games on Node.js | 7,736 |
+| [dimforge/rapier](https://github.com/dimforge/rapier) | Run 2D and 3D physics in Rust, with support for web, Godot and Bevy | 6,607 |
 | [ConfettiFX/The-Forge](https://github.com/ConfettiFX/The-Forge) | Build a cross-platform graphics base for a custom engine across PC, consoles and mobile | 5,936 |
-| [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | Sculpt, paint and edit large terrains with vegetation LOD in Godot 4 | 5,614 |
-| [xikhar/papercraft](https://github.com/xikhar/papercraft) | Make games, web pages and animations in a handcrafted pop-up papercraft style with an agent skill | 5,332 |
-| [deepnight/ldtk](https://github.com/deepnight/ldtk) | Design 2D game levels and tile maps in a lightweight editor | 5,238 |
-| [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | Let AI agents build, run and test inside Unity, and expose any C# method as a tool | 4,900 |
-| [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) | Generate 2D game sprites and animation atlases with a Codex or Claude skill | 4,884 |
-| [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) | Build diggable, destructible voxel worlds and caves in Godot | 4,553 |
-| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Control the Godot editor from an AI client through an MCP server with 46 tools | 4,391 |
-| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | Build playable Three.js browser games with agent skills for gameplay, visuals, UI and QA | 4,044 |
-| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | Build pixel art scenes and animations with an agent skill, lit by a built-in WebGL2 engine | 3,770 |
-| [Hugo-Dz/spritefusion-pixel-snapper](https://github.com/Hugo-Dz/spritefusion-pixel-snapper) | Snap messy AI-generated pixel art to a clean grid and a reduced palette | 3,760 |
-| [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | Load, play and blend skeletal character animation in C++ games | 3,510 |
-| [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | Build 2.5D pixel-art games and scenes without WebGL, using model importers and React components | 3,213 |
-| [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | Automatically rig 3D models with skeletons and skin weights for any character shape | 2,930 |
-| [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | Make particle effects for games, such as explosions, spells and combat | 2,929 |
-| [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | Browse playable games, 3D worlds and web pages built with Claude Fable 5.2 | 2,745 |
+| [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | Sculpt, paint and edit large terrains with vegetation LOD in Godot 4 | 5,699 |
+| [xikhar/papercraft](https://github.com/xikhar/papercraft) | Make games, web pages and animations in a handcrafted pop-up papercraft style with an agent skill | 5,370 |
+| [deepnight/ldtk](https://github.com/deepnight/ldtk) | Design 2D game levels and tile maps in a lightweight editor | 5,241 |
+| [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | Let AI agents build, run and test inside Unity, and expose any C# method as a tool | 4,906 |
+| [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) | Generate 2D game sprites and animation atlases with a Codex or Claude skill | 4,898 |
+| [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) | Build diggable, destructible voxel worlds and caves in Godot | 4,570 |
+| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Control the Godot editor from an AI client through an MCP server with 46 tools | 4,410 |
+| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | Build playable Three.js browser games with agent skills for gameplay, visuals, UI and QA | 4,075 |
+| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | Build pixel art scenes and animations with an agent skill, lit by a built-in WebGL2 engine | 3,869 |
+| [Hugo-Dz/spritefusion-pixel-snapper](https://github.com/Hugo-Dz/spritefusion-pixel-snapper) | Snap messy AI-generated pixel art to a clean grid and a reduced palette | 3,766 |
+| [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) | Load, play and blend skeletal character animation in C++ games | 3,526 |
+| [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | Build 2.5D pixel-art games and scenes without WebGL, using model importers and React components | 3,255 |
+| [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | Automatically rig 3D models with skeletons and skin weights for any character shape | 2,968 |
+| [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | Make particle effects for games, such as explosions, spells and combat | 2,956 |
+| [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | Browse playable games, 3D worlds and web pages built with Claude Fable 5.2 | 2,750 |
 | [MaxLiu22/Motion2MixamoRig](https://github.com/MaxLiu22/Motion2MixamoRig) | Retarget human motion from video onto a Mixamo-rigged 3D character | 2,366 |
-| [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | Control Unreal Engine from Claude Code through Epic's official MCP tools | 2,269 |
-| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | Generate web games with sprites, textures and sound effects through agent skills | 2,266 |
-| [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A) | Turn game ideas into assets and engine code with a coding agent across UE5, Unity and Godot | 1,987 |
-| [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) | Make true-pixel 2D game character sprite sheets with an agent skill, no drawing needed | 1,912 |
-| [RSamaium/RPG-JS](https://github.com/RSamaium/RPG-JS) | Build an RPG or MMORPG in the browser with TypeScript | 1,748 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | Control Unreal Engine from Claude Code through Epic's official MCP tools | 2,278 |
+| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | Generate web games with sprites, textures and sound effects through agent skills | 2,271 |
+| [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) | Make true-pixel 2D game character sprite sheets with an agent skill, no drawing needed | 2,027 |
+| [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A) | Turn game ideas into assets and engine code with a coding agent across UE5, Unity and Godot | 1,994 |
+| [RSamaium/RPG-JS](https://github.com/RSamaium/RPG-JS) | Build an RPG or MMORPG in the browser with TypeScript | 1,749 |
 | [Auburn/FastNoise2](https://github.com/Auburn/FastNoise2) | Generate procedural noise from a node graph using SIMD | 1,714 |
 | [edbeeching/godot_rl_agents](https://github.com/edbeeching/godot_rl_agents) | Train Godot game enemies and NPCs with Python reinforcement learning | 1,662 |
-| [Inspiaaa/UnityHFSM](https://github.com/Inspiaaa/UnityHFSM) | Manage character and enemy states in Unity with a hierarchical state machine | 1,640 |
+| [Inspiaaa/UnityHFSM](https://github.com/Inspiaaa/UnityHFSM) | Manage character and enemy states in Unity with a hierarchical state machine | 1,639 |
 | [Ttanasart-pt/Pixel-Composer](https://github.com/Ttanasart-pt/Pixel-Composer) | Build pixel art animation and VFX with a node-based editor | 1,483 |
 | [azagaya/laigter](https://github.com/azagaya/laigter) | Generate normal maps from 2D sprites so flat-shaded lights can shade them | 1,457 |
-| [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | Start a small 2D/3D game from one sentence, swap in AI art and publish to the web | 1,343 |
+| [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | Start a small 2D/3D game from one sentence, swap in AI art and publish to the web | 1,354 |
 | [Siilwyn/awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) | Browse a curated list of pixel art tools, resources and references | 1,313 |
 | [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) | Find free low-poly GLB 3D models and themed kits for three.js and web games | 1,219 |
-| [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) | Let AI assistants control Unreal Engine through a native C++ plugin and MCP server | 1,168 |
-| [itchio/butler](https://github.com/itchio/butler) | Publish and update game builds on itch.io from the command line | 1,032 |
+| [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) | Let AI assistants control Unreal Engine through a native C++ plugin and MCP server | 1,183 |
+| [itchio/butler](https://github.com/itchio/butler) | Publish and update game builds on itch.io from the command line | 1,033 |
 | [jenissimo/unfake.js](https://github.com/jenissimo/unfake.js) | Fix AI-generated pixel art in the browser by snapping it to a true pixel grid | 1,026 |
-| [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) | Build games with any AI in Unreal, Unity, Godot, Roblox or Three.js, locally | 1,010 |
-| [with-pebbly/aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist) | Let your coding agent paint, animate and export pixel art inside an open Aseprite window | 926 |
-| [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) | Generate normal maps for sprites and animated sprite sheets so pixel art takes light | 920 |
-| [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | Let AI tools drive the Godot editor through an MCP server built in, no dependencies | 920 |
+| [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop) | Build games with any AI in Unreal, Unity, Godot, Roblox or Three.js, locally | 1,021 |
+| [with-pebbly/aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist) | Let your coding agent paint, animate and export pixel art inside an open Aseprite window | 929 |
+| [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) | Generate normal maps for sprites and animated sprite sheets so pixel art takes light | 923 |
+| [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | Let AI tools drive the Godot editor through an MCP server built in, no dependencies | 922 |
+| [kevinpbuckley/VibeUE](https://github.com/kevinpbuckley/VibeUE) | Vibe-code Unreal Engine 5.9+ terrain, foliage and animation work with an agent | 871 |
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS) | Run DragonBones 2D skeletal animation in JavaScript or TypeScript projects | 870 |
-| [kevinpbuckley/VibeUE](https://github.com/kevinpbuckley/VibeUE) | Vibe-code Unreal Engine 5.9+ terrain, foliage and animation work with an agent | 870 |
-| [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | Have an AI agent build a playable 3D action game that runs in the browser | 691 |
-| [KennethJAllen/proper-pixel-art](https://github.com/KennethJAllen/proper-pixel-art) | Clean up AI pixel art images, video or sprite uploads into true pixel art | 681 |
-| [gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) | Generate 8-direction character sprite sheets with 100+ actions from one text prompt | 677 |
-| [DarklightGames/io_scene_psk_psa](https://github.com/DarklightGames/io_scene_psk_psa) | Import and export Unreal PSK and PSA files in Blender | 664 |
-| [hatayama/unity-cli-loop](https://github.com/hatayama/unity-cli-loop) | Let an AI drive Unity from the Editor into Play Mode with screenshot checks | 624 |
-| [mankidev/codixel](https://github.com/mankidev/codixel) | Turn a reference image into pixel art, animate it and export a sprite sheet | 575 |
-| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | Control Godot 4 from an AI agent with 162 MCP tools for GDScript and C# game development | 572 |
-| [quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills) | Give AI coding agents 27 Unreal Engine C++ skills for gameplay, rendering and networking | 541 |
+| [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | Have an AI agent build a playable 3D action game that runs in the browser | 695 |
+| [KennethJAllen/proper-pixel-art](https://github.com/KennethJAllen/proper-pixel-art) | Clean up AI pixel art images, video or sprite uploads into true pixel art | 686 |
+| [gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) | Generate 8-direction character sprite sheets with 100+ actions from one text prompt | 678 |
+| [DarklightGames/io_scene_psk_psa](https://github.com/DarklightGames/io_scene_psk_psa) | Import and export Unreal PSK and PSA files in Blender | 665 |
+| [hatayama/unity-cli-loop](https://github.com/hatayama/unity-cli-loop) | Let an AI drive Unity from the Editor into Play Mode with screenshot checks | 626 |
+| [mankidev/codixel](https://github.com/mankidev/codixel) | Turn a reference image into pixel art, animate it and export a sprite sheet | 593 |
+| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | Control Godot 4 from an AI agent with 162 MCP tools for GDScript and C# game development | 579 |
+| [quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills) | Give AI coding agents 27 Unreal Engine C++ skills for gameplay, rendering and networking | 544 |
 | [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d) | Generate game-ready 3D assets with PBR textures from prompts or images on a local GPU | 536 |
-| [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) | Browse games built with GPT-6 Astra, with source code, demos and prompts | 511 |
+| [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) | Browse games built with GPT-6 Astra, with source code, demos and prompts | 512 |
 | [tomyud1/godot-mcp](https://github.com/tomyud1/godot-mcp) | Let an AI agent build and edit Godot games through an MCP server and editor plugin | 462 |
-| [Arminando/GameRig](https://github.com/Arminando/GameRig) | Auto-rig characters in Blender with game-engine-friendly rigs built on Rigify | 439 |
+| [Arminando/GameRig](https://github.com/Arminando/GameRig) | Auto-rig characters in Blender with game-engine-friendly rigs built on Rigify | 447 |
 | [tumourlove/monolith](https://github.com/tumourlove/monolith) | Let AI assistants edit Unreal Engine 5.7 and 5.8 Blueprints, materials and more via MCP | 404 |
 | [dylanebert/texel-splatting](https://github.com/dylanebert/texel-splatting) | Render 3D scenes as pixel art that stays stable when the camera rotates | 305 |
 | [SlayHorizon/godot-tiny-mmo](https://github.com/SlayHorizon/godot-tiny-mmo) | Start a cross-platform MMORPG in Godot 4 from an open-source framework | 304 |
 | [Justin-sky/experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill) | Give AI agents game-design guidance for core loops, balance, feel and playtest review | 251 |
-| [LucasJRamos/spritekiln](https://github.com/LucasJRamos/spritekiln) | Make 8-direction or side-view pixel-art animations from YAML 3D models for game engines | 239 |
+| [LucasJRamos/spritekiln](https://github.com/LucasJRamos/spritekiln) | Make 8-direction or side-view pixel-art animations from YAML 3D models for game engines | 242 |
 | [Gamezxz/pixel-art-studio](https://github.com/Gamezxz/pixel-art-studio) | Have Claude draw pixel art by script, check its own work, and snap images to a grid | 155 |
+| [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx) | Describe a Godot 4 game effect in plain words and compile it to a shader | 146 |
 | [wquguru/fable52-fps-repro](https://github.com/wquguru/fable52-fps-repro) | Reproduce a one-prompt 3D FPS game with demos, prompts and cost data | 143 |
-| [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx) | Describe a Godot 4 game effect in plain words and compile it to a shader | 139 |
 | [kevintngo/hollowcore](https://github.com/kevintngo/hollowcore) | Study a 90s Japanese sci-fi game built from one 106-word prompt with AI art and audio | 99 |
 | [kevintngo/last-lantern](https://github.com/kevintngo/last-lantern) | Study an AI-made browser game, with the full prompt included | 90 |
 | [lucemia/game-dna](https://github.com/lucemia/game-dna) | Hand your coding agent browser-game elements like hit-stop, screen shake and card systems | 67 |

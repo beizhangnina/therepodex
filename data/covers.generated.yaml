@@ -1227,17 +1227,17 @@ deepseek-ai/chat-demo:
         icon: brain
       - label: Web answer
         icon: globe
-dichenxiang/muse-video-prompt:
-  short_name: muse-video-prompt
+dichenxiang/video-prompt-director:
+  short_name: video-prompt-director
   diagram:
-    layout: pipeline
+    layout: io
     core: 1
     nodes:
-      - label: Short drama
+      - label: Your idea
+        icon: lightbulb
+      - label: Prompt guide
         icon: clapperboard
-      - label: Shot plan
-        icon: list-checks
-      - label: Video prompts
+      - label: Shot prompts
         icon: film
 dimforge/rapier:
   short_name: Rapier

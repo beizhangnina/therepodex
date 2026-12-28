@@ -104,7 +104,7 @@ debpalash/voicestudio: Clone or design voices, dub videos, dictate and make audi
 deeplethe/solid-glass: Give an AI app a tactile, material-style interface with a ready-made design system
 deepnight/ldtk: Design 2D game levels and tile maps in a lightweight editor
 deepseek-ai/chat-demo: Run a chat page that thinks and searches the web, no code or server needed
-dichenxiang/muse-video-prompt: Plan shots, action continuity and video prompts for AI short dramas
+dichenxiang/video-prompt-director: Turn an idea into video prompts, with shot breakdowns and per-shot revisions
 dimforge/rapier: Run 2D and 3D physics in Rust, with support for web, Godot and Bevy
 dimpurr/grok-bot-gateway: Route messages from outside channels into Grok Bot and choose where replies go
 dlr-rm/blenderproc: Script photorealistic image generation in Blender from a Python pipeline
