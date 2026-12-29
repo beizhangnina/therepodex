@@ -5,6 +5,7 @@ import { readdir, unlink, mkdir, copyFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
 import { DATA, readJSON, writeJSON, readYAML, githubToken, laDate, loadOverrides } from './lib/io.mjs';
+import { applyScanFlags } from '../lib/public-output.mjs';
 
 const KEEP_DAYS = 40;
 const STARS_DIR = join(DATA, 'stars');
@@ -119,6 +120,9 @@ export async function enrich({ token = githubToken(), today = laDate() } = {}) {
       rec = c ? { ...rec, ...c, id: c.full_name.toLowerCase(), url: c.html_url, stale: true } : { ...rec, stars: null, fetch_error: true };
     }
     if (hide.has(rec.id)) continue;
+    // Second-pass scan of GitHub author text already fetched (description, topics, homepage).
+    // README is not fetched or executed.
+    rec = applyScanFlags(rec);
     // a rename can collide with a repo already in the list: merge source notes
     if (byId.has(rec.id)) {
       const prev = byId.get(rec.id);

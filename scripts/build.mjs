@@ -11,6 +11,7 @@ import { CATEGORIES } from './lib/vault.mjs';
 import { frontMatter, render as renderMD, githubRepos, sourceLinks } from './lib/markdown.mjs';
 import { checkRedaction } from './check-redaction.mjs';
 import { compactDiagram, spriteSvg } from './lib/cover.mjs';
+import { applyScanFlags, holdBackReason, toPublicCatalog } from '../lib/public-output.mjs';
 
 const SITE = 'https://therepodex.com';
 const SRC = join(ROOT, 'site');
@@ -98,19 +99,23 @@ function assignCodes(live, existing) {
   return codes;
 }
 
-/** [line, source]: the first English line from override, generated, vault, GitHub description;
-    if none is English, the first line in any language. */
+/** [line, source]: the first English line from override, generated, vault.
+    GitHub / README text is never a public one-liner. If none is English, the first line in any language. */
 export function oneLiner(r, overrides, generated) {
   const ov = Object.fromEntries(Object.entries(overrides.one_liners || {}).map(([k, v]) => [k.toLowerCase(), v]));
-  const cands = [[ov[r.id], 'override'], [generated[r.id], 'generated'], [r.vault_one_liner, 'vault'], [r.description, 'github']]
+  const cands = [[ov[r.id], 'override'], [generated[r.id], 'generated'], [r.vault_one_liner, 'vault']]
     .filter(([t]) => t && String(t).trim());
-  return cands.find(([t]) => !hasCJK(t)) || cands[0] || [null, null];
+  const picked = cands.find(([t]) => !hasCJK(t)) || cands[0];
+  if (picked) return picked;
+  // Unrewritten GitHub text stays internal so the public hold-back can drop the entry.
+  if (r.description && String(r.description).trim()) return [null, 'github'];
+  return [null, null];
 }
 
-/** Chinese line for one_liner_zh: the archived generated line, else any Chinese candidate. */
+/** Chinese line for one_liner_zh: the archived generated line, else any Chinese candidate we wrote. */
 export function oneLinerZh(r, overrides, zhArchive) {
   const ov = Object.fromEntries(Object.entries(overrides.one_liners || {}).map(([k, v]) => [k.toLowerCase(), v]));
-  return [zhArchive[r.id], ov[r.id], r.vault_one_liner, r.description].find((t) => hasCJK(t)) || null;
+  return [zhArchive[r.id], ov[r.id], r.vault_one_liner].find((t) => hasCJK(t)) || null;
 }
 
 export async function build({ now = Date.now() } = {}) {
@@ -122,7 +127,8 @@ export async function build({ now = Date.now() } = {}) {
   const lowerKeys = (o) => Object.fromEntries(Object.entries(o || {}).map(([k, v]) => [k.toLowerCase(), v]));
   const extras = lowerKeys(await readYAML(join(DATA, 'index-extras.yaml'), {}));
   const covers = lowerKeys(await readYAML(join(DATA, 'covers.generated.yaml'), {}));
-  const live = all.filter((r) => r.row !== 'retired' && Number.isInteger(r.stars));
+  const scannedAll = all.map(applyScanFlags);
+  const live = scannedAll.filter((r) => r.row !== 'retired' && Number.isInteger(r.stars));
   const codes = assignCodes(live, (await readJSON(join(DATA, 'catalog-numbers.json'), {})) || {});
   await writeJSON(join(DATA, 'catalog-numbers.json'), Object.fromEntries(Object.entries(codes).sort()));
   // First day each repo appeared on the site (for whats_new). Kept across builds.
@@ -132,7 +138,7 @@ export async function build({ now = Date.now() } = {}) {
   await writeJSON(join(DATA, 'first-seen.json'), Object.fromEntries(Object.entries(firstSeen).sort()));
   const hasGrowth = live.some((r) => r.star_delta_30d !== null && r.star_delta_30d !== undefined);
 
-  const repos = live.map((r) => {
+  const assembled = live.map((r) => {
     const [line, src] = oneLiner(r, overrides, generated);
     const zh = oneLinerZh(r, overrides, zhArchive);
     const age = r.created_at ? Math.max((now - Date.parse(r.created_at)) / DAY, 30) : 3650;
@@ -143,6 +149,16 @@ export async function build({ now = Date.now() } = {}) {
     const diagram = ex.diagram || gen.diagram || null;
     return { r, line, src, zh, en: line && !hasCJK(line) ? line : null, code: codes[r.id], growth, trend: growth ?? Math.round((r.stars / age) * 30),
       type: 'repo', short, tagline, diagram, dg: compactDiagram(diagram, r.category, short) };
+  });
+  const heldBack = [];
+  const repos = assembled.filter((x) => {
+    const probe = {
+      ...x.r, id: x.r.full_name || x.r.id, one_liner: x.line, one_liner_en: x.en, one_liner_source: x.src,
+      description_github: x.r.description,
+    };
+    const reason = holdBackReason(applyScanFlags(probe));
+    if (reason) { heldBack.push({ id: probe.id, reason }); return false; }
+    return true;
   });
 
   // ---- browser data (compact) ----
@@ -416,8 +432,9 @@ export async function build({ now = Date.now() } = {}) {
       stars: r.stars, star_delta_30d: r.star_delta_30d ?? null, forks: r.forks, language: r.language, license: r.license,
       created_at: r.created_at, pushed_at: r.pushed_at, archived: r.archived, topics: r.topics, homepage: r.homepage,
       row: r.row, added_at: firstSeen[r.id], source_post: r.source_post || null, description_github: r.description,
+      flagged: r.flagged === true, flag_reason: r.flag_reason || null,
       // v2 (optional for readers; a missing type means repo)
-      type, short_name: short, tagline: tagline || en || line, author: r.owner, source_url: r.source_post || null,
+      type, short_name: short, tagline: tagline || en || line || null, author: r.owner, source_url: r.source_post || null,
       metric: { label: 'stars', value: r.stars }, diagram: diagram && compactDiagram(diagram, r.category, short).l !== 'single' ? diagram : null,
     })),
     playbooks: playbooks.map(({ path, order, ...p }) => p),
@@ -426,7 +443,9 @@ export async function build({ now = Date.now() } = {}) {
       steps: u.steps.map((st) => ({ name: st.name, repos: st.repos.map(({ x, why }) => ({ id: x.r.full_name, why })) })),
     })),
   };
-  await writeFile(join(DIST, 'repos.json'), JSON.stringify(json) + '\n');
+  // Public repos.json: allowlist pick + hold-back. Internal generated data keeps every field.
+  const published = toPublicCatalog(json);
+  await writeFile(join(DIST, 'repos.json'), JSON.stringify(published.catalog) + '\n');
 
   // ---- llms.txt (short: featured, rising, hot) + llms-full.txt (everything) ----
   const fmt = new Intl.NumberFormat('en-US');
@@ -529,7 +548,7 @@ export async function build({ now = Date.now() } = {}) {
   ];
   await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([u, d]) => `  <url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 
-  return { live: repos.length, ...counts, hasGrowth, one_liner_sources: repos.reduce((m, x) => ((m[x.src] = (m[x.src] || 0) + 1), m), {}) };
+  return { live: repos.length, ...counts, hasGrowth, held_back: heldBack, one_liner_sources: repos.reduce((m, x) => ((m[x.src] = (m[x.src] || 0) + 1), m), {}) };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

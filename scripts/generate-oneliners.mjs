@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import yaml from 'js-yaml';
 import { DATA, readJSON, readYAML, loadOverrides } from './lib/io.mjs';
 import { parseVault } from './parse-vault.mjs';
+import { applyScanFlags } from '../lib/public-output.mjs';
 
 const OUT = join(DATA, 'one_liners.generated.yaml');
 const ZH = join(DATA, 'one_liners_zh.yaml');
@@ -55,7 +56,7 @@ function parseReply(text) {
 const clean = (s) => String(s || '').replace(/\s+/g, ' ').replace(/[。.]\s*$/, '').trim();
 
 async function main() {
-  const repos = (await readJSON(join(DATA, 'repos.generated.json'), [])).filter((r) => r.row !== 'retired');
+  const repos = (await readJSON(join(DATA, 'repos.generated.json'), [])).map(applyScanFlags).filter((r) => r.row !== 'retired');
   const overrides = await loadOverrides();
   const overrideIds = new Set(Object.keys(overrides.one_liners || {}).map((s) => s.toLowerCase()));
   const existing = FORCE ? {} : (await readYAML(OUT, {})) || {};
