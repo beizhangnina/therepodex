@@ -40,6 +40,29 @@ done
 N_NEW=$(wc -l <<<"$NEW" | tr -d ' ')
 log "reviewing $N_NEW new lines in $FILE"
 
+# Deterministic scan of GitHub author text (description, topics, homepage). README is not fetched.
+# Hits are logged; catalog publish hold-back is applied later by enrich + the public allowlist.
+while IFS= read -r u; do
+  [ -z "$u" ] && continue
+  id=${u#https://github.com/}
+  payload=$(gh api "repos/$id" --jq '{description:.description,topics:.topics,homepage:.homepage}' 2>/dev/null || echo '{}')
+  reason=$(printf '%s' "$payload" | node --input-type=module -e '
+    import { scanRepoAuthorText } from "./lib/public-output.mjs";
+    let s = "";
+    process.stdin.on("data", (d) => { s += d; });
+    process.stdin.on("end", () => {
+      let j = {};
+      try { j = JSON.parse(s || "{}"); } catch {}
+      const reasons = scanRepoAuthorText({ description: j.description, topics: j.topics || [], homepage: j.homepage });
+      if (reasons.length) process.stdout.write(reasons.join(","));
+    });
+  ')
+  if [ -n "$reason" ]; then
+    log "flagged candidate $id: $reason"
+    radar_log "review scan flagged $id: $reason"
+  fi
+done <<<"$NEW"
+
 LISTED=$(curl -fsS https://therepodex.com/repos.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).repos.map(r=>r.id.toLowerCase()).join(" ")))')
 sed -i '' -E 's/^review: *.*/review: pending-claude-code/' "$FILE"
 

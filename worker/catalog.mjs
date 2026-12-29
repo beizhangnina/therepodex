@@ -1,4 +1,6 @@
 // Pure query functions over repos.json. Shared by the Worker (/mcp, /api/search) and tests.
+import { pickPublic, publicEntry, toPublicCatalog } from '../lib/public-output.mjs';
+
 export const CATEGORIES = ['GTM', 'Design', 'Build', 'Video', 'Game'];
 const ROW_RANK = { featured: 0, rising: 1, hot: 2, catalog: 3 };
 
@@ -19,12 +21,14 @@ function canonType(t) {
 const typeOf = (r) => r.type || 'repo';
 const clampLimit = (n, d = 10) => Math.min(Math.max(Number.isInteger(n) ? n : Number(n) || d, 1), 50);
 
-/** The shape agents get back: small, link-first. */
+const publicRepos = (catalog) => toPublicCatalog(catalog).catalog.repos;
+
+/** The shape agents get back: small, link-first, always through the public allowlist. */
 export function brief(r) {
-  return {
+  return pickPublic({
     id: r.id, url: r.url, category: r.category, type: typeOf(r), row: r.row, one_liner: r.one_liner,
     stars: r.stars, star_delta_30d: r.star_delta_30d, language: r.language,
-  };
+  });
 }
 
 const tokens = (s) => String(s || '').toLowerCase().split(/[\s,/]+/).filter(Boolean);
@@ -34,9 +38,9 @@ function score(r, terms) {
   const id = r.id.toLowerCase();
   const fields = {
     name: [name, 8], id: [id, 6], owner: [r.owner.toLowerCase(), 3],
-    one_liner: [(r.one_liner || '').toLowerCase(), 4], desc: [(r.description_github || '').toLowerCase(), 2],
+    one_liner: [(r.one_liner || '').toLowerCase(), 4],
     zh: [(r.one_liner_zh || '').toLowerCase(), 2],
-    tags: [[...(r.tags || []), ...(r.topics || [])].join(' ').toLowerCase(), 3],
+    tags: [(r.tags || []).join(' ').toLowerCase(), 3],
     lang: [(r.language || '').toLowerCase(), 1], cat: [r.category.toLowerCase(), 1],
   };
   let total = 0;
@@ -60,7 +64,7 @@ export function searchRepos(catalog, query, { category, type, limit } = {}) {
   const cat = canonCategory(category), ty = canonType(type);
   const terms = tokens(query);
   if (!terms.length) throw new Error('query is empty');
-  const hits = catalog.repos
+  const hits = publicRepos(catalog)
     .filter((r) => (!cat || r.category === cat) && (!ty || typeOf(r) === ty))
     .map((r) => ({ r, s: score(r, terms) }))
     .filter((x) => x.s !== 0)
@@ -73,7 +77,7 @@ export function searchRepos(catalog, query, { category, type, limit } = {}) {
 export function topInCategory(catalog, category, { sort = 'featured', type, limit } = {}) {
   const cat = canonCategory(category), ty = canonType(type);
   if (!cat) throw new Error('category is required');
-  const list = catalog.repos.filter((r) => r.category === cat && (!ty || typeOf(r) === ty));
+  const list = publicRepos(catalog).filter((r) => r.category === cat && (!ty || typeOf(r) === ty));
   const growth = (r) => (r.star_delta_30d ?? -Infinity);
   const sorters = {
     featured: (a, b) => ROW_RANK[a.row] - ROW_RANK[b.row] || b.stars - a.stars,
@@ -87,16 +91,16 @@ export function topInCategory(catalog, category, { sort = 'featured', type, limi
 export function getRepo(catalog, id) {
   const key = String(id || '').trim().replace(/^https?:\/\/(www\.)?github\.com\//i, '').split(/[?#]/)[0]
     .split('/').slice(0, 2).join('/').replace(/\.git$/, '').toLowerCase();
-  const r = catalog.repos.find((x) => x.id.toLowerCase() === key);
+  const r = publicRepos(catalog).find((x) => x.id.toLowerCase() === key);
   if (!r) return { found: false, id: key, note: 'Not in TheRepodex. It may be unlisted, archived or stale.' };
-  return { found: true, repo: r };
+  return { found: true, repo: publicEntry(r) || r };
 }
 
 export function whatsNew(catalog, { days = 14, category, type, limit } = {}) {
   const cat = canonCategory(category), ty = canonType(type);
   const d = Math.min(Math.max(Number(days) || 14, 1), 90);
   const since = Date.now() - d * 86400000;
-  const list = catalog.repos
+  const list = publicRepos(catalog)
     .filter((r) => (!cat || r.category === cat) && (!ty || typeOf(r) === ty) && r.added_at && Date.parse(r.added_at) >= since)
     .sort((a, b) => Date.parse(b.added_at) - Date.parse(a.added_at) || b.stars - a.stars);
   return { days: d, category: cat || null, ...(ty ? { type: ty } : {}), total: list.length, results: list.slice(0, clampLimit(limit, 20)).map((r) => ({ ...brief(r), added_at: r.added_at })), catalog_updated: catalog.generated_at };
@@ -112,7 +116,7 @@ export function getUseCase(catalog, slug) {
   const list = catalog.use_cases || [];
   const u = list.find((x) => x.slug === key);
   if (!u) return { found: false, slug: key, note: `No such use case. Available: ${list.map((x) => x.slug).join(', ')}` };
-  const byId = new Map(catalog.repos.map((r) => [r.id.toLowerCase(), r]));
+  const byId = new Map(publicRepos(catalog).map((r) => [r.id.toLowerCase(), r]));
   return {
     found: true, slug: u.slug, title: u.title, intro: u.intro, url: u.url,
     steps: u.steps.map((s, i) => ({ step: i + 1, name: s.name, repos: s.repos.map((e) => [byId.get(e.id.toLowerCase()), e.why]).filter(([r]) => r).map(([r, why]) => ({ ...brief(r), why })) })),

@@ -5,19 +5,20 @@ import { join } from 'node:path';
 import { build, oneLiner, oneLinerZh } from '../scripts/build.mjs';
 import { ROOT, readJSON } from '../scripts/lib/io.mjs';
 
-test('one-liner priority: override, generated, vault, GitHub description', () => {
+test('one-liner priority: override, generated, vault; GitHub description is never a public line', () => {
   const r = { id: 'a/b', vault_one_liner: 'vault', description: 'gh' };
   assert.deepEqual(oneLiner(r, { one_liners: { 'A/B': 'mine' } }, { 'a/b': 'gen' }), ['mine', 'override']);
   assert.deepEqual(oneLiner(r, {}, { 'a/b': 'gen' }), ['gen', 'generated']);
   assert.deepEqual(oneLiner(r, {}, {}), ['vault', 'vault']);
-  assert.deepEqual(oneLiner({ id: 'a/b', description: 'gh' }, {}, {}), ['gh', 'github']);
+  assert.deepEqual(oneLiner({ id: 'a/b', description: 'gh' }, {}, {}), [null, 'github']);
 });
 
 test('one-liner: the first English line wins over a Chinese one; Chinese only when nothing else exists', () => {
-  assert.deepEqual(oneLiner({ id: 'a/b', vault_one_liner: '中文', description: 'gh' }, {}, {}), ['gh', 'github']);
+  assert.deepEqual(oneLiner({ id: 'a/b', vault_one_liner: '中文', description: 'gh' }, {}, {}), ['中文', 'vault']);
   assert.deepEqual(oneLiner({ id: 'a/b', description: 'gh' }, { one_liners: { 'a/b': '中文' } }, { 'a/b': 'gen' }), ['gen', 'generated']);
-  assert.deepEqual(oneLiner({ id: 'a/b', description: '只有中文' }, {}, {}), ['只有中文', 'github']);
+  assert.deepEqual(oneLiner({ id: 'a/b', description: '只有中文' }, {}, {}), [null, 'github']);
   assert.equal(oneLinerZh({ id: 'a/b', description: 'gh' }, {}, { 'a/b': '中文' }), '中文');
+  assert.equal(oneLinerZh({ id: 'a/b', description: '只有中文' }, {}, {}), null);
 });
 
 test('build: retired repos are nowhere; repos.json has the required fields; pages exist', async () => {
@@ -76,9 +77,11 @@ test('v2 build: repos.json keeps every v1 field, adds type; category pages have 
   const json = JSON.parse(await readFile(join(ROOT, 'dist/repos.json'), 'utf8'));
   assert.equal(json.version, 2);
   for (const k of ['version', 'generated_at', 'site', 'categories', 'counts', 'repos', 'playbooks', 'use_cases']) assert.ok(k in json, k);
-  const v1 = ['id', 'name', 'owner', 'url', 'category', 'catalog_no', 'tags', 'one_liner', 'one_liner_en', 'one_liner_zh', 'one_liner_source', 'stars', 'star_delta_30d', 'forks', 'language', 'license', 'created_at', 'pushed_at', 'archived', 'topics', 'homepage', 'row', 'added_at', 'source_post', 'description_github'];
+  const publicFields = ['id', 'name', 'owner', 'url', 'category', 'catalog_no', 'tags', 'one_liner', 'one_liner_en', 'one_liner_zh', 'stars', 'star_delta_30d', 'forks', 'language', 'license', 'created_at', 'pushed_at', 'archived', 'row', 'added_at', 'source_post'];
+  const neverPublic = ['description_github', 'topics', 'homepage', 'one_liner_source', 'flagged', 'flag_reason'];
   for (const r of json.repos) {
-    for (const k of v1) assert.ok(k in r, `${r.id} ${k}`);
+    for (const k of publicFields) assert.ok(k in r, `${r.id} ${k}`);
+    for (const k of neverPublic) assert.equal(k in r, false, `${r.id} ${k}`);
     assert.ok(['repo', 'skill', 'guide'].includes(r.type), r.id);
     assert.ok(r.short_name, r.id);
   }

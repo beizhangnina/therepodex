@@ -1,6 +1,7 @@
 // TheRepodex edge: static site from ./dist, plus /api/search, the remote MCP server at /mcp,
 // and /install. No auth, no storage. Rate limited per IP on the dynamic routes.
 import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, listPlaybooks, findPlaybook, CATEGORIES, TYPES } from './catalog.mjs';
+import { sanitizePublicPayload, toPublicCatalog } from '../lib/public-output.mjs';
 
 const SITE_URL = 'https://therepodex.com';
 const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
@@ -30,7 +31,7 @@ const TOOLS = [
   {
     name: 'get_repo',
     title: 'Get one repo',
-    description: 'Full TheRepodex record for one repo by "owner/repo" (or a GitHub URL): category, one-liner, stars, growth, language, license, topics, last push.',
+    description: 'Full TheRepodex record for one repo by "owner/repo" (or a GitHub URL): category, one-liner, stars, growth, language, license, last push.',
     inputSchema: { type: 'object', properties: { id: { type: 'string', description: 'owner/repo or https://github.com/owner/repo' } }, required: ['id'] },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
@@ -76,7 +77,7 @@ let catalogAt = 0;
 async function catalog(env, origin) {
   if (!catalogPromise || Date.now() - catalogAt > 10 * 60 * 1000) {
     catalogAt = Date.now();
-    catalogPromise = env.ASSETS.fetch(new Request(origin + '/repos.json')).then((r) => r.json()).catch((e) => { catalogPromise = null; throw e; });
+    catalogPromise = env.ASSETS.fetch(new Request(origin + '/repos.json')).then((r) => r.json()).then((j) => toPublicCatalog(j).catalog).catch((e) => { catalogPromise = null; throw e; });
   }
   return catalogPromise;
 }
@@ -141,7 +142,7 @@ async function handleRpc(msg, env, origin) {
     case 'tools/call': {
       try {
         const cat = await catalog(env, origin);
-        const out = await runTool(cat, params.name, params.arguments || {}, env, origin);
+        const out = sanitizePublicPayload(await runTool(cat, params.name, params.arguments || {}, env, origin));
         return reply({ content: [{ type: 'text', text: JSON.stringify(out, null, 1) }], structuredContent: out, isError: false });
       } catch (e) {
         if (e.rpc) return fail(e.rpc, e.message);
@@ -184,7 +185,7 @@ async function apiSearch(request, env, origin) {
   const limit = Number(u.searchParams.get('limit')) || 20;
   try {
     const type = u.searchParams.get('type') || undefined;
-    const out = q ? searchRepos(cat, q, { category, type, limit }) : topInCategory(cat, category || 'Build', { sort: u.searchParams.get('sort') || 'featured', type, limit });
+    const out = sanitizePublicPayload(q ? searchRepos(cat, q, { category, type, limit }) : topInCategory(cat, category || 'Build', { sort: u.searchParams.get('sort') || 'featured', type, limit }));
     return json(out, 200, { 'Cache-Control': 'public, max-age=300' });
   } catch (e) {
     return json({ error: e.message }, 400);
