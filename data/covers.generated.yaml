@@ -11,6 +11,44 @@
         icon: wand-sparkles
       - label: Game sprites
         icon: gamepad-2
+0xcodez/astra-3d-studio:
+  short_name: Astra 3D Studio
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Scene brief
+        icon: file-text
+      - label: Astra 3D
+        icon: box
+      - label: 3D render
+        icon: image
+0xcodez/highwater:
+  short_name: Highwater
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Highwater
+        icon: gamepad-2
+      - label: 69 places
+        icon: map
+      - label: Horse travel
+        icon: route
+      - label: Companions
+        icon: users
+4ian/gdevelop:
+  short_name: GDevelop
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Game idea
+        icon: lightbulb
+      - label: GDevelop
+        icon: blocks
+      - label: 2D / 3D game
+        icon: gamepad-2
 7t1-studio/so-me-studio-grok-plugin:
   short_name: so-me-studio
   diagram:
@@ -167,6 +205,18 @@ affitor/open-affiliate:
         icon: database
       - label: Program info
         icon: link
+aframevr/aframe:
+  short_name: A-Frame
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Web code
+        icon: code
+      - label: A-Frame
+        icon: box
+      - label: VR in browser
+        icon: glasses
 agricidaniel/claude-ads:
   short_name: claude-ads
   diagram:
@@ -347,6 +397,44 @@ amanaiproduct/personal-os:
         icon: bot
       - label: Task plan
         icon: calendar-check
+amir-bk/fangengine:
+  short_name: FangEngine
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: FangEngine
+        icon: box
+      - label: Endless world
+        icon: globe
+      - label: Software draw
+        icon: cpu
+      - label: Vulkan
+        icon: layers
+amirmushichge/anime-game-builder:
+  short_name: anime-game-builder
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: Art direction
+        icon: palette
+      - label: Build town
+        icon: building-2
+      - label: Playtest
+        icon: gamepad-2
+amirmushichge/blender-cinematic-loops:
+  short_name: blender-cinematic-loops
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Blender scene
+        icon: box
+      - label: Camera moves
+        icon: video
+      - label: Seamless loop
+        icon: repeat
 andrewyng/openworker:
   short_name: openworker
   diagram:
@@ -435,6 +523,18 @@ anthropics/knowledge-work-plugins:
         icon: puzzle
       - label: Task help
         icon: briefcase
+anthropics/original_performance_takehome:
+  short_name: Performance Takehome
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: Take the test
+        icon: file-code
+      - label: Optimize code
+        icon: wrench
+      - label: Faster run
+        icon: gauge
 anthropics/skills:
   short_name: Anthropic Skills
   diagram:
@@ -571,6 +671,18 @@ artemnovitckii/claude-animation-skills:
         icon: sparkles
       - label: Animation
         icon: clapperboard
+arthurbrussee/brush:
+  short_name: Brush
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Photos / video
+        icon: camera
+      - label: Brush
+        icon: brush
+      - label: 3D splats
+        icon: box
 ath-maas/pixelle-video:
   short_name: Pixelle-Video
   diagram:
@@ -607,6 +719,42 @@ auburn/fastnoise2:
         icon: cpu
       - label: Noise map
         icon: image
+aureliengmz/clearwater:
+  short_name: Clearwater
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: One HTML file
+        icon: file-code
+      - label: Clearwater
+        icon: droplet
+      - label: Live water
+        icon: waves
+avenoxai/subway-game:
+  short_name: subway-game
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: First lap
+        icon: timer
+      - label: Replay rail
+        icon: history
+      - label: Second lap
+        icon: flag
+avias8/rpui:
+  short_name: rpui
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Rattle code
+        icon: file-code
+      - label: rpui
+        icon: layout-template
+      - label: Native UI
+        icon: app-window
 awesomeguy2323/future-city-walk:
   short_name: future-city-walk
   diagram:
@@ -643,6 +791,20 @@ azagaya/laigter:
         icon: layers
       - label: Normal map
         icon: box
+azakhary/humanoit:
+  short_name: Humanoit
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Humanoit
+        icon: person-standing
+      - label: Sculpting
+        icon: pen-tool
+      - label: Hair + clothes
+        icon: shirt
+      - label: Animation
+        icon: film
 babylonjs/babylon.js:
   short_name: Babylon.js
   diagram:
@@ -717,6 +879,20 @@ beizhangnina/therepodex:
         icon: plug
       - label: Picked repos
         icon: layers
+benjamingibert/dirty-hands-gtm:
+  short_name: dirty-hands-gtm
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: GTM systems
+        icon: workflow
+      - label: Call analysis
+        icon: phone-call
+      - label: Research
+        icon: bot
+      - label: SEO pipeline
+        icon: search
 benjitaylor/skills:
   short_name: benjitaylor skills
   diagram:
@@ -783,6 +959,30 @@ blotato/contentskills:
         icon: clapperboard
       - label: Social post
         icon: megaphone
+bndrwe/andrewframes:
+  short_name: andrewframes
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Text file
+        icon: file-text
+      - label: andrewframes
+        icon: terminal
+      - label: Motion video
+        icon: clapperboard
+bndrwe/bob:
+  short_name: bob
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Agent script
+        icon: file-code
+      - label: bob
+        icon: box
+      - label: 3D render
+        icon: image
 bpy-dev/blender-mcp:
   short_name: blender-mcp
   diagram:
@@ -807,6 +1007,18 @@ breakthrough/pyscenedetect:
         icon: scan-search
       - label: Scene cuts
         icon: scissors
+brunosimon/folio-2025:
+  short_name: folio-2025
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Driving input
+        icon: gamepad-2
+      - label: folio-2025
+        icon: car
+      - label: 3D world
+        icon: globe
 cathrynlavery/diagram-design:
   short_name: diagram-design
   diagram:
@@ -831,6 +1043,46 @@ cayden970207/nb3-pixel-craft:
         icon: wand-sparkles
       - label: Sprite sheet
         icon: grid-3x3
+cayden970207/nb3-pixel-scene-craft:
+  short_name: Pixel Scene Craft
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Greybox
+        icon: box
+      - label: Scene Craft
+        icon: wand-sparkles
+      - label: Pixel scene
+        icon: grid-3x3
+cayden970207/pixel-barista:
+  short_name: Pixel Barista
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Pixel Barista
+        icon: coffee
+      - label: Characters
+        icon: users
+      - label: Scenes
+        icon: map
+      - label: Water layers
+        icon: waves
+cayden970207/pixel-water-and-25d-layers:
+  short_name: Pixel Water
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Pixel Water
+        icon: waves
+      - label: Water shaders
+        icon: droplets
+      - label: Walk areas
+        icon: footprints
+      - label: 2.5D depth
+        icon: layers
 chainepic/gsc-bing-yandex-dashboard:
   short_name: GSC Bing Yandex
   diagram:
@@ -1227,6 +1479,46 @@ deepseek-ai/chat-demo:
         icon: brain
       - label: Web answer
         icon: globe
+defold/defold:
+  short_name: Defold
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Game code
+        icon: file-code
+      - label: Defold
+        icon: gamepad-2
+      - label: Cross-platform
+        icon: monitor-smartphone
+dgreenheck/tidewater:
+  short_name: Tidewater
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Tidewater
+        icon: house
+      - label: Ocean
+        icon: waves
+      - label: Clouds
+        icon: cloud
+      - label: Sky
+        icon: sun
+dialogic-godot/dialogic:
+  short_name: Dialogic
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Dialogic
+        icon: message-square
+      - label: Dialogue
+        icon: messages-square
+      - label: Story choices
+        icon: git-branch
+      - label: Characters
+        icon: users
 dichenxiang/video-prompt-director:
   short_name: video-prompt-director
   diagram:
@@ -1673,6 +1965,32 @@ flaqai/backlink_skills:
         icon: filter
       - label: 743 directories
         icon: database
+flowith-ai/awesome-gpt-6.3-astra:
+  short_name: awesome-gpt-6.3-astra
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Astra list
+        icon: sparkles
+      - label: Works
+        icon: clapperboard
+      - label: How-to notes
+        icon: book-open
+      - label: Search skill
+        icon: search
+flowith-ai/openshanshui:
+  short_name: OpenShanshui
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Ink paintings
+        icon: brush
+      - label: OpenShanshui
+        icon: mountain
+      - label: 3D landscape
+        icon: film
 fogleman/sdf:
   short_name: sdf
   diagram:
@@ -1732,6 +2050,18 @@ freemocap/freemocap:
       - label: FreeMoCap
         icon: scan-search
       - label: Motion data
+        icon: person-standing
+friedrich-m/unimate:
+  short_name: UniMate
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Text prompt
+        icon: message-square
+      - label: UniMate
+        icon: bone
+      - label: 3D animation
         icon: person-standing
 function1st/phonezero:
   short_name: PhoneZero
@@ -1903,6 +2233,18 @@ gkjohnson/three-gpu-pathtracer:
         icon: sparkles
       - label: Rendered image
         icon: image
+gkjohnson/three-mesh-bvh:
+  short_name: three-mesh-bvh
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: three.js mesh
+        icon: box
+      - label: three-mesh-bvh
+        icon: network
+      - label: Fast raycasts
+        icon: crosshair
 glips/figma-context-mcp:
   short_name: Figma-Context-MCP
   diagram:
@@ -1915,6 +2257,96 @@ glips/figma-context-mcp:
         icon: plug
       - label: Coding agent
         icon: bot
+godotengine/godot-demo-projects:
+  short_name: Godot Demo Projects
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Godot demos
+        icon: folder-open
+      - label: 2D gameplay
+        icon: gamepad-2
+      - label: 3D gameplay
+        icon: box
+      - label: Rendering
+        icon: image
+gokayfem/first-song:
+  short_name: First Song
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: GLSL shaders
+        icon: file-code
+      - label: First Song
+        icon: waves
+      - label: 30s film
+        icon: film
+gokayfem/glsl-studies:
+  short_name: glsl-studies
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: glsl-studies
+        icon: shapes
+      - label: 1,000 studies
+        icon: layers
+      - label: Shader source
+        icon: code
+      - label: Previews
+        icon: image
+gokayfem/hanamori:
+  short_name: Hanamori
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Hanamori
+        icon: gamepad-2
+      - label: Six stages
+        icon: layers
+      - label: Shader styles
+        icon: palette
+      - label: Touch controls
+        icon: pointer
+gokayfem/shader-skills:
+  short_name: Shader Skills
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: Shader Skills
+        icon: sparkles
+      - label: GLSL shader
+        icon: file-code
+gokayfem/silverscreen:
+  short_name: Silverscreen
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Shader code
+        icon: code
+      - label: Silverscreen
+        icon: clapperboard
+      - label: Landscape film
+        icon: mountain
+gokayfem/winter-mail:
+  short_name: winter-mail
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: GLSL file
+        icon: file-code
+      - label: winter-mail
+        icon: train-front
+      - label: Alpine film
+        icon: film
 google-labs-code/design.md:
   short_name: design.md
   diagram:
@@ -2003,6 +2435,18 @@ greensock/gsap-skills:
         icon: puzzle
       - label: Timelines
         icon: clapperboard
+gtm-strategist/gtm-strategist-skills:
+  short_name: GTM Strategist
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Strategy
+        icon: map
+      - label: 12 AI skills
+        icon: sparkles
+      - label: Sales engine
+        icon: trending-up
 guanyixuan/pyjianyingdraft:
   short_name: pyJianYingDraft
   diagram:
@@ -2101,6 +2545,20 @@ herdrdev/herdr:
         icon: server
       - label: Running tasks
         icon: terminal
+heroiclabs/nakama:
+  short_name: Nakama
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Nakama
+        icon: server
+      - label: Matchmaking
+        icon: users
+      - label: Leaderboards
+        icon: trophy
+      - label: Chat
+        icon: message-circle
 hesreallyhim/awesome-claude-code:
   short_name: awesome-claude-code
   diagram:
@@ -2151,6 +2609,18 @@ higgsfield-ai/skills:
         icon: sparkles
       - label: Web game
         icon: gamepad-2
+hiring-lab/job_postings_tracker:
+  short_name: Job Postings
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Indeed jobs
+        icon: briefcase
+      - label: Job tracker
+        icon: database
+      - label: Trend since 2020
+        icon: chart-line
 hkchengrex/mmaudio:
   short_name: MMAudio
   diagram:
@@ -2199,6 +2669,18 @@ htdt/godogen:
         icon: gamepad-2
       - label: Screenshot check
         icon: scan-search
+huangserva/manhattan-free-roam:
+  short_name: Manhattan Roam
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Street map
+        icon: map
+      - label: Manhattan Roam
+        icon: gamepad-2
+      - label: Browser game
+        icon: globe
 hugo-dz/spritefusion-pixel-snapper:
   short_name: Pixel Snapper
   diagram:
@@ -2223,6 +2705,18 @@ hugo-dz/spritefusion-sprite-normals:
         icon: layers
       - label: Lit pixel art
         icon: sun
+hungryproton/scatter:
+  short_name: Scatter
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Props + scenes
+        icon: box
+      - label: Scatter
+        icon: shuffle
+      - label: Filled area
+        icon: trees
 hydra-synth/hydra:
   short_name: Hydra
   diagram:
@@ -2311,6 +2805,18 @@ imraywang/ray-sticker-shop:
         icon: wand-sparkles
       - label: WeChat stickers
         icon: smile
+indywh/music-box-tracker:
+  short_name: music-box-tracker
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Notes
+        icon: music
+      - label: 4-track editor
+        icon: sliders-horizontal
+      - label: MOD file
+        icon: file-music
 infisical/infisical:
   short_name: Infisical
   diagram:
@@ -2449,6 +2955,20 @@ jaredtrichard/grok-factory:
         icon: search
       - label: General tasks
         icon: users
+jayspiffy/gameassetstudio:
+  short_name: GameAssetStudio
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Asset Studio
+        icon: wand-sparkles
+      - label: Sprites
+        icon: image
+      - label: Animations
+        icon: film
+      - label: Game audio
+        icon: music
 jcodesmore/ai-website-cloner-template:
   short_name: Website Cloner
   diagram:
@@ -2623,6 +3143,18 @@ jonobr1/two.js:
         icon: pen-tool
       - label: Any renderer
         icon: layers
+joshesye/xingzhe-kling-45-animation-master:
+  short_name: Xingzhe Kling
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Story image
+        icon: image
+      - label: Director skill
+        icon: clapperboard
+      - label: Anime short
+        icon: film
 jrouwe/joltphysics:
   short_name: JoltPhysics
   diagram:
@@ -2635,6 +3167,18 @@ jrouwe/joltphysics:
         icon: cpu
       - label: Collisions
         icon: gamepad-2
+jsbsim-team/jsbsim:
+  short_name: JSBSim
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Aircraft model
+        icon: plane
+      - label: JSBSim
+        icon: cpu
+      - label: Flight motion
+        icon: route
 jub0t/concat:
   short_name: Concat
   diagram:
@@ -2709,6 +3253,30 @@ kajisho5/ffmpeg-skill:
         icon: film
       - label: Captioned cut
         icon: captions
+karlraf/gtm-starter-kit:
+  short_name: gtm-starter-kit
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your context
+        icon: file-text
+      - label: Starter kit
+        icon: package
+      - label: GTM tasks
+        icon: megaphone
+kayshen-x/ember-forge-codex:
+  short_name: Ember Forge
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Game idea
+        icon: lightbulb
+      - label: Ember Forge
+        icon: hammer
+      - label: Playable build
+        icon: gamepad-2
 kennethjallen/proper-pixel-art:
   short_name: Proper Pixel Art
   diagram:
@@ -2721,6 +3289,34 @@ kennethjallen/proper-pixel-art:
         icon: scan-search
       - label: Clean sprite
         icon: grid-3x3
+kenneynl/starter-kit-city-builder:
+  short_name: City Builder Kit
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: City kit
+        icon: building-2
+      - label: Place + remove
+        icon: grid-2x2-plus
+      - label: Camera
+        icon: video
+      - label: Saving
+        icon: save
+kenneynl/starter-kit-fps:
+  short_name: FPS Starter Kit
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: FPS kit
+        icon: crosshair
+      - label: Movement
+        icon: move
+      - label: Weapon switch
+        icon: repeat
+      - label: Enemies
+        icon: skull
 kevinpbuckley/vibeue:
   short_name: VibeUE
   diagram:
@@ -3129,6 +3725,18 @@ lightricks/ltx-video:
         icon: film
       - label: Video clip
         icon: clapperboard
+limbonaut/limboai:
+  short_name: LimboAI
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Godot NPC
+        icon: user
+      - label: LimboAI
+        icon: workflow
+      - label: Smart behavior
+        icon: brain
 lostruins/koboldcpp:
   short_name: KoboldCpp
   diagram:
@@ -3165,6 +3773,18 @@ louisedesadeleer/clipify:
         icon: scan-face
       - label: 9:16 clips
         icon: smartphone
+lovisdotio/low-sun:
+  short_name: Low Sun
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Raw WebGL2
+        icon: code
+      - label: Low Sun
+        icon: car
+      - label: Browser game
+        icon: app-window
 lroolle/awesome-grokbot-templates:
   short_name: awesome-grokbot-templates
   diagram:
@@ -3393,6 +4013,18 @@ mankidev/codixel:
         icon: sparkles
       - label: Sprite sheet
         icon: layout-grid
+marcohildebrandmh-ops/booca-all-sports:
+  short_name: Booca All Sports
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Sport motion
+        icon: dumbbell
+      - label: Booca 3D
+        icon: person-standing
+      - label: Muscles used
+        icon: activity
 martindelophy/awesome-gpt-6-astra:
   short_name: awesome-gpt-6-astra
   diagram:
@@ -3889,6 +4521,18 @@ mromidev/claude-animated-shorts:
         icon: sparkles
       - label: Animated short
         icon: clapperboard
+msveshnikov/claude-game-pipeline:
+  short_name: claude-game-pipeline
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Concept art
+        icon: image
+      - label: Blender script
+        icon: file-code
+      - label: Godot 3D game
+        icon: gamepad-2
 multica-ai/andrej-karpathy-skills:
   short_name: Karpathy Skills
   diagram:
@@ -3975,6 +4619,20 @@ nagacash/character-continuity-skill:
         icon: scan-search
       - label: Continuity sheet
         icon: file-check
+nanolize/code2video-nano:
+  short_name: code2video-nano
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: code2video
+        icon: film
+      - label: 21 projects
+        icon: layers
+      - label: Baseline code
+        icon: code
+      - label: Nano Skills
+        icon: sparkles
 nateherkai/herk-edit-kit:
   short_name: Herk Edit Kit
   diagram:
@@ -4049,6 +4707,18 @@ nexu-io/openmotion:
         icon: wand-sparkles
       - label: MP4 export
         icon: download
+nexu-io/opentv:
+  short_name: OpenTV
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Template
+        icon: layout-template
+      - label: OpenTV
+        icon: clapperboard
+      - label: Short drama
+        icon: film
 niazmorshed2007/reanimate:
   short_name: reanimate
   diagram:
@@ -4099,6 +4769,32 @@ nolly-studio/cult-ui:
         icon: puzzle
       - label: Animated UI
         icon: sparkles
+norio/speedball-gi:
+  short_name: speedball-gi
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: 3D scene
+        icon: box
+      - label: speedball-gi
+        icon: lightbulb
+      - label: Bounce light
+        icon: sun
+norio/tokyo-platform:
+  short_name: tokyo-platform
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: tokyo-platform
+        icon: train-front
+      - label: First person
+        icon: footprints
+      - label: 2026 station
+        icon: calendar
+      - label: 2126 station
+        icon: rocket
 nortikin/sverchok:
   short_name: Sverchok
   diagram:
@@ -4159,6 +4855,18 @@ nvidia/skillspector:
         icon: scan-search
       - label: Risk report
         icon: shield-check
+nvlabs/nanolize:
+  short_name: Nanolize
+  diagram:
+    layout: pipeline
+    core: 0
+    nodes:
+      - label: Coding agent
+        icon: bot
+      - label: Blender scene
+        icon: box
+      - label: Video
+        icon: film
 nyxera0x/blueprint:
   short_name: blueprint
   diagram:
@@ -4296,6 +5004,18 @@ openai/skills:
       - label: Game testing
         icon: gamepad-2
       - label: Playwright
+        icon: scan-search
+openclaw/agent-skills:
+  short_name: agent-skills
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Coding agent
+        icon: bot
+      - label: agent-skills
+        icon: puzzle
+      - label: Work review
         icon: scan-search
 opendcai/gamefactory-3a:
   short_name: GameFactory-3A
@@ -4541,6 +5261,18 @@ petergyang/video-short:
         icon: clapperboard
       - label: Short video
         icon: film
+petergyang/wrapped:
+  short_name: Wrapped
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Chats + apps
+        icon: messages-square
+      - label: Wrapped
+        icon: gift
+      - label: Review + plan
+        icon: chart-line
 pingdotgg/t3code:
   short_name: T3 Code
   diagram:
@@ -4715,6 +5447,18 @@ pollen-robotics/microduck:
         icon: ruler
       - label: Build it
         icon: wrench
+poly-haven/polyhavenassets:
+  short_name: Poly Haven Assets
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Poly Haven
+        icon: library
+      - label: Blender add-on
+        icon: puzzle
+      - label: Asset browser
+        icon: layout-grid
 polygonjs/polygonjs:
   short_name: Polygonjs
   diagram:
@@ -4825,6 +5569,20 @@ qwenaudio/cosyvoice:
         icon: mic
       - label: Speech
         icon: audio-lines
+ramokz/phantom-camera:
+  short_name: Phantom Camera
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Phantom Camera
+        icon: video
+      - label: Follow
+        icon: locate-fixed
+      - label: Switching
+        icon: repeat
+      - label: Camera moves
+        icon: move-3d
 ranjian0/building_tools:
   short_name: building_tools
   diagram:
@@ -4987,6 +5745,32 @@ renmu2017/skypalace:
         icon: sparkles
       - label: Palace video
         icon: clapperboard
+renpy/renpy:
+  short_name: Ren'Py
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Story script
+        icon: file-text
+      - label: Ren'Py
+        icon: book-open
+      - label: Visual novel
+        icon: gamepad-2
+return7-t/whisperwood-travelers:
+  short_name: Whisperwood
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Whisperwood
+        icon: gamepad-2
+      - label: Town explore
+        icon: house
+      - label: Snowfields
+        icon: snowflake
+      - label: Turn combat
+        icon: swords
 ringhyacinth/star-office-ui:
   short_name: Star Office UI
   diagram:
@@ -5047,6 +5831,20 @@ rsamaium/rpg-js:
         icon: swords
       - label: Browser RPG
         icon: globe
+ryanfitzpatrickio/threejs-playground:
+  short_name: threejs-playground
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Playground
+        icon: box
+      - label: Game genres
+        icon: gamepad-2
+      - label: City blocks
+        icon: building-2
+      - label: Parkour
+        icon: footprints
 s87343472/backlink-pilot:
   short_name: backlink-pilot
   diagram:
@@ -5059,6 +5857,18 @@ s87343472/backlink-pilot:
         icon: send
       - label: Directories
         icon: link
+samg-coder/rattlesnake:
+  short_name: RattleSnake
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Rattle code
+        icon: file-code
+      - label: RattleSnake
+        icon: cpu
+      - label: Desktop game
+        icon: monitor
 samuelz12/research-sources:
   short_name: research-sources
   diagram:
@@ -5071,6 +5881,18 @@ samuelz12/research-sources:
         icon: scan-search
       - label: Your agent
         icon: bot
+sandflow-ai/sand3d:
+  short_name: sand3d
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: LLM
+        icon: bot
+      - label: sand3d
+        icon: file-code
+      - label: Game-ready 3D
+        icon: box
 sanyuan0704/sanyuan-skills:
   short_name: sanyuan-skills
   diagram:
@@ -5195,6 +6017,18 @@ shawnpang/startup-founder-skills:
         icon: puzzle
       - label: Fundraise, sales
         icon: megaphone
+shefq/blendrelay-mcp:
+  short_name: BlendRelay
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Prompt, sketch
+        icon: pen-line
+      - label: BlendRelay
+        icon: plug
+      - label: Blender scene
+        icon: box
 shinyobjectz/raea:
   short_name: raea
   diagram:
@@ -5381,6 +6215,20 @@ starknightt/world-taste:
         icon: images
       - label: Browser check
         icon: monitor-check
+steipete/agent-scripts:
+  short_name: agent-scripts
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: agent-scripts
+        icon: bot
+      - label: Scripts
+        icon: terminal
+      - label: Project rules
+        icon: list-checks
+      - label: Skills
+        icon: puzzle
 steve228uk/grok-bot-shopping:
   short_name: Grok Bot Shopping
   diagram:
@@ -5459,6 +6307,18 @@ superdesigndev/treg:
         icon: plug
       - label: Video models
         icon: film
+supertuxkart/stk-code:
+  short_name: SuperTuxKart
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Source code
+        icon: code
+      - label: SuperTuxKart
+        icon: car
+      - label: 3D kart race
+        icon: flag
 systran/faster-whisper:
   short_name: faster-whisper
   diagram:
@@ -5507,6 +6367,18 @@ tejashmakwana/motionmaxxing:
         icon: wand-sparkles
       - label: Motion design
         icon: clapperboard
+terese1993-lang/script-ali:
+  short_name: script-ali
+  diagram:
+    layout: pipeline
+    core: 1
+    nodes:
+      - label: Story idea
+        icon: lightbulb
+      - label: script-ali
+        icon: clapperboard
+      - label: Shot table
+        icon: table
 thedotmack/claude-mem:
   short_name: claude-mem
   diagram:
@@ -5519,6 +6391,20 @@ thedotmack/claude-mem:
         icon: brain
       - label: Future context
         icon: database
+theduckcow/godot-road-generator:
+  short_name: Road Generator
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Road Generator
+        icon: route
+      - label: 3D highways
+        icon: milestone
+      - label: Intersections
+        icon: split
+      - label: Lane traffic
+        icon: car
 thesysdev/openui:
   short_name: OpenUI
   diagram:
@@ -5689,6 +6575,18 @@ tonejs/tone.js:
         icon: music
       - label: Browser audio
         icon: volume-2
+toxsam/open-source-3d-assets:
+  short_name: 3D Assets
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: GLB models
+        icon: box
+      - label: JSON registry
+        icon: database
+      - label: Asset browser
+        icon: scan-search
 toyxyz/toyxyz_rgbmocap:
   short_name: RGBMocap
   diagram:
@@ -5889,6 +6787,18 @@ unicodef1wn/grokbot-field-notes:
         icon: list-checks
       - label: Bot roles
         icon: users
+unity-technologies/unity-agent-plugin:
+  short_name: Unity Plugin
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Your agent
+        icon: bot
+      - label: Unity Plugin
+        icon: plug
+      - label: Unity
+        icon: box
 usestrix/strix:
   short_name: Strix
   diagram:
@@ -5913,6 +6823,18 @@ vaneai888/vane-gpt-image-skills:
         icon: palette
       - label: Cover image
         icon: layout-template
+vast-ai-research/skintokens:
+  short_name: SkinTokens
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: 3D mesh
+        icon: box
+      - label: SkinTokens
+        icon: bone
+      - label: Rigged model
+        icon: person-standing
 vast-ai-research/unirig:
   short_name: UniRig
   diagram:
@@ -5937,6 +6859,20 @@ vectifyai/openkb:
         icon: book-open
       - label: Reasoning search
         icon: search
+veloren/veloren:
+  short_name: Veloren
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Veloren
+        icon: box
+      - label: Open world
+        icon: map
+      - label: Combat
+        icon: swords
+      - label: Multiplayer
+        icon: users
 vercel-labs/agent-browser:
   short_name: agent-browser
   diagram:
@@ -5985,6 +6921,18 @@ vercel-labs/skills:
         icon: download
       - label: Agent skills
         icon: puzzle
+vercel/ai:
+  short_name: AI SDK
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: TypeScript app
+        icon: file-code
+      - label: AI SDK
+        icon: sparkles
+      - label: Chat + agents
+        icon: bot
 vincentwei1021/anything2explainer:
   short_name: anything2explainer
   diagram:
@@ -6549,6 +7497,20 @@ zhouxiaoka/autoclip:
         icon: clapperboard
       - label: Short clips
         icon: captions
+zhuyansen/awesome-3d-skills:
+  short_name: awesome-3d-skills
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: 3D skills list
+        icon: box
+      - label: MCP servers
+        icon: plug
+      - label: Agent skills
+        icon: bot
+      - label: Security grade
+        icon: shield-check
 zhuyansen/backlink-guard:
   short_name: backlink-guard
   diagram:
@@ -6609,6 +7571,18 @@ zseven-w/dsh-game-studio:
         icon: gamepad-2
       - label: Web publish
         icon: globe
+zseven-w/op-nova:
+  short_name: OP Nova
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: AI agent draft
+        icon: bot
+      - label: OP Nova
+        icon: gamepad-2
+      - label: 2D / 3D game
+        icon: swords
 zubair-trabzada/geo-seo-claude:
   short_name: geo-seo-claude
   diagram:
