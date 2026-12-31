@@ -2,6 +2,7 @@
 // and /install. No auth, no storage. Rate limited per IP on the dynamic routes.
 import { searchRepos, topInCategory, getRepo, whatsNew, listUseCases, getUseCase, listPlaybooks, findPlaybook, CATEGORIES, TYPES } from './catalog.mjs';
 import { sanitizePublicPayload, toPublicCatalog } from '../lib/public-output.mjs';
+import { MAX_BATCH, MAX_BODY, dynamicOff, normalizeSearchParams, searchCacheRequest } from './limits.mjs';
 
 const SITE_URL = 'https://therepodex.com';
 const SERVER_INFO = { name: 'repodex', title: 'TheRepodex', version: '1.0.0' };
@@ -86,7 +87,7 @@ const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, Mcp-Protocol-Version, Last-Event-ID',
-  'Access-Control-Expose-Headers': 'Mcp-Session-Id',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id, x-repodex-cache',
 };
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, ...extra } });
 
@@ -155,8 +156,12 @@ async function handleRpc(msg, env, origin) {
   }
 }
 
+const killed = () => json({ error: 'Temporarily unavailable' }, 503);
+
 async function mcp(request, env, origin) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+  if (dynamicOff(env)) return killed();
+  if (await limited(env, request)) return json({ jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Rate limited. Try again in a minute.' } }, 429, { 'Retry-After': '60' });
   if (request.method === 'GET') {
     // No server-initiated stream; humans hitting the URL get a short explanation.
     const accept = request.headers.get('accept') || '';
@@ -165,40 +170,62 @@ async function mcp(request, env, origin) {
   }
   if (request.method === 'DELETE') return new Response(null, { status: 204, headers: CORS });
   if (request.method !== 'POST') return new Response(null, { status: 405, headers: { Allow: 'GET, POST', ...CORS } });
-  if (await limited(env, request)) return json({ jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Rate limited. Try again in a minute.' } }, 429, { 'Retry-After': '60' });
 
+  const declared = Number(request.headers.get('content-length'));
+  if (Number.isFinite(declared) && declared > MAX_BODY) {
+    return json({ jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body too large' } }, 413);
+  }
+  const buf = await request.arrayBuffer();
+  if (buf.byteLength > MAX_BODY) {
+    return json({ jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Request body too large' } }, 413);
+  }
   let body;
-  try { body = await request.json(); } catch { return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400); }
+  try { body = JSON.parse(new TextDecoder().decode(buf)); } catch { return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400); }
   const batch = Array.isArray(body);
+  if (batch && body.length > MAX_BATCH) {
+    return json({ jsonrpc: '2.0', id: null, error: { code: -32600, message: `Batch too large. Maximum ${MAX_BATCH} requests.` } }, 400);
+  }
   const replies = (await Promise.all((batch ? body : [body]).map((m) => handleRpc(m, env, origin)))).filter(Boolean);
   if (!replies.length) return new Response(null, { status: 202, headers: CORS });
   return json(batch ? replies : replies[0]);
 }
 
-async function apiSearch(request, env, origin) {
+async function apiSearch(request, env, origin, ctx) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+  if (dynamicOff(env)) return killed();
   if (await limited(env, request)) return json({ error: 'Rate limited. Try again in a minute.' }, 429, { 'Retry-After': '60' });
-  const u = new URL(request.url);
+  const params = normalizeSearchParams(new URL(request.url));
+  if (params.error) return json({ error: params.error }, 400);
+
+  const cache = caches.default;
+  const cacheKey = searchCacheRequest(params);
+  const hit = await cache.match(cacheKey);
+  if (hit) {
+    const headers = new Headers(hit.headers);
+    headers.set('x-repodex-cache', 'HIT');
+    return new Response(hit.body, { status: hit.status, headers });
+  }
+
   const cat = await catalog(env, origin);
-  const q = u.searchParams.get('q') || '';
-  const category = u.searchParams.get('category') || undefined;
-  const limit = Number(u.searchParams.get('limit')) || 20;
   try {
-    const type = u.searchParams.get('type') || undefined;
-    const out = sanitizePublicPayload(q ? searchRepos(cat, q, { category, type, limit }) : topInCategory(cat, category || 'Build', { sort: u.searchParams.get('sort') || 'featured', type, limit }));
-    return json(out, 200, { 'Cache-Control': 'public, max-age=300' });
+    const out = sanitizePublicPayload(params.q
+      ? searchRepos(cat, params.q, { category: params.category, type: params.type, limit: params.limit })
+      : topInCategory(cat, params.category || 'Build', { sort: params.sort, type: params.type, limit: params.limit }));
+    const res = json(out, 200, { 'Cache-Control': 'public, max-age=300', 'x-repodex-cache': 'MISS' });
+    ctx?.waitUntil?.(cache.put(cacheKey, res.clone()));
+    return res;
   } catch (e) {
     return json({ error: e.message }, 400);
   }
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const origin = url.origin;
     if (url.hostname === 'www.therepodex.com') return Response.redirect(`https://therepodex.com${url.pathname}${url.search}`, 301);
     if (url.pathname === '/mcp' || url.pathname === '/mcp/') return mcp(request, env, origin);
-    if (url.pathname === '/api/search') return apiSearch(request, env, origin);
+    if (url.pathname === '/api/search') return apiSearch(request, env, origin, ctx);
     if (url.pathname === '/install' || url.pathname === '/install.sh') {
       const res = await env.ASSETS.fetch(new Request(origin + '/install.txt'));
       return new Response(res.body, { status: res.status, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=300', ...CORS } });
