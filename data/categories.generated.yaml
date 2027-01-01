@@ -1,4 +1,5 @@
 # Written by classify-categories.mjs. Do not edit; use category_overrides in overrides.yaml.
+00vchannel/00gamedevs-vfx-library: Game
 0x0funky/agent-sprite-forge: Game
 0xcodez/astra-3d-studio: Design
 0xcodez/highwater: Game
@@ -134,12 +135,14 @@ deeplethe/solid-glass: Design
 deepnight/ldtk: Game
 deepseek-ai/chat-demo: Build
 defold/defold: Game
+dgreenheck/ez-tree: Game
 dgreenheck/tidewater: Game
 dialogic-godot/dialogic: Game
 dichenxiang/video-prompt-director: Video
 dimforge/rapier: Game
 dimpurr/grok-bot-gateway: Build
 dlr-rm/blenderproc: Design
+dmotz/trystero: Build
 dmtrkovalenko/fframes: Video
 donchitos/claude-code-game-studios: Game
 donmccurdy/gltf-transform: Design
@@ -307,6 +310,7 @@ kevintngo/starglade: Game
 kevintngo/statechart-art: Design
 kevintngo/voidlight: Design
 khronosgroup/gltf-blender-io: Design
+killedbyapixel/littlejs: Game
 killedbyapixel/zzfx: Video
 klingairesearch/liveportrait: Video
 knowifylab/understand-anything: Build
@@ -408,6 +412,7 @@ msveshnikov/claude-game-pipeline: Game
 multica-ai/andrej-karpathy-skills: Build
 mvanhorn/last30days-skill: GTM
 mwni/blender-animation-retargeting: Design
+mxgmn/wavefunctioncollapse: Game
 mysteropodes/nemo: Video
 n8python/n8ao: Design
 naelstrof/blender-jiggle-physics: Design
@@ -472,6 +477,7 @@ petergyang/video-explainer: Video
 petergyang/video-short: Video
 petergyang/wrapped: Build
 phaserjs/phaser: Game
+phoboslab/q1k3: Game
 pingdotgg/t3code: Build
 pixijs/pixijs: Design
 pkrime/expy-kit: Design
@@ -513,6 +519,7 @@ renezander030/capcut-cli: Video
 renmu2017/skypalace: Video
 renpy/renpy: Game
 return7-t/whisperwood-travelers: Game
+richardtallent/vite-plugin-singlefile: Build
 rin-23/robustskinweightstransfercode: Design
 ringhyacinth/star-office-ui: Build
 rivet-dev/skills: Build
@@ -550,6 +557,7 @@ sirioberati/ai-filmmaking-camera-control-seedance-2-5: Video
 slayhorizon/godot-tiny-mmo: Game
 sleepy-zone/ai-ref-library-cn: Design
 sleepy-zone/char-db-cn: Design
+sparkjsdev/spark: Design
 specoolar/blender-bakelab2: Design
 speridlabs/idol-sdk: Design
 squall01337/mixamo-llm-mocap: Video
@@ -663,6 +671,8 @@ yeje-cpu/easy-jianying: Video
 yihui-dev/awesome-opus5-5-videos: Video
 yikart/aitoearn: GTM
 yils-lin/short-video-factory: Video
+yoannmoinet/nipplejs: Game
+yomotsu/camera-controls: Design
 yt-dlp/yt-dlp: Video
 yurineko73/godot-mcp-native: Game
 zarazhangrui/frontend-slides: Design
@@ -680,4 +690,5 @@ zseven-w/op-nova: Game
 zubair-trabzada/geo-seo-claude: GTM
 zuocharles/openclaw-aws-secure-deploy: Build
 zwd11/house-plan-designer: Design
+zyfou/proceduralterrains: Game
 zylann/godot_voxel: Game

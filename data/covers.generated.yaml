@@ -1,4 +1,16 @@
 # Written by generate-covers.mjs. Do not edit; put hand-written covers in index-extras.yaml.
+00vchannel/00gamedevs-vfx-library:
+  short_name: 00GameDevs VFX
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Three.js game
+        icon: gamepad-2
+      - label: 00GameDevs VFX
+        icon: sparkles
+      - label: Spell effects
+        icon: wand-sparkles
 0x0funky/agent-sprite-forge:
   short_name: agent-sprite-forge
   diagram:
@@ -1491,6 +1503,18 @@ defold/defold:
         icon: gamepad-2
       - label: Cross-platform
         icon: monitor-smartphone
+dgreenheck/ez-tree:
+  short_name: ez-tree
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Tree settings
+        icon: sliders-horizontal
+      - label: ez-tree
+        icon: tree-deciduous
+      - label: 3D forest
+        icon: trees
 dgreenheck/tidewater:
   short_name: Tidewater
   diagram:
@@ -1569,6 +1593,18 @@ dlr-rm/blenderproc:
         icon: box
       - label: Photoreal images
         icon: image
+dmotz/trystero:
+  short_name: Trystero
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Browser game
+        icon: gamepad-2
+      - label: Trystero
+        icon: network
+      - label: P2P players
+        icon: users
 dmtrkovalenko/fframes:
   short_name: fframes
   diagram:
@@ -3431,6 +3467,18 @@ khronosgroup/gltf-blender-io:
         icon: plug
       - label: glTF 2.0 file
         icon: file-code
+killedbyapixel/littlejs:
+  short_name: LittleJS
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: JavaScript
+        icon: file-code
+      - label: LittleJS
+        icon: box
+      - label: 2D / 3D game
+        icon: gamepad-2
 killedbyapixel/zzfx:
   short_name: ZzFX
   diagram:
@@ -4569,6 +4617,18 @@ mwni/blender-animation-retargeting:
         icon: repeat
       - label: Target armature
         icon: person-standing
+mxgmn/wavefunctioncollapse:
+  short_name: WFC
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: One example
+        icon: image
+      - label: WFC
+        icon: grid-3x3
+      - label: Tile maps
+        icon: map
 mysteropodes/nemo:
   short_name: Nemo
   diagram:
@@ -4991,20 +5051,6 @@ openai/plugins:
         icon: gamepad-2
       - label: 2D / 3D web
         icon: box
-openai/skills:
-  short_name: OpenAI skills
-  diagram:
-    layout: hub
-    core: 0
-    nodes:
-      - label: Skills
-        icon: sparkles
-      - label: Codex catalog
-        icon: book-open
-      - label: Game testing
-        icon: gamepad-2
-      - label: Playwright
-        icon: scan-search
 openclaw/agent-skills:
   short_name: agent-skills
   diagram:
@@ -5771,6 +5817,18 @@ return7-t/whisperwood-travelers:
         icon: snowflake
       - label: Turn combat
         icon: swords
+richardtallent/vite-plugin-singlefile:
+  short_name: Vite Singlefile
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: JS + CSS
+        icon: files
+      - label: Singlefile
+        icon: package
+      - label: One HTML file
+        icon: file-code
 ringhyacinth/star-office-ui:
   short_name: Star Office UI
   diagram:
@@ -6167,6 +6225,18 @@ sleepy-zone/char-db-cn:
         icon: database
       - label: Outfit change
         icon: shirt
+sparkjsdev/spark:
+  short_name: Spark
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Real scene
+        icon: camera
+      - label: Spark
+        icon: sparkles
+      - label: 3D splats
+        icon: box
 speridlabs/idol-sdk:
   short_name: Idol
   diagram:
@@ -7437,6 +7507,30 @@ yils-lin/short-video-factory:
         icon: monitor
       - label: Short videos
         icon: clapperboard
+yoannmoinet/nipplejs:
+  short_name: nipplejs
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: Thumb touch
+        icon: pointer
+      - label: nipplejs
+        icon: joystick
+      - label: Game controls
+        icon: gamepad-2
+yomotsu/camera-controls:
+  short_name: camera-controls
+  diagram:
+    layout: io
+    core: 1
+    nodes:
+      - label: User input
+        icon: mouse
+      - label: Camera control
+        icon: video
+      - label: Smooth motion
+        icon: move-3d
 yurineko73/godot-mcp-native:
   short_name: Godot-MCP-Native
   diagram:
@@ -7619,6 +7713,20 @@ zwd11/house-plan-designer:
         icon: house
       - label: 2D / 3D page
         icon: layout-template
+zyfou/proceduralterrains:
+  short_name: ProceduralTerrains
+  diagram:
+    layout: hub
+    core: 0
+    nodes:
+      - label: Terrains
+        icon: mountain
+      - label: Planets
+        icon: globe
+      - label: Water + clouds
+        icon: waves
+      - label: GLB export
+        icon: download
 zylann/godot_voxel:
   short_name: godot_voxel
   diagram:
